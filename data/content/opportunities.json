@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "title": "Sustainable Development Volunteer",
+    "location": "Ghana (Accra and field locations)",
+    "mode": "On-site or remote support",
+    "commitment": "Flexible — short-term or project-based",
+    "description": "Support community development, environmental conservation, renewable energy and agriculture initiatives. Volunteers contribute skills in project support, training and community engagement.",
+    "skills": "Community engagement, environmental or agricultural knowledge, project support, training.",
+    "active": 1,
+    "position_order": 1
+  },
+  {
+    "id": 2,
+    "title": "Education and Youth Mentor",
+    "location": "Agomeda, Winneba and Accra",
+    "mode": "On-site or remote",
+    "commitment": "Project-based",
+    "description": "Help expand access to quality education, digital literacy and mentorship for young people. Roles include training support, digital skills coaching and community outreach.",
+    "skills": "Teaching or training, digital skills, mentoring, youth engagement.",
+    "active": 1,
+    "position_order": 2
+  },
+  {
+    "id": 3,
+    "title": "Health and Well-being Volunteer",
+    "location": "Greater Accra and Volta Region",
+    "mode": "On-site",
+    "commitment": "Outreach-based",
+    "description": "Work alongside healthcare professionals to provide medical support, health education and preventive care in underserved communities.",
+    "skills": "Health or medical background, health education, logistics and outreach support.",
+    "active": 1,
+    "position_order": 3
+  },
+  {
+    "id": 4,
+    "title": "Cultural Exchange and Global Citizenship Volunteer",
+    "location": "Ghana and diaspora network",
+    "mode": "On-site or remote",
+    "commitment": "Flexible",
+    "description": "Take part in cultural exchange, global understanding and diaspora engagement, including the Ghana Diaspora Volunteerism Initiative.",
+    "skills": "Cross-cultural communication, languages, event support, communications.",
+    "active": 1,
+    "position_order": 4
+  }
+]

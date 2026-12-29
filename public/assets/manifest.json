@@ -1,0 +1,812 @@
+[
+  {
+    "file": "/assets/backgrounds/hero-community.jpg",
+    "category": "backgrounds",
+    "caption": "GVC volunteers with community members",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2023/11/IMG_0636-scaled.jpg",
+    "bytes": 871481,
+    "width": 2560,
+    "height": 1707
+  },
+  {
+    "file": "/assets/backgrounds/hero-field.jpg",
+    "category": "backgrounds",
+    "caption": "GVC field work in the Volta Region",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2023/11/IMG_0432-scaled.jpg",
+    "bytes": 685344,
+    "width": 2560,
+    "height": 1707
+  },
+  {
+    "file": "/assets/backgrounds/hero-listen.jpg",
+    "category": "backgrounds",
+    "caption": "GVC team listening to community members",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2023/11/IMG_0574-scaled.jpg",
+    "bytes": 586324,
+    "width": 1707,
+    "height": 2560
+  },
+  {
+    "file": "/assets/backgrounds/hero-medical.jpg",
+    "category": "backgrounds",
+    "caption": "Medical outreach with residents",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2023/11/IMG_0556-scaled.jpg",
+    "bytes": 838521,
+    "width": 2560,
+    "height": 1707
+  },
+  {
+    "file": "/assets/backgrounds/hero-outreach.jpg",
+    "category": "backgrounds",
+    "caption": "GVC outreach in the Volta Region",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2023/11/IMG_0650-scaled.jpg",
+    "bytes": 901321,
+    "width": 2560,
+    "height": 1707
+  },
+  {
+    "file": "/assets/backgrounds/hero-volunteers.jpg",
+    "category": "backgrounds",
+    "caption": "GVC volunteers on the ground",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2023/11/IMG_9956-scaled.jpg",
+    "bytes": 719657,
+    "width": 2560,
+    "height": 1707
+  },
+  {
+    "file": "/assets/brand/favicon-192.jpeg",
+    "category": "brand",
+    "caption": "Global Volunteers Corps emblem",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2023/05/cropped-WhatsApp-Image-2023-05-03-at-10.06.31-PM-e1684199445481-192x192.jpeg",
+    "bytes": 7009,
+    "width": null,
+    "height": null
+  },
+  {
+    "file": "/assets/brand/gvc-logo-original.jpeg",
+    "category": "brand",
+    "caption": "Global Volunteers Corps logo",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2023/05/WhatsApp-Image-2023-05-03-at-10.06.31-PM-e1684199445481.jpeg",
+    "bytes": 41506,
+    "width": null,
+    "height": null
+  },
+  {
+    "file": "/assets/community/community-engagement-01.jpg",
+    "category": "community",
+    "caption": "GVC volunteers and community engagement",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/476796251_502092036255913_1940590538989382744_n.jpg",
+    "bytes": 163962,
+    "width": 960,
+    "height": 951
+  },
+  {
+    "file": "/assets/community/community-engagement-02.jpg",
+    "category": "community",
+    "caption": "GVC volunteers and community engagement",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/476798427_502092729589177_1831835057105825190_n.jpg",
+    "bytes": 141636,
+    "width": 960,
+    "height": 640
+  },
+  {
+    "file": "/assets/community/community-engagement-03.jpg",
+    "category": "community",
+    "caption": "GVC volunteers and community engagement",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/477043406_502090999589350_3007579533096488588_n.jpg",
+    "bytes": 84555,
+    "width": 960,
+    "height": 658
+  },
+  {
+    "file": "/assets/community/community-engagement-04.jpg",
+    "category": "community",
+    "caption": "GVC volunteers and community engagement",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/478571743_502087322923051_4182427850748863880_n.jpg",
+    "bytes": 231568,
+    "width": 887,
+    "height": 960
+  },
+  {
+    "file": "/assets/community/community-engagement-05.jpg",
+    "category": "community",
+    "caption": "GVC volunteers and community engagement",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/480147865_505125185952598_7599874854851866813_n.jpg",
+    "bytes": 255639,
+    "width": 1280,
+    "height": 1078
+  },
+  {
+    "file": "/assets/community/community-engagement-06.jpg",
+    "category": "community",
+    "caption": "GVC volunteers and community engagement",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/480273420_506132082518575_476776473554256602_n.jpg",
+    "bytes": 147180,
+    "width": 960,
+    "height": 640
+  },
+  {
+    "file": "/assets/community/community-engagement-07.jpg",
+    "category": "community",
+    "caption": "GVC volunteers and community engagement",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/480285942_506132055851911_886168646438241626_n.jpg",
+    "bytes": 133919,
+    "width": 960,
+    "height": 640
+  },
+  {
+    "file": "/assets/community/community-engagement-08.jpg",
+    "category": "community",
+    "caption": "GVC volunteers and community engagement",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/480600066_506132159185234_4690759134688905013_n.jpg",
+    "bytes": 170081,
+    "width": 960,
+    "height": 641
+  },
+  {
+    "file": "/assets/community/community-engagement-09.jpg",
+    "category": "community",
+    "caption": "GVC volunteers and community engagement",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/480626042_506132075851909_8671206667683271992_n.jpg",
+    "bytes": 162874,
+    "width": 960,
+    "height": 640
+  },
+  {
+    "file": "/assets/community/community-engagement-10.jpg",
+    "category": "community",
+    "caption": "GVC volunteers and community engagement",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/486718303_535505802914536_3026410622698979275_n.jpg",
+    "bytes": 129154,
+    "width": 1152,
+    "height": 864
+  },
+  {
+    "file": "/assets/community/community-engagement-11.jpg",
+    "category": "community",
+    "caption": "GVC volunteers and community engagement",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/495373511_565890299876086_4564985575436647645_n.jpg",
+    "bytes": 124405,
+    "width": 1080,
+    "height": 1095
+  },
+  {
+    "file": "/assets/community/community-engagement-12.jpg",
+    "category": "community",
+    "caption": "GVC volunteers and community engagement",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/476836401_502087319589718_3744534575931198581_n.jpg",
+    "bytes": 159410,
+    "width": 960,
+    "height": 779
+  },
+  {
+    "file": "/assets/community/community-engagement-13.jpg",
+    "category": "community",
+    "caption": "GVC volunteers and community engagement",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/476825864_502086369589813_4569004527203474258_n.jpg",
+    "bytes": 121463,
+    "width": 960,
+    "height": 720
+  },
+  {
+    "file": "/assets/community/community-engagement-14.jpg",
+    "category": "community",
+    "caption": "GVC volunteers and community engagement",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/476821988_501516246313492_8064274437442156044_n.jpg",
+    "bytes": 86875,
+    "width": 960,
+    "height": 640
+  },
+  {
+    "file": "/assets/community/community-engagement-15.jpg",
+    "category": "community",
+    "caption": "GVC volunteers and community engagement",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/476350740_501516259646824_7215563281814370101_n.jpg",
+    "bytes": 93990,
+    "width": 960,
+    "height": 640
+  },
+  {
+    "file": "/assets/community/community-engagement-16.jpg",
+    "category": "community",
+    "caption": "GVC volunteers and community engagement",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/476651449_501516286313488_9024172482922492631_n.jpg",
+    "bytes": 85455,
+    "width": 960,
+    "height": 640
+  },
+  {
+    "file": "/assets/community/community-engagement-17.jpg",
+    "category": "community",
+    "caption": "GVC volunteers and community engagement",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/477739582_502096372922146_62792103452446455_n.jpg",
+    "bytes": 166057,
+    "width": 960,
+    "height": 563
+  },
+  {
+    "file": "/assets/community/community-engagement-18.jpg",
+    "category": "community",
+    "caption": "GVC volunteers and community engagement",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/476663053_502096712922112_8255473939618212949_n.jpg",
+    "bytes": 162677,
+    "width": 960,
+    "height": 640
+  },
+  {
+    "file": "/assets/community/community-engagement-19.jpg",
+    "category": "community",
+    "caption": "GVC volunteers and community engagement",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/476469614_502096746255442_1518217350741475616_n.jpg",
+    "bytes": 122992,
+    "width": 960,
+    "height": 641
+  },
+  {
+    "file": "/assets/community/community-engagement-20.jpg",
+    "category": "community",
+    "caption": "GVC volunteers and community engagement",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/476817415_502092749589175_5127135386834846006_n.jpg",
+    "bytes": 134961,
+    "width": 960,
+    "height": 640
+  },
+  {
+    "file": "/assets/community/community-engagement-21.jpg",
+    "category": "community",
+    "caption": "GVC volunteers and community engagement",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/476834997_501525546312562_7250866907862777859_n.jpg",
+    "bytes": 180347,
+    "width": 960,
+    "height": 640
+  },
+  {
+    "file": "/assets/community/community-engagement-22.jpg",
+    "category": "community",
+    "caption": "GVC volunteers and community engagement",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2024/02/428502162_791845132986236_7758710080064029338_n.jpg",
+    "bytes": 126869,
+    "width": 960,
+    "height": 640
+  },
+  {
+    "file": "/assets/community/community-engagement-23.jpg",
+    "category": "community",
+    "caption": "GVC volunteers and community engagement",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2024/02/2024-02-28-20.48.20.jpg",
+    "bytes": 106584,
+    "width": 1080,
+    "height": 809
+  },
+  {
+    "file": "/assets/community/community-engagement-24.jpg",
+    "category": "community",
+    "caption": "GVC volunteers and community engagement",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2024/02/2024-02-28-20.48.25.jpg",
+    "bytes": 203476,
+    "width": 1280,
+    "height": 960
+  },
+  {
+    "file": "/assets/community/community-engagement-25.jpg",
+    "category": "community",
+    "caption": "GVC volunteers and community engagement",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2024/02/2024-02-28-20.48.30.jpg",
+    "bytes": 168420,
+    "width": 1280,
+    "height": 960
+  },
+  {
+    "file": "/assets/community/community-engagement-26.jpg",
+    "category": "community",
+    "caption": "GVC volunteers and community engagement",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2024/02/2024-02-28-20.48.36.jpg",
+    "bytes": 171757,
+    "width": 1280,
+    "height": 960
+  },
+  {
+    "file": "/assets/community/community-engagement-27.jpg",
+    "category": "community",
+    "caption": "GVC volunteers and community engagement",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2024/02/2024-02-28-20.48.42.jpg",
+    "bytes": 187776,
+    "width": 1280,
+    "height": 960
+  },
+  {
+    "file": "/assets/community/community-engagement-28.jpg",
+    "category": "community",
+    "caption": "GVC volunteers and community engagement",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2023/08/IMG_6171-scaled.jpg",
+    "bytes": 564680,
+    "width": null,
+    "height": null
+  },
+  {
+    "file": "/assets/events/engagement-chief-justice-01.jpeg",
+    "category": "events",
+    "caption": "GVC engagement with the Chief Justice",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-24-at-08.57.26.jpeg",
+    "bytes": 45936,
+    "width": 647,
+    "height": 614
+  },
+  {
+    "file": "/assets/events/engagement-president-01.jpeg",
+    "category": "events",
+    "caption": "GVC President engagement",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-24-at-08.55.55.jpeg",
+    "bytes": 39705,
+    "width": 691,
+    "height": 682
+  },
+  {
+    "file": "/assets/events/engagement-sports-minister-01.jpeg",
+    "category": "events",
+    "caption": "GVC engagement with the Minister for Sports",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-24-at-08.55.39-613x1024.jpeg",
+    "bytes": 104039,
+    "width": null,
+    "height": null
+  },
+  {
+    "file": "/assets/events/naefop-launch-01.jpg",
+    "category": "events",
+    "caption": "NAEFOP launch, Tang Palace Hotel, Accra",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2025/10/DSC_8109-scaled.jpg",
+    "bytes": 470816,
+    "width": 2560,
+    "height": 1828
+  },
+  {
+    "file": "/assets/events/naefop-launch-02.jpg",
+    "category": "events",
+    "caption": "NAEFOP launch, Accra",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2025/10/561863645_693149370483511_3452195576288441069_n.jpg",
+    "bytes": 639102,
+    "width": 2048,
+    "height": 1366
+  },
+  {
+    "file": "/assets/events/naefop-launch-03.jpg",
+    "category": "events",
+    "caption": "NAEFOP launch, Accra",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2025/10/565385398_693148663816915_324364252319357528_n.jpg",
+    "bytes": 166355,
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "file": "/assets/leadership/emmanuel-yao-amegavi-sosu.jpg",
+    "category": "leadership",
+    "caption": "Emmanuel Yao Amegavi Sosu, International Relations Director",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2023/06/WhatsApp-Image-2023-06-21-at-11.06.47-AM-e1688561154163.jpeg",
+    "bytes": 39961,
+    "width": null,
+    "height": null
+  },
+  {
+    "file": "/assets/leadership/eric-appiah.jpg",
+    "category": "leadership",
+    "caption": "Eric Appiah, Environmental Sustainability and IT Director",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2023/07/IMAGE-2022-08-08-093420-300x300.jpg",
+    "bytes": 10377,
+    "width": null,
+    "height": null
+  },
+  {
+    "file": "/assets/leadership/grace-yaa-ackah.jpg",
+    "category": "leadership",
+    "caption": "Grace Yaa Ackah, Country Director - Ghana",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2023/07/gr.png",
+    "bytes": 103373,
+    "width": null,
+    "height": null
+  },
+  {
+    "file": "/assets/leadership/mayqueen-attatsitsey.jpg",
+    "category": "leadership",
+    "caption": "Mayqueen Attatsitsey, Project Director",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2023/11/WhatsApp-Image-2023-10-31-at-5.03.41-PM.jpeg",
+    "bytes": 80229,
+    "width": 1047,
+    "height": 1006
+  },
+  {
+    "file": "/assets/leadership/stephen-kwaku-darku.jpg",
+    "category": "leadership",
+    "caption": "Stephen Kwaku Darku, President",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2023/07/stephen.png",
+    "bytes": 96672,
+    "width": null,
+    "height": null
+  },
+  {
+    "file": "/assets/news/2550.jpg",
+    "category": "news",
+    "caption": "Meeting with the University of Ghana",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/476796251_502092036255913_1940590538989382744_n.jpg",
+    "bytes": 163962,
+    "width": 960,
+    "height": 951
+  },
+  {
+    "file": "/assets/news/championing-land-reclamation-afforestation-a-collective-mission.jpg",
+    "category": "news",
+    "caption": "Land reclamation and afforestation event in Ho",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/486718303_535505802914536_3026410622698979275_n.jpg",
+    "bytes": 129154,
+    "width": 1152,
+    "height": 864
+  },
+  {
+    "file": "/assets/news/diaspora-affairs-office-endorses-partnership-for-ghana-diaspora-volunteerism-initiative.jpg",
+    "category": "news",
+    "caption": "Diaspora Volunteerism Initiative graphic with Stephen Kwaku Darku",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2026/06/Diaspora-Volunteer-Initiative_Stephen-Kwaku-Darku-e1781811480364-842x424-1.jpg",
+    "bytes": 80843,
+    "width": 842,
+    "height": 424
+  },
+  {
+    "file": "/assets/news/global-volunteers-corps-and-the-church-of-pentecost-visit-nsawam-prisons-donate-items-to-inmates.jpg",
+    "category": "news",
+    "caption": "Visit to Nsawam Prisons with The Church of Pentecost",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/480147865_505125185952598_7599874854851866813_n.jpg",
+    "bytes": 255639,
+    "width": 1280,
+    "height": 1078
+  },
+  {
+    "file": "/assets/news/global-volunteers-corps-and-the-ncce-have-signed-a-memorandum-of-understanding.jpg",
+    "category": "news",
+    "caption": "MoU signing with the NCCE",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/476651449_501516286313488_9024172482922492631_n.jpg",
+    "bytes": 85455,
+    "width": 960,
+    "height": 640
+  },
+  {
+    "file": "/assets/news/global-volunteers-corps-ghana-successfully-launched-the-national-artisans-empowerment-and-formalization-project-naefop-at-the-tang-palace-hotel-accra.jpg",
+    "category": "news",
+    "caption": "NAEFOP launch at the Tang Palace Hotel, Accra",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2025/10/564538746_693148810483567_8679292872685028102_n.jpg",
+    "bytes": 666556,
+    "width": 2048,
+    "height": 1290
+  },
+  {
+    "file": "/assets/news/global-volunteers-corps-had-a-meaningful-meeting-with-the-minister-of-education.jpg",
+    "category": "news",
+    "caption": "Meeting with the Minister of Education",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/476798427_502092729589177_1831835057105825190_n.jpg",
+    "bytes": 141636,
+    "width": 960,
+    "height": 640
+  },
+  {
+    "file": "/assets/news/global-volunteers-corps-had-a-productive-meeting-with-the-management-of-the-university-of-professional-studies-accra-upsa.jpg",
+    "category": "news",
+    "caption": "Meeting with the management of UPSA",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/476825864_502086369589813_4569004527203474258_n.jpg",
+    "bytes": 121463,
+    "width": 960,
+    "height": 720
+  },
+  {
+    "file": "/assets/news/global-volunteers-corps-meets-with-minister-of-information-hon-fatimatu-abubakar.jpg",
+    "category": "news",
+    "caption": "Meeting with the Minister of Information",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/476834997_501525546312562_7250866907862777859_n.jpg",
+    "bytes": 180347,
+    "width": 960,
+    "height": 640
+  },
+  {
+    "file": "/assets/news/global-volunteers-corps-visits-weija-leprosarium-in-accra.jpg",
+    "category": "news",
+    "caption": "Visit to Weija Leprosarium, Accra",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/480600066_506132159185234_4690759134688905013_n.jpg",
+    "bytes": 170081,
+    "width": 960,
+    "height": 641
+  },
+  {
+    "file": "/assets/news/gvc-celebrated-the-international-youth-day-in-a-grand-style.jpg",
+    "category": "news",
+    "caption": "International Youth Day celebration",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/476469614_502096746255442_1518217350741475616_n.jpg",
+    "bytes": 122992,
+    "width": 960,
+    "height": 641
+  },
+  {
+    "file": "/assets/news/gvc-had-a-fruitful-meeting-with-the-honorable-minister-of-youth-and-sports.jpg",
+    "category": "news",
+    "caption": "Meeting with the Minister of Youth and Sports",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/476836401_502087319589718_3744534575931198581_n.jpg",
+    "bytes": 159410,
+    "width": 960,
+    "height": 779
+  },
+  {
+    "file": "/assets/news/gvc-had-a-productive-meeting-with-the-pro-vice-chancellor-of-the-university-of-education-winneba-prof-victor-antwi.jpg",
+    "category": "news",
+    "caption": "Meeting with the Pro-Vice Chancellor of UEW",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/477043406_502090999589350_3007579533096488588_n.jpg",
+    "bytes": 84555,
+    "width": 960,
+    "height": 658
+  },
+  {
+    "file": "/assets/news/gvc-had-an-inspiring-meeting-with-the-director-general-of-the-ghana-broadcasting-corporation.jpg",
+    "category": "news",
+    "caption": "Meeting with the Director General of GBC",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/478571743_502087322923051_4182427850748863880_n.jpg",
+    "bytes": 231568,
+    "width": 887,
+    "height": 960
+  },
+  {
+    "file": "/assets/news/president-of-global-volunteers-corps-meets-buzstopboys-to-promote-youth-volunteerism.jpg",
+    "category": "news",
+    "caption": "President meets BuzstopBoys to promote youth volunteerism",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/495373511_565890299876086_4564985575436647645_n.jpg",
+    "bytes": 124405,
+    "width": 1080,
+    "height": 1095
+  },
+  {
+    "file": "/assets/projects/agomeda/agomeda-ict-01.jpeg",
+    "category": "projects",
+    "caption": "Digital Literacy Drive outreach, Agomeda",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2023/10/WhatsApp-Image-2023-10-23-at-5.31.03-PM.jpeg",
+    "bytes": 157501,
+    "width": null,
+    "height": null
+  },
+  {
+    "file": "/assets/projects/agomeda/agomeda-ict-02.jpeg",
+    "category": "projects",
+    "caption": "Digital Literacy Drive outreach, Agomeda",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2023/10/WhatsApp-Image-2023-10-23-at-5.31.04-PM-1.jpeg",
+    "bytes": 169709,
+    "width": null,
+    "height": null
+  },
+  {
+    "file": "/assets/projects/agomeda/agomeda-ict-03.jpg",
+    "category": "projects",
+    "caption": "Community engagement, Greater Accra Region",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2024/02/425311276_791845029652913_2007507791748652954_n-2.jpg",
+    "bytes": 144705,
+    "width": 960,
+    "height": 640
+  },
+  {
+    "file": "/assets/projects/agomeda/agomeda-ict-04.jpg",
+    "category": "projects",
+    "caption": "Community engagement, Greater Accra Region",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2024/02/408868910_791845072986242_8855807873753834308_n.jpg",
+    "bytes": 152364,
+    "width": 960,
+    "height": 640
+  },
+  {
+    "file": "/assets/projects/medical/medical-outreach-01.jpg",
+    "category": "projects",
+    "caption": "Medical Outreach Project, Volta Region communities",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2023/11/IMG_0432-scaled.jpg",
+    "bytes": 685344,
+    "width": 2560,
+    "height": 1707
+  },
+  {
+    "file": "/assets/projects/medical/medical-outreach-02.jpg",
+    "category": "projects",
+    "caption": "Medical Outreach Project, Volta Region communities",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2023/11/IMG_0549-scaled.jpg",
+    "bytes": 678992,
+    "width": 2560,
+    "height": 1707
+  },
+  {
+    "file": "/assets/projects/medical/medical-outreach-03.jpg",
+    "category": "projects",
+    "caption": "Medical Outreach Project, Volta Region communities",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2023/11/IMG_0551-scaled.jpg",
+    "bytes": 1009817,
+    "width": 2560,
+    "height": 1707
+  },
+  {
+    "file": "/assets/projects/medical/medical-outreach-04.jpg",
+    "category": "projects",
+    "caption": "Medical Outreach Project, Volta Region communities",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2023/11/IMG_0556-scaled.jpg",
+    "bytes": 838521,
+    "width": 2560,
+    "height": 1707
+  },
+  {
+    "file": "/assets/projects/medical/medical-outreach-05.jpg",
+    "category": "projects",
+    "caption": "Medical Outreach Project, Volta Region communities",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2023/11/IMG_0558-scaled.jpg",
+    "bytes": 981031,
+    "width": 2560,
+    "height": 1707
+  },
+  {
+    "file": "/assets/projects/medical/medical-outreach-06.jpg",
+    "category": "projects",
+    "caption": "Medical Outreach Project, Volta Region communities",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2023/11/IMG_0562-scaled.jpg",
+    "bytes": 567114,
+    "width": 2560,
+    "height": 1707
+  },
+  {
+    "file": "/assets/projects/medical/medical-outreach-07.jpg",
+    "category": "projects",
+    "caption": "Medical Outreach Project, Volta Region communities",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2023/11/IMG_0566-scaled.jpg",
+    "bytes": 633008,
+    "width": 1707,
+    "height": 2560
+  },
+  {
+    "file": "/assets/projects/medical/medical-outreach-08.jpg",
+    "category": "projects",
+    "caption": "Medical Outreach Project, Volta Region communities",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2023/11/IMG_0574-scaled.jpg",
+    "bytes": 586324,
+    "width": 1707,
+    "height": 2560
+  },
+  {
+    "file": "/assets/projects/medical/medical-outreach-09.jpg",
+    "category": "projects",
+    "caption": "Medical Outreach Project, Volta Region communities",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2023/11/IMG_0576-scaled.jpg",
+    "bytes": 766463,
+    "width": 1707,
+    "height": 2560
+  },
+  {
+    "file": "/assets/projects/medical/medical-outreach-10.jpg",
+    "category": "projects",
+    "caption": "Medical Outreach Project, Volta Region communities",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2023/11/IMG_0579-scaled.jpg",
+    "bytes": 589290,
+    "width": 2560,
+    "height": 1707
+  },
+  {
+    "file": "/assets/projects/medical/medical-outreach-11.jpg",
+    "category": "projects",
+    "caption": "Medical Outreach Project, Volta Region communities",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2023/11/IMG_0584-scaled.jpg",
+    "bytes": 872697,
+    "width": 2560,
+    "height": 1707
+  },
+  {
+    "file": "/assets/projects/medical/medical-outreach-12.jpg",
+    "category": "projects",
+    "caption": "Medical Outreach Project, Volta Region communities",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2023/11/IMG_0590-scaled.jpg",
+    "bytes": 814271,
+    "width": 2560,
+    "height": 1707
+  },
+  {
+    "file": "/assets/projects/medical/medical-outreach-13.jpg",
+    "category": "projects",
+    "caption": "Medical Outreach Project, Volta Region communities",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2023/11/IMG_0647-scaled.jpg",
+    "bytes": 671721,
+    "width": 2560,
+    "height": 1707
+  },
+  {
+    "file": "/assets/projects/medical/medical-outreach-14.jpg",
+    "category": "projects",
+    "caption": "Medical Outreach Project, Volta Region communities",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2023/11/IMG_0649-scaled.jpg",
+    "bytes": 860176,
+    "width": 2560,
+    "height": 1707
+  },
+  {
+    "file": "/assets/projects/medical/medical-outreach-15.jpg",
+    "category": "projects",
+    "caption": "Medical Outreach Project, Volta Region communities",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2023/11/IMG_0734-scaled.jpg",
+    "bytes": 724096,
+    "width": 2560,
+    "height": 1707
+  },
+  {
+    "file": "/assets/projects/medical/medical-outreach-16.jpg",
+    "category": "projects",
+    "caption": "Medical Outreach Project, Volta Region communities",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2023/11/IMG_0776-scaled.jpg",
+    "bytes": 685485,
+    "width": 2560,
+    "height": 1707
+  },
+  {
+    "file": "/assets/projects/medical/medical-outreach-17.jpg",
+    "category": "projects",
+    "caption": "Medical Outreach Project, Volta Region communities",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2023/11/IMG_0780-scaled.jpg",
+    "bytes": 1014248,
+    "width": 2560,
+    "height": 1707
+  },
+  {
+    "file": "/assets/projects/medical/medical-outreach-18.jpg",
+    "category": "projects",
+    "caption": "Medical Outreach Project, Volta Region communities",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2023/11/IMG_0781-scaled.jpg",
+    "bytes": 938636,
+    "width": 2560,
+    "height": 1707
+  },
+  {
+    "file": "/assets/projects/medical/medical-outreach-19.jpg",
+    "category": "projects",
+    "caption": "Medical Outreach Project, Volta Region communities",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2023/11/IMG_0783-scaled.jpg",
+    "bytes": 849082,
+    "width": 2560,
+    "height": 1707
+  },
+  {
+    "file": "/assets/projects/medical/medical-outreach-20.jpg",
+    "category": "projects",
+    "caption": "Medical Outreach Project, Volta Region communities",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2023/11/IMG_0787-scaled.jpg",
+    "bytes": 903965,
+    "width": 2560,
+    "height": 1707
+  },
+  {
+    "file": "/assets/projects/medical/medical-outreach-21.jpg",
+    "category": "projects",
+    "caption": "Medical Outreach Project, Volta Region communities",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2023/11/IMG_0792-scaled.jpg",
+    "bytes": 704412,
+    "width": 2560,
+    "height": 1707
+  },
+  {
+    "file": "/assets/projects/medical/medical-outreach-22.jpg",
+    "category": "projects",
+    "caption": "Medical Outreach Project, Volta Region communities",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2023/11/IMG_0798-scaled.jpg",
+    "bytes": 886574,
+    "width": 2560,
+    "height": 1707
+  },
+  {
+    "file": "/assets/projects/medical/medical-outreach-23.jpg",
+    "category": "projects",
+    "caption": "Medical Outreach Project, Volta Region communities",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2023/11/IMG_0842-scaled.jpg",
+    "bytes": 608198,
+    "width": 2560,
+    "height": 1707
+  },
+  {
+    "file": "/assets/projects/medical/medical-outreach-24.jpg",
+    "category": "projects",
+    "caption": "Medical Outreach Project, Volta Region communities",
+    "sourceUrl": "https://globalvolunteerscorps.org/wp-content/uploads/2023/11/IMG_0862-scaled.jpg",
+    "bytes": 711913,
+    "width": 1707,
+    "height": 2560
+  }
+]

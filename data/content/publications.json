@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "title": "Agomeda ICT Project Proposal — Digital Literacy Drive",
+    "description": "Project proposal for the Digital Literacy Drive (DLD): a six-month ICT project (January–June 2025) to bridge the digital gap in Agomeda, Dangme West, Greater Accra Region, using solar energy for sustainability.",
+    "type": "Project proposal",
+    "file_url": "/assets/publications/agomeda-ict-project-proposal.pdf",
+    "cover": "/assets/projects/agomeda/agomeda-ict-02.jpeg",
+    "published_at": "2025-01-01",
+    "status": "published"
+  },
+  {
+    "id": 2,
+    "title": "Medical Outreach Project — Programme Brief",
+    "description": "Overview of GVC's medical outreach and relief response to communities in the Volta Region affected by the Akosombo Dam spillage in October 2023.",
+    "type": "Programme brief",
+    "file_url": "",
+    "cover": "/assets/projects/medical/medical-outreach-01.jpg",
+    "published_at": "2023-11-20",
+    "status": "published"
+  }
+]

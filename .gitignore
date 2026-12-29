@@ -1,0 +1,36 @@
+# dependencies
+node_modules/
+
+# next.js
+.next/
+out/
+next-env.d.ts
+
+# unit-test build output
+.test-build/
+
+# local environment
+.env.local
+.env
+
+# runtime database & private data
+data/gvc.db
+data/gvc.db-*
+data/private-cv/*
+!data/private-cv/.gitkeep
+
+# backups
+backups/
+
+# runtime uploads (keep folder)
+public/uploads/*
+!public/uploads/.gitkeep
+
+# misc
+.DS_Store
+*.log
+tsconfig.tsbuildinfo
+
+# tool / editor folders
+.freebuff/
+.cloud-attachments/

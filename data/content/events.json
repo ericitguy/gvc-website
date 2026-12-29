@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "slug": "naefop-launch-accra",
+    "title": "Launch of the National Artisans Empowerment and Formalization Project (NAEFOP)",
+    "event_date": "2025-10-23",
+    "location": "Tang Palace Hotel, Accra",
+    "cover": "/assets/events/naefop-launch-01.jpg",
+    "status": "published",
+    "description": "Global Volunteers Corps-Ghana launched NAEFOP under the theme \"Crafting a Better Future: Formalizing Skills, Empowering Lives\". The launch brought together the Ministry of Trade, the Office of the Registrar of Companies, the Ghana Revenue Authority, the Ghana Enterprises Agency, NEIP, MASLOC, the National Youth Authority and Star-Ghana Foundation."
+  },
+  {
+    "id": 2,
+    "slug": "international-youth-day-2024",
+    "title": "International Youth Day Celebration",
+    "event_date": "2024-08-12",
+    "location": "Accra, Ghana",
+    "cover": "/assets/news/gvc-celebrated-the-international-youth-day-in-a-grand-style.jpg",
+    "status": "published",
+    "description": "GVC celebrated International Youth Day with young people and partners, highlighting the role of youth volunteerism and active citizenship."
+  },
+  {
+    "id": 3,
+    "slug": "nsawam-prisons-outreach-2024",
+    "title": "Nsawam Prisons Outreach with The Church of Pentecost",
+    "event_date": "2024-09-28",
+    "location": "Nsawam Prisons, Eastern Region",
+    "cover": "/assets/news/global-volunteers-corps-and-the-church-of-pentecost-visit-nsawam-prisons-donate-items-to-inmates.jpg",
+    "status": "published",
+    "description": "GVC and the Pokrom District of The Church of Pentecost visited Nsawam Prisons to offer spiritual support and donate essential supplies to inmates."
+  },
+  {
+    "id": 4,
+    "slug": "weija-leprosarium-visit-2024",
+    "title": "Weija Leprosarium Visit",
+    "event_date": "2024-11-01",
+    "location": "Weija Leprosarium, Accra",
+    "cover": "/assets/news/global-volunteers-corps-visits-weija-leprosarium-in-accra.jpg",
+    "status": "published",
+    "description": "GVC visited the Weija Leprosarium with visitors from the USA for a familiarisation tour and a donation in support of the residents."
+  }
+]

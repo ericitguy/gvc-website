@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "name": "Stephen Kwaku Darku",
+    "position": "President",
+    "photo": "/assets/leadership/stephen-kwaku-darku.jpg",
+    "email": "",
+    "position_order": 1,
+    "status": "published",
+    "bio": "Stephen Kwaku Darku is an accomplished professional with nearly two decades of expertise in Ghana's land management and administration sector. He serves as Head of Public Affairs for the Gbawe Customary Lands Secretariat of the Land Administration Project (LAP).\n\nA certified Global Networker and Senator of Junior Chamber International (JCI), Stephen has held several key positions in JCI Ghana, including Local Organization President, National Vice President, National General Secretary and Executive Vice President. In 2017 he was elected National President, where he led a national project centred on active citizenship and volunteerism. He initiated the development of a National Volunteerism Strategy for Ghana, working with the Office of the Vice President, the Office of the Speaker of Parliament, the Office of the Chief Justice, the Ministry of Youth and Sports, the National Youth Authority and United Nations Volunteers. In December 2017 he facilitated a Memorandum of Understanding between JCI Ghana and the National Commission for Civic Education (NCCE).\n\nStephen is also an entrepreneur active in agriculture, tourism and media management, and has travelled to more than 20 countries. Through Français Pour Tous, his education enterprise, he advocates for the learning and promotion of the French language in Ghana.\n\nHe holds a Master's degree in Public Administration from the University of Ghana, a degree in Marketing from the University of Cape Coast, and a certificate in Journalism from the Ghana Institute of Journalism."
+  },
+  {
+    "id": 2,
+    "name": "Grace Yaa Ackah",
+    "position": "Country Director – Ghana",
+    "photo": "/assets/leadership/grace-yaa-ackah.jpg",
+    "email": "",
+    "position_order": 2,
+    "status": "published",
+    "bio": "Grace Antiyaa Ackah is a business professional with a background in finance, sales management and entrepreneurship. She holds a Bachelor of Commerce from the University of Cape Coast, an MBA in Finance from the University of Ghana, and has studied at the UC Berkeley Haas School of Business.\n\nShe began her career as Deputy Manager at Pep Ghana Ltd, then served as Sales Manager at ShopRite Ghana. She later became Country Director for Ghana and Nigeria at FM Cosmetics. Grace founded Grapa Company Ltd, where she is CEO, and established Grapa Care International to provide care and support to vulnerable communities. She also founded the Greda Foundation.\n\nGrace served on the fundraising committee for the 2013 World Cup fundraising, appointed by the Ministry of Youth and Sports. In 2022 her company was entrusted by the Ministry of Youth and Sports to raise funds for the Black Stars ahead of the World Cup."
+  },
+  {
+    "id": 3,
+    "name": "Eric Appiah",
+    "position": "Environmental Sustainability and IT Director",
+    "photo": "/assets/leadership/eric-appiah.jpg",
+    "email": "",
+    "position_order": 3,
+    "status": "published",
+    "bio": "Eric Appiah is an award-winning technology and sustainability professional with over a decade of experience in artificial intelligence, cybersecurity, digital transformation and ESG-driven innovation. He holds two master's degrees, in Cybersecurity and Digital Forensics, and in Environmental Sustainability and Management, and a BSc in Computer Science. He completed executive and professional programmes with Harvard Business School Online, the University of London, the World Bank Group and Google.\n\nAt GVC, Eric leads enterprise IT strategy, cybersecurity governance and the integration of sustainability principles into digital operations. He is also IT Manager at Appiah Information Technology Systems, where he has overseen delivery of more than 100 digital solutions.\n\nEric is a speaker and trainer on AI for productivity, cybersecurity leadership and the role of technology in climate action. He has contributed to platforms organised by the US Embassy in Ghana, CXO Portals UK, the Africa Digital Skills Conference, the Ghana AI Summit and ESG forums across Africa."
+  },
+  {
+    "id": 4,
+    "name": "Mayqueen Attatsitsey",
+    "position": "Project Director",
+    "photo": "/assets/leadership/mayqueen-attatsitsey.jpg",
+    "email": "",
+    "position_order": 4,
+    "status": "published",
+    "bio": "Mayqueen Attatsitsey is a certified Oracle Functional Consultant with experience in Oracle HCM Cloud implementation, administration and training. Her research interests include Human Resource Information Systems, internationalisation, strategy and corporate social responsibility. Her work has been published in the International Journal of Information Technology and Management and the African Journal of Business and Economic Research.\n\nShe is a Consulting Manager at BAIT Consulting Ltd, where she leads a team of consultants delivering Oracle solutions to organisations in Ghana, Zambia, Togo and Angola. She previously worked as a Senior Administrator and Teaching/Research Assistant at Central University.\n\nMayqueen holds a BSc in Human Resource Management from Central University and an MSc in International Business from the University of Ghana. She serves as Director of Planning, Monitoring and Evaluation at Heroes Network, a non-profit organisation focused on volunteer projects for young adults."
+  },
+  {
+    "id": 5,
+    "name": "Emmanuel Yao Amegavi Sosu",
+    "position": "International Relations Director",
+    "photo": "/assets/leadership/emmanuel-yao-amegavi-sosu.jpg",
+    "email": "",
+    "position_order": 5,
+    "status": "published",
+    "bio": "Emmanuel Amegavi Sosu is an advocate for English-French bilingualism in Ghana and holds a Bachelor of Arts in Communication Studies (Public Relations). He has a strong record in volunteerism and youth development through Junior Chamber International (JCI) Ghana, where he served as General Legal Counsel for JCI Dansoman and Local President of JCI McCarthy Hill.\n\nHe is a founder of Français Pour Tous, an institution for English-French bilingual advocacy. He worked as a French Master Trainer during the Ministry of Education's curriculum reforms, including the Standards-based Curriculum and the Common Core Programme. He has written on bilingualism in Ghana and appeared on Radio France International.\n\nEmmanuel served as SRC President of Christian Service University College, Kumasi, and as a vetting panelist for PUSAG and USAG."
+  }
+]

@@ -1,0 +1,142 @@
+[
+  {
+    "slug": "values",
+    "title": "Our Values",
+    "eyebrow": "About GVC",
+    "excerpt": "The principles that guide GVC's work: volunteerism and active citizenship, sustainable development, equity and justice, and mutual understanding.",
+    "status": "published",
+    "seo_title": "Our Values | Global Volunteers Corps",
+    "seo_description": "The values that guide Global Volunteers Corps in its work with communities and volunteers.",
+    "blocks": [
+      { "type": "pageHero", "props": { "eyebrow": "Our Values", "title": "The principles behind our work", "subtitle": "These values come directly from our mission, vision and approach.", "image": "/assets/backgrounds/hero-listen.jpg" } },
+      { "type": "cards", "props": { "eyebrow": "What we stand for", "title": "Values that shape every project", "items": [
+        { "title": "Volunteerism and active citizenship", "body": "We believe that volunteers and active citizens are catalysts for change. We mobilise people to take part in the development of their communities." },
+        { "title": "Sustainable development", "body": "We prioritise initiatives that build the long-term well-being of communities, including environmental conservation, renewable energy and agriculture." },
+        { "title": "Equity and justice", "body": "We work towards a more equitable and just world, focusing on communities that face poverty, inequality and limited access to services." },
+        { "title": "Mutual understanding", "body": "We promote cultural exchange, mutual respect and shared learning between volunteers and the communities they serve." },
+        { "title": "Collaboration", "body": "We work with local communities, grassroots organisations, partner agencies and public institutions to ensure our work is relevant and sustainable." },
+        { "title": "Integrity and inclusion", "body": "We engage volunteers from diverse backgrounds and strive for initiatives that are transparent, inclusive and accountable to the communities we serve." }
+      ] } },
+      { "type": "cta", "props": { "eyebrow": "Live these values with us", "title": "Become a volunteer.", "primary": { "label": "Apply to volunteer", "href": "/volunteer" }, "secondary": { "label": "Meet our leadership", "href": "/leadership" }, "image": "/assets/backgrounds/hero-field.jpg" } }
+    ]
+  },
+  {
+    "slug": "approach",
+    "title": "Our Approach",
+    "eyebrow": "About GVC",
+    "excerpt": "We approach volunteerism and community development with a holistic perspective, recognising the interconnectedness of social, economic and environmental factors.",
+    "status": "published",
+    "seo_title": "Our Approach | Global Volunteers Corps",
+    "seo_description": "How Global Volunteers Corps designs and delivers community-led projects.",
+    "blocks": [
+      { "type": "pageHero", "props": { "eyebrow": "Our Approach", "title": "Holistic, collaborative and built to last", "subtitle": "Our approach recognises the interconnectedness of social, economic and environmental factors.", "image": "/assets/backgrounds/hero-field.jpg" } },
+      { "type": "prose", "props": { "eyebrow": "How we work", "title": "Projects designed with communities, not for them.", "body": "We approach volunteerism and community development with a holistic perspective, recognising the interconnectedness of social, economic and environmental factors. Our projects are carefully designed to tackle pressing issues such as poverty, inequality, lack of education, healthcare disparities and environmental degradation.\n\nBy collaborating with local communities, grassroots organisations and partner agencies, we strive to ensure that our initiatives are contextually relevant, sustainable and have a lasting impact. We actively engage volunteers from diverse backgrounds, providing them with opportunities to contribute their skills, knowledge and compassion to create positive change.\n\nAcross our work we combine direct community engagement, needs assessment, local capacity building and institutional partnerships. Examples include the Volta Region medical outreach, where support followed a needs assessment with residents, and the Digital Literacy Drive, which trains local trainers so that learning continues after the project." } },
+      { "type": "cards", "props": { "eyebrow": "In practice", "title": "Four ways we deliver impact", "items": [
+        { "title": "Needs assessment", "body": "We listen to communities first. Our Volta Region response began with direct conversations with residents to identify priority needs." },
+        { "title": "Local capacity", "body": "We train local people to sustain results, such as local trainers in the Digital Literacy Drive." },
+        { "title": "Institutional partnership", "body": "We work with ministries, universities, agencies and community organisations to scale our work." },
+        { "title": "Volunteer engagement", "body": "We match volunteers' skills and compassion with real community needs." }
+      ] } },
+      { "type": "cta", "props": { "eyebrow": "Work with us", "title": "Bring your skills to a GVC project.", "primary": { "label": "Volunteer", "href": "/volunteer" }, "secondary": { "label": "Partner with us", "href": "/partnerships" }, "image": "/assets/backgrounds/hero-volunteers.jpg" } }
+    ]
+  },
+  {
+    "slug": "structure",
+    "title": "Organisational Structure",
+    "eyebrow": "About GVC",
+    "excerpt": "GVC is led by a President and directors responsible for country operations, programmes, IT and sustainability, and international relations.",
+    "status": "published",
+    "seo_title": "Organisational Structure | Global Volunteers Corps",
+    "seo_description": "The leadership structure of Global Volunteers Corps.",
+    "blocks": [
+      { "type": "pageHero", "props": { "eyebrow": "Organisational Structure", "title": "Leadership and governance", "subtitle": "GVC's executive team leads the organisation's operations, programmes and partnerships.", "image": "/assets/backgrounds/hero-community.jpg" } },
+      { "type": "cards", "props": { "eyebrow": "Executive leadership", "title": "Functions of the executive team", "items": [
+        { "title": "President", "body": "Provides overall leadership, represents GVC in partnerships and public engagements, and guides strategy." },
+        { "title": "Country Director – Ghana", "body": "Leads country operations and partnerships in Ghana, where GVC's active programmes are based." },
+        { "title": "Project Director", "body": "Oversees planning, monitoring and delivery of GVC projects and programmes." },
+        { "title": "Environmental Sustainability and IT Director", "body": "Leads IT strategy, digital programmes, cybersecurity governance and environmental sustainability." },
+        { "title": "International Relations Director", "body": "Leads international relations, diaspora engagement and collaborations." }
+      ] } },
+      { "type": "team", "props": { "eyebrow": "Leadership", "title": "Meet the executive team" } },
+      { "type": "cta", "props": { "eyebrow": "Contact", "title": "Speak with the GVC team.", "primary": { "label": "Contact us", "href": "/contact" }, "secondary": { "label": "Partnerships", "href": "/partnerships" }, "image": "/assets/backgrounds/hero-listen.jpg" } }
+    ]
+  },
+  {
+    "slug": "global-presence",
+    "title": "Our Global Presence",
+    "eyebrow": "About GVC",
+    "excerpt": "GVC is headquartered in Accra, Ghana, with active programmes across the Volta Region and Greater Accra Region, and a growing diaspora network.",
+    "status": "published",
+    "seo_title": "Our Global Presence | Global Volunteers Corps",
+    "seo_description": "Where Global Volunteers Corps works: Accra headquarters, Volta Region and Greater Accra programmes, and the Ghana Diaspora Volunteerism Initiative.",
+    "blocks": [
+      { "type": "pageHero", "props": { "eyebrow": "Global Presence", "title": "Rooted in Ghana, connected to the world", "subtitle": "GVC's active programmes are based in Ghana, with a growing network of volunteers and diaspora professionals worldwide.", "image": "/assets/backgrounds/hero-outreach.jpg" } },
+      { "type": "map", "props": { "eyebrow": "Where we work", "title": "Our locations in Ghana", "subtitle": "Select a location to see GVC activity in that area." } },
+      { "type": "cards", "props": { "eyebrow": "Regions", "title": "Programme regions", "items": [
+        { "title": "Greater Accra Region", "body": "GVC headquarters at the World Trade Center, Accra. Programmes include the Digital Literacy Drive in Agomeda (Dangme West) and community outreach." },
+        { "title": "Volta Region", "body": "Medical Outreach in seven communities — Battor, Dekukope, Aveyime, Degorme, Mepe, Dadome and Nyatikpo — and environmental engagement in Ho." },
+        { "title": "Diaspora network", "body": "The Ghana Diaspora Volunteerism Initiative, endorsed by the Diaspora Affairs Office of the President, connects Ghanaians abroad with development efforts at home." }
+      ] } },
+      { "type": "cta", "props": { "eyebrow": "Connect", "title": "Volunteer from anywhere, or on the ground in Ghana.", "primary": { "label": "Become a volunteer", "href": "/volunteer" }, "secondary": { "label": "Read impact stories", "href": "/impact" }, "image": "/assets/backgrounds/hero-volunteers.jpg" } }
+    ]
+  },
+  {
+    "slug": "get-involved",
+    "title": "Get Involved",
+    "eyebrow": "Take action",
+    "excerpt": "Volunteer, partner, or support GVC's work in Ghana and beyond.",
+    "status": "published",
+    "seo_title": "Get Involved | Global Volunteers Corps",
+    "seo_description": "Volunteer, partner or support Global Volunteers Corps.",
+    "blocks": [
+      { "type": "pageHero", "props": { "eyebrow": "Get Involved", "title": "Join a global group of volunteers and active citizens", "subtitle": "Whether you are a student, a professional or a retiree, there are ways to contribute your skills and time to meaningful volunteer projects.", "image": "/assets/backgrounds/hero-volunteers.jpg", "cta": { "label": "Apply to volunteer", "href": "/volunteer" } } },
+      { "type": "cards", "props": { "eyebrow": "Ways to participate", "title": "Three pathways", "items": [
+        { "title": "Become a volunteer", "body": "Join a project in education, health, sustainable development or cultural exchange. On-site and remote roles are available.", "link": { "label": "Volunteer with GVC", "href": "/volunteer" } },
+        { "title": "Partner with us", "body": "Institutional, corporate, development and community partners can collaborate on programmes and initiatives.", "link": { "label": "Partnerships", "href": "/partnerships" } },
+        { "title": "Support our work", "body": "Support a GVC initiative through resources, expertise or in-kind contributions.", "link": { "label": "Support GVC", "href": "/support" } }
+      ] } },
+      { "type": "programs", "props": { "eyebrow": "Our work", "title": "Choose a focus area" } },
+      { "type": "cta", "props": { "eyebrow": "Questions?", "title": "Talk to the GVC team.", "primary": { "label": "Contact us", "href": "/contact" }, "secondary": { "label": "Volunteer FAQ", "href": "/volunteer" }, "image": "/assets/backgrounds/hero-community.jpg" } }
+    ]
+  },
+  {
+    "slug": "support",
+    "title": "Support Our Work",
+    "eyebrow": "Get involved",
+    "excerpt": "Support GVC initiatives with resources, expertise or in-kind contributions. Contact the team to discuss giving.",
+    "status": "published",
+    "seo_title": "Support Our Work | Global Volunteers Corps",
+    "seo_description": "Support Global Volunteers Corps initiatives.",
+    "blocks": [
+      { "type": "pageHero", "props": { "eyebrow": "Support GVC", "title": "Invest in community-led change", "subtitle": "GVC works with communities in Ghana. Support from individuals and organisations helps us deliver projects in education, health, sustainable development and cultural exchange.", "image": "/assets/backgrounds/hero-field.jpg" } },
+      { "type": "prose", "props": { "eyebrow": "How to give", "title": "Discuss a contribution with our team", "body": "GVC does not collect payments through this website. To discuss a financial contribution, an in-kind donation, or support for a specific initiative such as the Digital Literacy Drive or the Medical Outreach Project, please contact our team directly.\n\nEmail: info@globalvolunteercorps.org\nPhone: +233 24 347 3922\nOffice: First Floor, World Trade Center, Accra, Ghana" } },
+      { "type": "cta", "props": { "eyebrow": "Contact", "title": "Reach the GVC team to discuss giving.", "primary": { "label": "Contact us", "href": "/contact" }, "secondary": { "label": "Read our reports", "href": "/publications" }, "image": "/assets/projects/medical/medical-outreach-03.jpg" } }
+    ]
+  },
+  {
+    "slug": "privacy",
+    "title": "Privacy Policy",
+    "eyebrow": "Legal",
+    "excerpt": "How Global Volunteers Corps collects, uses and protects personal information.",
+    "status": "published",
+    "seo_title": "Privacy Policy | Global Volunteers Corps",
+    "seo_description": "GVC privacy policy and data protection statement.",
+    "blocks": [
+      { "type": "pageHero", "props": { "eyebrow": "Legal", "title": "Privacy Policy", "subtitle": "How Global Volunteers Corps handles personal information." } },
+      { "type": "prose", "props": { "title": "Your privacy", "body": "Global Volunteers Corps respects your privacy. This policy explains what personal data we collect through this website, why we collect it, and how we protect it.\n\nWhat we collect: When you submit a volunteer application, contact form, partnership inquiry or newsletter subscription, we collect the information you provide, such as your name, email address, telephone number, country, skills and motivation. We also collect anonymous, aggregated usage data to understand how the website is used.\n\nHow we use it: We use your information to respond to your inquiry, process volunteer applications, manage partnerships and send updates you have asked for. We do not sell personal data.\n\nLegal basis and retention: We process data with your consent and to serve legitimate organisational purposes. We keep data only as long as needed for the purpose for which it was provided.\n\nAccess and deletion: You may request access to, correction of, or deletion of your personal data at any time by emailing info@globalvolunteercorps.org.\n\nGhana Data Protection Act: We manage personal data in line with Ghana's Data Protection Act, 2012 (Act 843). Where we process data of people outside Ghana, we apply the principles of the data protection laws that apply to them.\n\nSecurity: We use role-based access control, secure authentication and encryption of session data to protect personal information. Only authorised staff can access submissions.\n\nCookies: This website uses only the cookies needed for its core security and session functions. Analytics data is collected without identifying individual users." } }
+    ]
+  },
+  {
+    "slug": "terms",
+    "title": "Terms and Conditions",
+    "eyebrow": "Legal",
+    "excerpt": "The terms that govern your use of the Global Volunteers Corps website.",
+    "status": "published",
+    "seo_title": "Terms and Conditions | Global Volunteers Corps",
+    "seo_description": "Terms and conditions for the use of the Global Volunteers Corps website.",
+    "blocks": [
+      { "type": "pageHero", "props": { "eyebrow": "Legal", "title": "Terms and Conditions", "subtitle": "Please read these terms before using this website." } },
+      { "type": "prose", "props": { "title": "Use of this website", "body": "By using the Global Volunteers Corps website you agree to these terms. This website provides information about GVC, its programmes, projects, publications and ways to get involved.\n\nContent: We work to keep information accurate and current. Content is provided for general information. If you find an error, please contact info@globalvolunteercorps.org.\n\nIntellectual property: The GVC name, logo, text, photographs and publications on this website belong to Global Volunteers Corps or are used with permission. Where third-party images are used, rights have not been confirmed and they are flagged for approval.\n\nSubmitted content: When you submit a form you confirm that the information is accurate and that you have the right to share it. Applications and inquiries are reviewed by authorised GVC staff.\n\nExternal links: This website links to external platforms such as YouTube for video content. GVC is not responsible for the content or privacy practices of external sites.\n\nLimitation of liability: GVC provides this website without warranties of any kind. We are not liable for losses arising from use of the site.\n\nChanges: We may update these terms. Continued use of the website means you accept the current terms." } }
+    ]
+  }
+]

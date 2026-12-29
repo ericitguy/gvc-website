@@ -1,0 +1,2654 @@
+{
+  "settings": {
+    "siteName": "Global Volunteers Corps",
+    "shortName": "GVC",
+    "tagline": "Volunteerism and active citizenship for positive social change",
+    "legalName": "Global Volunteers Corps (GVC)",
+    "founded": "2023",
+    "mission": "To empower individuals and communities through volunteerism, fostering sustainable development, and creating a more equitable and just world.",
+    "vision": "To create a world where every community is empowered to thrive and where individuals come together to make a positive impact on a global scale.",
+    "email": "info@globalvolunteercorps.org",
+    "phone": "+233 24 347 3922",
+    "phoneRaw": "+233243473922",
+    "addressLine1": "First Floor, World Trade Center",
+    "addressLine2": "Accra, Ghana",
+    "officeHours": "Monday to Friday, 09:00 – 17:00 GMT",
+    "social": {
+      "facebook": "",
+      "x": "",
+      "instagram": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "stats": [
+      {
+        "value": "2023",
+        "label": "Year established",
+        "note": "Registered international NGO"
+      },
+      {
+        "value": "7",
+        "label": "Volta Region communities reached",
+        "note": "Medical Outreach, 2023"
+      },
+      {
+        "value": "4",
+        "label": "Core focus areas",
+        "note": "Sustainable development, education, health, cultural exchange"
+      },
+      {
+        "value": "30",
+        "label": "Seat digital learning centre planned",
+        "note": "Digital Literacy Drive, Agomeda"
+      }
+    ],
+    "seoTitle": "Global Volunteers Corps | Volunteerism for positive social change",
+    "seoDescription": "Global Volunteers Corps (GVC) is an international NGO founded in 2023 that mobilises volunteers for community-led projects in education, health and culture.",
+    "analyticsEnabled": "true",
+    "newsletterBlurb": "Receive updates on GVC programmes, community stories and volunteer opportunities.",
+    "footerNote": "Global Volunteers Corps (GVC) is an international non-governmental organisation dedicated to promoting volunteerism and active citizenship for positive social change."
+  },
+  "leadership": [
+    {
+      "id": 1,
+      "name": "Stephen Kwaku Darku",
+      "position": "President",
+      "photo": "/assets/leadership/stephen-kwaku-darku.jpg",
+      "email": "",
+      "position_order": 1,
+      "status": "published",
+      "bio": "Stephen Kwaku Darku is an accomplished professional with nearly two decades of expertise in Ghana's land management and administration sector. He serves as Head of Public Affairs for the Gbawe Customary Lands Secretariat of the Land Administration Project (LAP).\n\nA certified Global Networker and Senator of Junior Chamber International (JCI), Stephen has held several key positions in JCI Ghana, including Local Organization President, National Vice President, National General Secretary and Executive Vice President. In 2017 he was elected National President, where he led a national project centred on active citizenship and volunteerism. He initiated the development of a National Volunteerism Strategy for Ghana, working with the Office of the Vice President, the Office of the Speaker of Parliament, the Office of the Chief Justice, the Ministry of Youth and Sports, the National Youth Authority and United Nations Volunteers. In December 2017 he facilitated a Memorandum of Understanding between JCI Ghana and the National Commission for Civic Education (NCCE).\n\nStephen is also an entrepreneur active in agriculture, tourism and media management, and has travelled to more than 20 countries. Through Français Pour Tous, his education enterprise, he advocates for the learning and promotion of the French language in Ghana.\n\nHe holds a Master's degree in Public Administration from the University of Ghana, a degree in Marketing from the University of Cape Coast, and a certificate in Journalism from the Ghana Institute of Journalism."
+    },
+    {
+      "id": 2,
+      "name": "Grace Yaa Ackah",
+      "position": "Country Director – Ghana",
+      "photo": "/assets/leadership/grace-yaa-ackah.jpg",
+      "email": "",
+      "position_order": 2,
+      "status": "published",
+      "bio": "Grace Antiyaa Ackah is a business professional with a background in finance, sales management and entrepreneurship. She holds a Bachelor of Commerce from the University of Cape Coast, an MBA in Finance from the University of Ghana, and has studied at the UC Berkeley Haas School of Business.\n\nShe began her career as Deputy Manager at Pep Ghana Ltd, then served as Sales Manager at ShopRite Ghana. She later became Country Director for Ghana and Nigeria at FM Cosmetics. Grace founded Grapa Company Ltd, where she is CEO, and established Grapa Care International to provide care and support to vulnerable communities. She also founded the Greda Foundation.\n\nGrace served on the fundraising committee for the 2013 World Cup fundraising, appointed by the Ministry of Youth and Sports. In 2022 her company was entrusted by the Ministry of Youth and Sports to raise funds for the Black Stars ahead of the World Cup."
+    },
+    {
+      "id": 3,
+      "name": "Eric Appiah",
+      "position": "Environmental Sustainability and IT Director",
+      "photo": "/assets/leadership/eric-appiah.jpg",
+      "email": "",
+      "position_order": 3,
+      "status": "published",
+      "bio": "Eric Appiah is an award-winning technology and sustainability professional with over a decade of experience in artificial intelligence, cybersecurity, digital transformation and ESG-driven innovation. He holds two master's degrees, in Cybersecurity and Digital Forensics, and in Environmental Sustainability and Management, and a BSc in Computer Science. He completed executive and professional programmes with Harvard Business School Online, the University of London, the World Bank Group and Google.\n\nAt GVC, Eric leads enterprise IT strategy, cybersecurity governance and the integration of sustainability principles into digital operations. He is also IT Manager at Appiah Information Technology Systems, where he has overseen delivery of more than 100 digital solutions.\n\nEric is a speaker and trainer on AI for productivity, cybersecurity leadership and the role of technology in climate action. He has contributed to platforms organised by the US Embassy in Ghana, CXO Portals UK, the Africa Digital Skills Conference, the Ghana AI Summit and ESG forums across Africa."
+    },
+    {
+      "id": 4,
+      "name": "Mayqueen Attatsitsey",
+      "position": "Project Director",
+      "photo": "/assets/leadership/mayqueen-attatsitsey.jpg",
+      "email": "",
+      "position_order": 4,
+      "status": "published",
+      "bio": "Mayqueen Attatsitsey is a certified Oracle Functional Consultant with experience in Oracle HCM Cloud implementation, administration and training. Her research interests include Human Resource Information Systems, internationalisation, strategy and corporate social responsibility. Her work has been published in the International Journal of Information Technology and Management and the African Journal of Business and Economic Research.\n\nShe is a Consulting Manager at BAIT Consulting Ltd, where she leads a team of consultants delivering Oracle solutions to organisations in Ghana, Zambia, Togo and Angola. She previously worked as a Senior Administrator and Teaching/Research Assistant at Central University.\n\nMayqueen holds a BSc in Human Resource Management from Central University and an MSc in International Business from the University of Ghana. She serves as Director of Planning, Monitoring and Evaluation at Heroes Network, a non-profit organisation focused on volunteer projects for young adults."
+    },
+    {
+      "id": 5,
+      "name": "Emmanuel Yao Amegavi Sosu",
+      "position": "International Relations Director",
+      "photo": "/assets/leadership/emmanuel-yao-amegavi-sosu.jpg",
+      "email": "",
+      "position_order": 5,
+      "status": "published",
+      "bio": "Emmanuel Amegavi Sosu is an advocate for English-French bilingualism in Ghana and holds a Bachelor of Arts in Communication Studies (Public Relations). He has a strong record in volunteerism and youth development through Junior Chamber International (JCI) Ghana, where he served as General Legal Counsel for JCI Dansoman and Local President of JCI McCarthy Hill.\n\nHe is a founder of Français Pour Tous, an institution for English-French bilingual advocacy. He worked as a French Master Trainer during the Ministry of Education's curriculum reforms, including the Standards-based Curriculum and the Common Core Programme. He has written on bilingualism in Ghana and appeared on Radio France International.\n\nEmmanuel served as SRC President of Christian Service University College, Kumasi, and as a vetting panelist for PUSAG and USAG."
+    }
+  ],
+  "programs": [
+    {
+      "id": 1,
+      "slug": "sustainable-development",
+      "title": "Sustainable Development Initiatives",
+      "area": "Sustainable Development",
+      "icon": "Leaf",
+      "summary": "Projects that promote sustainable development, including community development, environmental conservation, renewable energy and agriculture.",
+      "cover": "/assets/backgrounds/hero-field.jpg",
+      "body": "GVC prioritises projects that promote sustainable development, such as community development, environmental conservation, renewable energy and agriculture. By engaging in these initiatives, volunteers contribute to the long-term well-being of communities and help build a more sustainable future.\n\nOur work in this area includes collaboration on land reclamation and afforestation, and the use of solar energy to power community digital infrastructure.",
+      "objectives": "Promote community-led sustainable development.\nSupport environmental conservation and afforestation.\nIntegrate renewable energy into community projects.\nStrengthen sustainable agriculture and livelihoods.",
+      "activities": "Land reclamation and afforestation collaboration with the Desert Research Institute and World Vision, and with state institutions.\nSolar-powered digital learning infrastructure under the Digital Literacy Drive.\nArtisan formalisation and skills development through NAEFOP.",
+      "beneficiaries": "Communities facing environmental degradation, artisans in the informal sector, students and community members.",
+      "coverage": "Ghana — Accra, Volta Region (Ho) and Agomeda (Dangme West, Greater Accra Region).",
+      "results": "Strategic collaboration formed with the Desert Research Institute and World Vision on land reclamation and afforestation. The Digital Literacy Drive was designed to run on renewable solar energy.",
+      "status": "published",
+      "position": 1
+    },
+    {
+      "id": 2,
+      "slug": "education-and-youth-empowerment",
+      "title": "Education and Youth Empowerment",
+      "area": "Education and Youth",
+      "icon": "GraduationCap",
+      "summary": "Access to quality education, mentorship programmes and skills training opportunities for young people.",
+      "cover": "/assets/projects/agomeda/agomeda-ict-01.jpeg",
+      "body": "We believe in the power of education to transform lives. GVC volunteers take part in projects that support access to quality education, provide mentorship programmes, and develop skills training opportunities for young people. By investing in education and empowering youth, we aim to create a brighter future for generations to come.\n\nGVC works with universities, schools and public institutions to promote volunteerism in academia and to expand digital literacy.",
+      "objectives": "Improve access to quality education.\nExpand digital literacy among students, educators and community members.\nPromote volunteerism in academia through partnerships and Memoranda of Understanding.\nBuild skills for employability and enterprise.",
+      "activities": "Digital Literacy Drive (DLD) and the Agomeda community ICT centre.\nEngagements with the Ministry of Education, the University of Ghana, UEW, UPSA and GBC.\nInternational Youth Day celebrations and youth volunteerism advocacy.",
+      "beneficiaries": "Students, educators, school administrators, parents and community members in Agomeda and neighbouring communities.",
+      "coverage": "Agomeda (Dangme West, Greater Accra Region), Winneba, Accra and partner institutions across Ghana.",
+      "results": "Digital Literacy Drive designed to renovate a 30-seat community computer centre and train local trainers to sustain digital education.",
+      "status": "published",
+      "position": 2
+    },
+    {
+      "id": 3,
+      "slug": "healthcare-and-wellbeing",
+      "title": "Healthcare and Well-being",
+      "area": "Healthcare",
+      "icon": "HeartPulse",
+      "summary": "Medical support, health education and preventive care for underserved communities.",
+      "cover": "/assets/projects/medical/medical-outreach-08.jpg",
+      "body": "GVC recognises the importance of accessible healthcare and the well-being of communities. Volunteers work alongside healthcare professionals to provide medical support, health education and preventive care initiatives.\n\nFollowing the Akosombo Dam spillage in October 2023, GVC mobilised relief and a medical outreach to affected communities in the Volta Region, including Battor, Dekukope, Aveyime, Degorme, Mepe, Dadome and Nyatikpo.",
+      "objectives": "Address urgent public health needs in underserved communities.\nProvide medical support, health education and preventive care.\nIdentify community needs through direct assessment and engagement.",
+      "activities": "Medical Outreach Project in the Volta Region.\nRelief distribution to communities affected by the Akosombo Dam spillage.\nSupport visits to Weija Leprosarium and Nsawam Prisons.",
+      "beneficiaries": "Residents of seven communities in the Volta Region affected by the Akosombo Dam spillage, and people in institutional care.",
+      "coverage": "Volta Region (Battor, Dekukope, Aveyime, Degorme, Mepe, Dadome, Nyatikpo) and Greater Accra Region.",
+      "results": "Relief items delivered and a medical outreach conducted across seven communities following needs assessment with residents.",
+      "status": "published",
+      "position": 3
+    },
+    {
+      "id": 4,
+      "slug": "cultural-exchange-and-global-understanding",
+      "title": "Cultural Exchange and Global Understanding",
+      "area": "Cultural Exchange",
+      "icon": "Globe2",
+      "summary": "Volunteer immersion, mutual understanding and connections between people from different cultures.",
+      "cover": "/assets/community/community-engagement-11.jpg",
+      "body": "GVC believes that cultural exchange fosters mutual understanding and appreciation among diverse communities. Volunteers immerse themselves in local cultures, learn from local traditions, and build connections with people from all walks of life.\n\nThis exchange of ideas and experiences promotes global understanding and contributes to a more peaceful and interconnected world. GVC also engages the Ghanaian diaspora through the Ghana Diaspora Volunteerism Initiative.",
+      "objectives": "Promote mutual understanding and respect across cultures.\nEnable volunteers to learn from local knowledge and traditions.\nEngage the Ghanaian diaspora in national development through volunteerism.",
+      "activities": "International volunteer visits, including the Weija Leprosarium visit with visitors from the USA.\nGhana Diaspora Volunteerism Initiative (GDVI), endorsed by the Diaspora Affairs Office of the President.\nCultural exchange and knowledge transfer.",
+      "beneficiaries": "Volunteers, host communities, diaspora professionals and partner institutions.",
+      "coverage": "Ghana — Accra and communities nationwide; diaspora engagement worldwide.",
+      "results": "The Ghana Diaspora Volunteerism Initiative received endorsement from the Diaspora Affairs Office of the President in 2026.",
+      "status": "published",
+      "position": 4
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "slug": "medical-outreach-project",
+      "name": "Medical Outreach Project — Volta Region",
+      "location": "Volta Region",
+      "country": "Ghana",
+      "start_date": "2023-10-23",
+      "end_date": "2023-11-30",
+      "status": "completed",
+      "program_slug": "healthcare-and-wellbeing",
+      "featured": 1,
+      "summary": "Relief distribution and a medical outreach to seven communities in the Volta Region affected by the Akosombo Dam spillage.",
+      "cover": "/assets/projects/medical/medical-outreach-08.jpg",
+      "description": "The overflow of the Akosombo Dam in October 2023 left many residents in Ghana's Volta Region homeless and exposed to severe hardship. GVC visited affected communities with relief items including drinks, biscuits, sanitary pads, water and toiletries. The team also carried out a needs assessment through direct interactions with residents, which showed pressing needs for relief items, accommodation, medical services and sanitation facilities. In response, GVC undertook a medical outreach to address public health needs in these communities.",
+      "objectives": "Provide immediate relief to communities affected by the Akosombo Dam spillage.\nAssess the needs of affected residents through direct engagement.\nDeliver medical services and public health support to affected communities.",
+      "activities": "Relief item distribution in affected communities.\nCommunity needs assessment.\nMedical outreach across seven communities: Battor, Dekukope, Aveyime, Degorme, Mepe, Dadome and Nyatikpo.",
+      "beneficiaries": "Residents of seven communities in the Volta Region affected by the spillage.",
+      "outcomes": "Relief items delivered and medical outreach completed in seven communities, supported by a documented needs assessment.",
+      "partners": "",
+      "indicators": "7 communities reached\nRelief items distributed (drinks, biscuits, sanitary pads, water and toiletries)\nNeeds assessment completed with residents",
+      "gallery": "/assets/projects/medical/medical-outreach-01.jpg|/assets/projects/medical/medical-outreach-05.jpg|/assets/projects/medical/medical-outreach-10.jpg|/assets/projects/medical/medical-outreach-14.jpg|/assets/projects/medical/medical-outreach-19.jpg|/assets/projects/medical/medical-outreach-23.jpg"
+    },
+    {
+      "id": 2,
+      "slug": "agomeda-ict-project",
+      "name": "Digital Literacy Drive — Agomeda ICT Project",
+      "location": "Agomeda, Dangme West, Greater Accra Region",
+      "country": "Ghana",
+      "start_date": "2025-01-01",
+      "end_date": "2025-06-30",
+      "status": "active",
+      "program_slug": "education-and-youth-empowerment",
+      "featured": 1,
+      "summary": "A six-month ICT project to bridge the digital gap by providing essential digital skills to underprivileged communities using renewable solar energy.",
+      "cover": "/assets/projects/agomeda/agomeda-ict-01.jpeg",
+      "description": "The Digital Literacy Drive (DLD) is an ICT project aimed at bridging the digital gap by providing essential digital skills to underprivileged communities through renewable solar energy, ensuring sustainability. The project equips participants with the knowledge and tools to use digital technologies effectively. It covers practical training, awareness programmes, access to digital resources and the integration of renewable energy solutions to power digital infrastructure.\n\nThe project targets students, educators, administrators and community members. It includes renovation of a facility owned by the Dangme West Mango Farmers Association to house a 30-seat computer workstation with internet access, training workshops, awareness campaigns, trainer development and post-training support.",
+      "objectives": "Enhance digital literacy, including basic computer skills, internet navigation, digital communication, online safety and basic software.\nProvide access to digital resources including computers, internet and educational materials.\nPromote awareness of digital literacy and its impact on personal and professional development.\nCreate sustainable learning environments by training local trainers.",
+      "activities": "Renovation of a 30-seat community ICT centre.\nWorkshops and hands-on digital skills training.\nAwareness campaigns and community outreach.\nTraining of local volunteer trainers.\nInstallation of security equipment and post-training support.",
+      "beneficiaries": "Students from Agomeda and neighbouring communities, educators, administrators, parents and community members.",
+      "outcomes": "Community resource centre equipped; training materials and workshops delivered; local trainers developed to sustain digital literacy education.",
+      "partners": "Dangme West Mango Farmers Association (facility partner)",
+      "indicators": "30-seat community computer centre\n6-month project duration (January–June 2025)\nSolar-powered digital infrastructure\nLocal trainers trained",
+      "gallery": "/assets/projects/agomeda/agomeda-ict-01.jpeg|/assets/projects/agomeda/agomeda-ict-02.jpeg|/assets/projects/agomeda/agomeda-ict-03.jpg|/assets/projects/agomeda/agomeda-ict-04.jpg"
+    },
+    {
+      "id": 3,
+      "slug": "naefop",
+      "name": "National Artisans Empowerment and Formalization Project (NAEFOP)",
+      "location": "Accra (national)",
+      "country": "Ghana",
+      "start_date": "2025-10-23",
+      "end_date": "",
+      "status": "active",
+      "program_slug": "sustainable-development",
+      "featured": 1,
+      "summary": "A national initiative to empower Ghana's artisans, formalise their work and connect them to sustainable livelihoods and growth opportunities.",
+      "cover": "/assets/events/naefop-launch-01.jpg",
+      "description": "Global Volunteers Corps-Ghana launched NAEFOP at the Tang Palace Hotel, Accra, under the theme \"Crafting a Better Future: Formalizing Skills, Empowering Lives\". The initiative is designed to empower Ghana's artisans, formalise their work and connect them to sustainable livelihoods and national growth opportunities.\n\nThe launch brought together national stakeholders and development partners, including the Ministry of Trade, the Office of the Registrar of Companies, the Ghana Revenue Authority (GRA), the Ghana Enterprises Agency, NEIP, MASLOC, the National Youth Authority and Star-Ghana Foundation.",
+      "objectives": "Empower Ghana's artisans through formalisation.\nConnect artisans to sustainable livelihoods and national growth opportunities.\nBring together public institutions and development partners around the informal sector.",
+      "activities": "National launch at the Tang Palace Hotel, Accra.\nStakeholder engagement with ministries, agencies and development partners.\nSupport for formalisation and access to national programmes.",
+      "beneficiaries": "Artisans across Ghana's informal sector.",
+      "outcomes": "National launch completed with participation from key public institutions and development partners.",
+      "partners": "Ministry of Trade; Office of the Registrar of Companies; Ghana Revenue Authority; Ghana Enterprises Agency; NEIP; MASLOC; National Youth Authority; Star-Ghana Foundation",
+      "indicators": "National launch held on 23 October 2025\n8+ stakeholder institutions engaged",
+      "gallery": "/assets/events/naefop-launch-01.jpg|/assets/events/naefop-launch-02.jpg|/assets/events/naefop-launch-03.jpg"
+    },
+    {
+      "id": 4,
+      "slug": "ghana-diaspora-volunteerism-initiative",
+      "name": "Ghana Diaspora Volunteerism Initiative (GDVI)",
+      "location": "Ghana and diaspora network",
+      "country": "Ghana",
+      "start_date": "2026-06-20",
+      "end_date": "",
+      "status": "active",
+      "program_slug": "cultural-exchange-and-global-understanding",
+      "featured": 1,
+      "summary": "An initiative that creates pathways for Ghanaians abroad to contribute to national development through knowledge transfer, mentorship and volunteer service.",
+      "cover": "/assets/news/diaspora-affairs-office-endorses-partnership-for-ghana-diaspora-volunteerism-initiative.jpg",
+      "description": "The Diaspora Affairs Office of the President has endorsed a partnership with Global Volunteers Corps to support implementation of the Ghana Diaspora Volunteerism Initiative (GDVI). The initiative is intended to create opportunities for the Ghanaian diaspora to contribute to national development beyond financial remittances.\n\nThe initiative aligns with government efforts to engage Ghanaians living abroad and is expected to involve collaboration with government agencies, educational institutions, traditional authorities and community-based organisations. It will support skills transfer, volunteerism and community development.",
+      "objectives": "Create sustainable pathways for Ghanaians abroad to contribute to national development.\nPromote transfer of knowledge, innovation, mentorship and volunteer service.\nStrengthen collaboration between diaspora professionals and institutions in Ghana.",
+      "activities": "Partnership with the Diaspora Affairs Office of the President.\nDevelopment of volunteer deployment mechanisms and diaspora engagement programmes.\nCapacity-building initiatives and community projects.",
+      "beneficiaries": "The Ghanaian diaspora, communities in Ghana and partner institutions.",
+      "outcomes": "Partnership endorsed by the Diaspora Affairs Office of the President. Implementation activities are expected to begin following endorsement.",
+      "partners": "Diaspora Affairs Office of the President",
+      "indicators": "Partnership endorsed in June 2026\nFocus on skilled diaspora volunteer deployment",
+      "gallery": "/assets/news/diaspora-affairs-office-endorses-partnership-for-ghana-diaspora-volunteerism-initiative.jpg"
+    }
+  ],
+  "publications": [
+    {
+      "id": 1,
+      "title": "Agomeda ICT Project Proposal — Digital Literacy Drive",
+      "description": "Project proposal for the Digital Literacy Drive (DLD): a six-month ICT project (January–June 2025) to bridge the digital gap in Agomeda, Dangme West, Greater Accra Region, using solar energy for sustainability.",
+      "type": "Project proposal",
+      "file_url": "/assets/publications/agomeda-ict-project-proposal.pdf",
+      "cover": "/assets/projects/agomeda/agomeda-ict-02.jpeg",
+      "published_at": "2025-01-01",
+      "status": "published"
+    },
+    {
+      "id": 2,
+      "title": "Medical Outreach Project — Programme Brief",
+      "description": "Overview of GVC's medical outreach and relief response to communities in the Volta Region affected by the Akosombo Dam spillage in October 2023.",
+      "type": "Programme brief",
+      "file_url": "",
+      "cover": "/assets/projects/medical/medical-outreach-01.jpg",
+      "published_at": "2023-11-20",
+      "status": "published"
+    }
+  ],
+  "opportunities": [
+    {
+      "id": 1,
+      "title": "Sustainable Development Volunteer",
+      "location": "Ghana (Accra and field locations)",
+      "mode": "On-site or remote support",
+      "commitment": "Flexible — short-term or project-based",
+      "description": "Support community development, environmental conservation, renewable energy and agriculture initiatives. Volunteers contribute skills in project support, training and community engagement.",
+      "skills": "Community engagement, environmental or agricultural knowledge, project support, training.",
+      "active": 1,
+      "position_order": 1
+    },
+    {
+      "id": 2,
+      "title": "Education and Youth Mentor",
+      "location": "Agomeda, Winneba and Accra",
+      "mode": "On-site or remote",
+      "commitment": "Project-based",
+      "description": "Help expand access to quality education, digital literacy and mentorship for young people. Roles include training support, digital skills coaching and community outreach.",
+      "skills": "Teaching or training, digital skills, mentoring, youth engagement.",
+      "active": 1,
+      "position_order": 2
+    },
+    {
+      "id": 3,
+      "title": "Health and Well-being Volunteer",
+      "location": "Greater Accra and Volta Region",
+      "mode": "On-site",
+      "commitment": "Outreach-based",
+      "description": "Work alongside healthcare professionals to provide medical support, health education and preventive care in underserved communities.",
+      "skills": "Health or medical background, health education, logistics and outreach support.",
+      "active": 1,
+      "position_order": 3
+    },
+    {
+      "id": 4,
+      "title": "Cultural Exchange and Global Citizenship Volunteer",
+      "location": "Ghana and diaspora network",
+      "mode": "On-site or remote",
+      "commitment": "Flexible",
+      "description": "Take part in cultural exchange, global understanding and diaspora engagement, including the Ghana Diaspora Volunteerism Initiative.",
+      "skills": "Cross-cultural communication, languages, event support, communications.",
+      "active": 1,
+      "position_order": 4
+    }
+  ],
+  "events": [
+    {
+      "id": 1,
+      "slug": "naefop-launch-accra",
+      "title": "Launch of the National Artisans Empowerment and Formalization Project (NAEFOP)",
+      "event_date": "2025-10-23",
+      "location": "Tang Palace Hotel, Accra",
+      "cover": "/assets/events/naefop-launch-01.jpg",
+      "status": "published",
+      "description": "Global Volunteers Corps-Ghana launched NAEFOP under the theme \"Crafting a Better Future: Formalizing Skills, Empowering Lives\". The launch brought together the Ministry of Trade, the Office of the Registrar of Companies, the Ghana Revenue Authority, the Ghana Enterprises Agency, NEIP, MASLOC, the National Youth Authority and Star-Ghana Foundation."
+    },
+    {
+      "id": 2,
+      "slug": "international-youth-day-2024",
+      "title": "International Youth Day Celebration",
+      "event_date": "2024-08-12",
+      "location": "Accra, Ghana",
+      "cover": "/assets/news/gvc-celebrated-the-international-youth-day-in-a-grand-style.jpg",
+      "status": "published",
+      "description": "GVC celebrated International Youth Day with young people and partners, highlighting the role of youth volunteerism and active citizenship."
+    },
+    {
+      "id": 3,
+      "slug": "nsawam-prisons-outreach-2024",
+      "title": "Nsawam Prisons Outreach with The Church of Pentecost",
+      "event_date": "2024-09-28",
+      "location": "Nsawam Prisons, Eastern Region",
+      "cover": "/assets/news/global-volunteers-corps-and-the-church-of-pentecost-visit-nsawam-prisons-donate-items-to-inmates.jpg",
+      "status": "published",
+      "description": "GVC and the Pokrom District of The Church of Pentecost visited Nsawam Prisons to offer spiritual support and donate essential supplies to inmates."
+    },
+    {
+      "id": 4,
+      "slug": "weija-leprosarium-visit-2024",
+      "title": "Weija Leprosarium Visit",
+      "event_date": "2024-11-01",
+      "location": "Weija Leprosarium, Accra",
+      "cover": "/assets/news/global-volunteers-corps-visits-weija-leprosarium-in-accra.jpg",
+      "status": "published",
+      "description": "GVC visited the Weija Leprosarium with visitors from the USA for a familiarisation tour and a donation in support of the residents."
+    }
+  ],
+  "partners": [
+    {
+      "id": 1,
+      "name": "National Commission for Civic Education (NCCE)",
+      "type": "Institutional partner",
+      "website": "",
+      "logo": "",
+      "position_order": 1,
+      "status": "published",
+      "description": "Memorandum of Understanding to collaborate on a National Active Citizens Campaign that combines knowledge sharing, attitudinal change and active citizenship."
+    },
+    {
+      "id": 2,
+      "name": "Diaspora Affairs Office of the President",
+      "type": "Government partner",
+      "website": "",
+      "logo": "",
+      "position_order": 2,
+      "status": "published",
+      "description": "Endorsed partnership for the Ghana Diaspora Volunteerism Initiative (GDVI), engaging Ghanaians abroad in national development."
+    },
+    {
+      "id": 3,
+      "name": "Desert Research Institute (DRI)",
+      "type": "Research and environment partner",
+      "website": "",
+      "logo": "",
+      "position_order": 3,
+      "status": "published",
+      "description": "Collaboration on sustainable land reclamation and afforestation, building on a working relationship with Dr. Braimah Apambire."
+    },
+    {
+      "id": 4,
+      "name": "World Vision",
+      "type": "Development partner",
+      "website": "",
+      "logo": "",
+      "position_order": 4,
+      "status": "published",
+      "description": "Joint engagement on environmental restoration, land reclamation and afforestation in the Volta Region."
+    },
+    {
+      "id": 5,
+      "name": "The Church of Pentecost (Pokrom District)",
+      "type": "Community partner",
+      "website": "",
+      "logo": "",
+      "position_order": 5,
+      "status": "published",
+      "description": "Joint outreach to Nsawam Prisons in September 2024, offering spiritual support and essential supplies to inmates."
+    },
+    {
+      "id": 6,
+      "name": "University of Education, Winneba (UEW)",
+      "type": "Academic partner",
+      "website": "",
+      "logo": "",
+      "position_order": 6,
+      "status": "published",
+      "description": "Engagement on integrating volunteerism in academia and exploring collaboration through a Memorandum of Understanding."
+    },
+    {
+      "id": 7,
+      "name": "University of Ghana",
+      "type": "Academic partner",
+      "website": "",
+      "logo": "",
+      "position_order": 7,
+      "status": "published",
+      "description": "Engagement with the Office of the Vice Chancellor on volunteerism in academia and collaboration through a Memorandum of Understanding."
+    },
+    {
+      "id": 8,
+      "name": "University of Professional Studies, Accra (UPSA)",
+      "type": "Academic partner",
+      "website": "",
+      "logo": "",
+      "position_order": 8,
+      "status": "published",
+      "description": "Engagement with university management on integrating volunteerism in academia."
+    },
+    {
+      "id": 9,
+      "name": "Ghana Broadcasting Corporation (GBC)",
+      "type": "Media partner",
+      "website": "",
+      "logo": "",
+      "position_order": 9,
+      "status": "published",
+      "description": "Engagement on promoting volunteerism in media among young people in Ghana and exploring collaboration through a Memorandum of Understanding."
+    },
+    {
+      "id": 10,
+      "name": "Star-Ghana Foundation",
+      "type": "Development partner",
+      "website": "",
+      "logo": "",
+      "position_order": 10,
+      "status": "published",
+      "description": "Stakeholder in the launch of the National Artisans Empowerment and Formalization Project (NAEFOP)."
+    }
+  ],
+  "stories": [
+    {
+      "id": 1,
+      "slug": "volta-medical-outreach",
+      "title": "Responding to the Akosombo Dam spillage in the Volta Region",
+      "kind": "Community story",
+      "person": "",
+      "role": "",
+      "location": "Volta Region, Ghana",
+      "cover": "/assets/projects/medical/medical-outreach-05.jpg",
+      "published_at": "2023-11-20",
+      "status": "published",
+      "quote": "",
+      "body": "When the Akosombo Dam overflowed its banks in October 2023, thousands of residents in the Volta Region lost their homes and livelihoods. GVC visited affected communities with relief items and carried out a needs assessment through direct conversations with residents.\n\nThe assessment showed pressing needs for relief items, accommodation, medical services and sanitation facilities. GVC responded with a medical outreach across seven communities: Battor, Dekukope, Aveyime, Degorme, Mepe, Dadome and Nyatikpo.",
+      "related_post": "global-volunteers-corps-leaps-into-action-amidst-akosombo-dam-spillage-catastrophe"
+    },
+    {
+      "id": 2,
+      "slug": "weija-leprosarium-visit",
+      "title": "Dignity and solidarity at the Weija Leprosarium",
+      "kind": "Community story",
+      "person": "",
+      "role": "",
+      "location": "Accra, Ghana",
+      "cover": "/assets/news/global-volunteers-corps-visits-weija-leprosarium-in-accra.jpg",
+      "published_at": "2024-11-01",
+      "status": "published",
+      "quote": "",
+      "body": "On 1 November 2024, GVC visited the Weija Leprosarium in Accra together with three visitors from the USA. The Leprosarium, overseen by Father Andrew Campbell, provides a home for nearly 30 people living with the effects of leprosy.\n\nFather Campbell shared the story of the Leprosarium and led the team on a tour. The President of GVC, Stephen Kwaku Darku, presented a donation to support the residents.",
+      "related_post": "global-volunteers-corps-visits-weija-leprosarium-in-accra"
+    },
+    {
+      "id": 3,
+      "slug": "nsawam-prisons-outreach",
+      "title": "Hope and essential supplies at Nsawam Prisons",
+      "kind": "Community story",
+      "person": "",
+      "role": "",
+      "location": "Nsawam, Eastern Region",
+      "cover": "/assets/news/global-volunteers-corps-and-the-church-of-pentecost-visit-nsawam-prisons-donate-items-to-inmates.jpg",
+      "published_at": "2024-09-28",
+      "status": "published",
+      "quote": "",
+      "body": "On 28 September 2024, GVC and the Pokrom District of The Church of Pentecost visited Nsawam Prisons. Volunteers shared the word of God, prayed with inmates and held uplifting conversations.\n\nThe team donated rice, maize, soft drinks, biscuits, water, soaps and other necessities to improve the welfare of the inmates.",
+      "related_post": "global-volunteers-corps-and-the-church-of-the-pentecost-visit-nsawam-prisons-donate-items-to-inmates"
+    },
+    {
+      "id": 4,
+      "slug": "naefop-artisans",
+      "title": "Formalising skills, empowering lives: the NAEFOP launch",
+      "kind": "Programme story",
+      "person": "",
+      "role": "",
+      "location": "Accra, Ghana",
+      "cover": "/assets/events/naefop-launch-02.jpg",
+      "published_at": "2025-10-23",
+      "status": "published",
+      "quote": "",
+      "body": "Global Volunteers Corps-Ghana launched the National Artisans Empowerment and Formalization Project (NAEFOP) at the Tang Palace Hotel, Accra, under the theme \"Crafting a Better Future: Formalizing Skills, Empowering Lives\".\n\nThe launch brought together the Ministry of Trade, the Office of the Registrar of Companies, the Ghana Revenue Authority, the Ghana Enterprises Agency, NEIP, MASLOC, the National Youth Authority and Star-Ghana Foundation.",
+      "related_post": "global-volunteers-corps-ghana-successfully-launched-the-national-artisans-empowerment-and-formalization-project-naefop-at-the-tang-palace-hotel-accra"
+    }
+  ],
+  "testimonials": [],
+  "pages": [
+    {
+      "slug": "about",
+      "title": "About Global Volunteers Corps",
+      "eyebrow": "Who we are",
+      "excerpt": "Global Volunteers Corps (GVC) is an international non-governmental organisation dedicated to promoting volunteerism and active citizenship for positive social change.",
+      "template": "about",
+      "status": "published",
+      "seo_title": "About GVC | Global Volunteers Corps",
+      "seo_description": "Global Volunteers Corps (GVC) is an international NGO established in 2023 to promote volunteerism and active citizenship for positive social change.",
+      "blocks": [
+        {
+          "type": "pageHero",
+          "props": {
+            "eyebrow": "About GVC",
+            "title": "Volunteerism and active citizenship for positive social change",
+            "subtitle": "Global Volunteers Corps (GVC) is an international non-governmental organisation established in 2023 to mobilise volunteers and implement impactful projects worldwide.",
+            "image": "/assets/backgrounds/hero-community.jpg",
+            "cta": {
+              "label": "Become a volunteer",
+              "href": "/volunteer"
+            }
+          }
+        },
+        {
+          "type": "prose",
+          "props": {
+            "eyebrow": "Our story",
+            "title": "An international organisation rooted in community.",
+            "body": "Global Volunteers Corps (GVC) is an international non-governmental organisation (NGO) dedicated to promoting volunteerism and active citizenship for positive social change. Established in 2023, GVC mobilises volunteers and implements impactful projects.\n\nWe approach volunteerism and community development with a holistic perspective, recognising the interconnectedness of social, economic and environmental factors. Our projects are designed to tackle pressing issues such as poverty, inequality, lack of education, healthcare disparities and environmental degradation.\n\nBy collaborating with local communities, grassroots organisations and partner agencies, we work to ensure our initiatives are contextually relevant, sustainable and have a lasting impact. We actively engage volunteers from diverse backgrounds, giving them opportunities to contribute their skills, knowledge and compassion."
+          }
+        },
+        {
+          "type": "stats",
+          "props": {
+            "eyebrow": "At a glance",
+            "title": "Verified organisational indicators",
+            "items": [
+              {
+                "value": "2023",
+                "label": "Year established"
+              },
+              {
+                "value": "4",
+                "label": "Core focus areas"
+              },
+              {
+                "value": "7",
+                "label": "Volta Region communities reached"
+              },
+              {
+                "value": "1",
+                "label": "Country of active operations"
+              }
+            ]
+          }
+        },
+        {
+          "type": "cards",
+          "props": {
+            "eyebrow": "What guides us",
+            "title": "Mission and vision",
+            "items": [
+              {
+                "title": "Our Mission",
+                "body": "To empower individuals and communities through volunteerism, fostering sustainable development, and creating a more equitable and just world.",
+                "link": {
+                  "label": "Read our mission",
+                  "href": "/about/mission-vision"
+                }
+              },
+              {
+                "title": "Our Vision",
+                "body": "To create a world where every community is empowered to thrive and where individuals come together to make a positive impact on a global scale.",
+                "link": {
+                  "label": "Read our vision",
+                  "href": "/about/mission-vision"
+                }
+              },
+              {
+                "title": "Our Approach",
+                "body": "A holistic, collaborative approach that ensures projects are contextually relevant, sustainable and locally led.",
+                "link": {
+                  "label": "Explore our approach",
+                  "href": "/about/approach"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "team",
+          "props": {
+            "eyebrow": "Leadership",
+            "title": "The team behind GVC"
+          }
+        },
+        {
+          "type": "cta",
+          "props": {
+            "eyebrow": "Join us",
+            "title": "Together, we can empower communities and create lasting global change.",
+            "body": "Volunteer your skills, partner with us, or support a GVC initiative.",
+            "primary": {
+              "label": "Get involved",
+              "href": "/get-involved"
+            },
+            "secondary": {
+              "label": "Contact us",
+              "href": "/contact"
+            },
+            "image": "/assets/backgrounds/hero-outreach.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "history",
+      "title": "Our History",
+      "eyebrow": "About GVC",
+      "excerpt": "GVC was established in 2023 and has grown through community-led projects, institutional partnerships and national initiatives.",
+      "status": "published",
+      "seo_title": "Our History | Global Volunteers Corps",
+      "seo_description": "The history and milestones of Global Volunteers Corps since its establishment in 2023.",
+      "blocks": [
+        {
+          "type": "pageHero",
+          "props": {
+            "eyebrow": "Our History",
+            "title": "A young organisation with deep roots in service",
+            "subtitle": "GVC was established in 2023. Our founders brought decades of experience in volunteerism, active citizenship, business and public service.",
+            "image": "/assets/backgrounds/hero-listen.jpg"
+          }
+        },
+        {
+          "type": "timeline",
+          "props": {
+            "title": "Milestones",
+            "items": [
+              {
+                "date": "2023",
+                "title": "Global Volunteers Corps is established",
+                "body": "GVC is founded as an international non-governmental organisation to promote volunteerism and active citizenship for positive social change."
+              },
+              {
+                "date": "October 2023",
+                "title": "Akosombo Dam spillage response",
+                "body": "GVC mobilises relief for communities in the Volta Region and undertakes a medical outreach across seven communities."
+              },
+              {
+                "date": "July – August 2024",
+                "title": "Partnerships for volunteerism in academia and policy",
+                "body": "GVC meets the Minister of Information, UPSA, the Minister of Youth and Sports, GBC, the University of Ghana, the Minister of Education and UEW to promote volunteerism in education, media and sports."
+              },
+              {
+                "date": "September – November 2024",
+                "title": "Community outreach",
+                "body": "GVC visits Nsawam Prisons with The Church of Pentecost and the Weija Leprosarium in Accra."
+              },
+              {
+                "date": "March 2025",
+                "title": "Land reclamation and afforestation",
+                "body": "GVC joins an event in Ho organised by the Desert Research Institute and World Vision, and builds a strategic partnership for land restoration."
+              },
+              {
+                "date": "January – June 2025",
+                "title": "Digital Literacy Drive, Agomeda",
+                "body": "GVC implements a six-month ICT project to establish a solar-powered 30-seat community computer centre and train local trainers."
+              },
+              {
+                "date": "October 2025",
+                "title": "NAEFOP national launch",
+                "body": "GVC-Ghana launches the National Artisans Empowerment and Formalization Project at the Tang Palace Hotel, Accra."
+              },
+              {
+                "date": "June 2026",
+                "title": "Ghana Diaspora Volunteerism Initiative endorsed",
+                "body": "The Diaspora Affairs Office of the President endorses a partnership with GVC for the GDVI."
+              }
+            ]
+          }
+        },
+        {
+          "type": "cta",
+          "props": {
+            "eyebrow": "Be part of the story",
+            "title": "Help us write the next chapter.",
+            "primary": {
+              "label": "Volunteer with GVC",
+              "href": "/volunteer"
+            },
+            "secondary": {
+              "label": "Partner with us",
+              "href": "/partnerships"
+            },
+            "image": "/assets/backgrounds/hero-volunteers.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "mission-vision",
+      "title": "Mission and Vision",
+      "eyebrow": "About GVC",
+      "excerpt": "Our mission is to empower individuals and communities through volunteerism. Our vision is a world where every community is empowered to thrive.",
+      "status": "published",
+      "seo_title": "Mission and Vision | Global Volunteers Corps",
+      "seo_description": "The mission and vision of Global Volunteers Corps.",
+      "blocks": [
+        {
+          "type": "pageHero",
+          "props": {
+            "eyebrow": "Mission and Vision",
+            "title": "Our purpose, in our own words",
+            "subtitle": "What GVC exists to do, and the world we are working towards.",
+            "image": "/assets/backgrounds/hero-outreach.jpg"
+          }
+        },
+        {
+          "type": "prose",
+          "props": {
+            "eyebrow": "Our Mission",
+            "title": "Empowering individuals and communities through volunteerism",
+            "body": "To empower individuals and communities through volunteerism, fostering sustainable development, and creating a more equitable and just world.\n\nThrough our dedicated efforts, we aim to contribute to the development and well-being of societies around the globe."
+          }
+        },
+        {
+          "type": "prose",
+          "props": {
+            "eyebrow": "Our Vision",
+            "title": "A world where every community is empowered to thrive",
+            "body": "To create a world where every community is empowered to thrive and where individuals come together to make a positive impact on a global scale.\n\nWe envision a future where people from diverse backgrounds unite to address the world's most pressing challenges, forging connections and fostering sustainable change. We believe every person has the capacity to contribute their unique skills, knowledge and compassion to create a better world.\n\nWe envision volunteers, local communities and partner organisations working hand in hand, building bridges of understanding and collaboration. In our vision, communities are empowered with the resources, support and tools they need to overcome barriers, realise their potential and create sustainable solutions to local challenges.\n\nWe strive for a world where education, healthcare, environmental sustainability and social justice are not just ideals but fundamental rights accessible to all. We aspire to inspire individuals to embrace a global perspective, step outside their comfort zones, and take part in volunteerism that transcends borders. Together, we can create a world where everyone has the opportunity to thrive."
+          }
+        },
+        {
+          "type": "cta",
+          "props": {
+            "eyebrow": "Our vision in action",
+            "title": "Join us in bringing this vision to life.",
+            "primary": {
+              "label": "Get involved",
+              "href": "/get-involved"
+            },
+            "secondary": {
+              "label": "See our work",
+              "href": "/programs"
+            },
+            "image": "/assets/backgrounds/hero-community.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "values",
+      "title": "Our Values",
+      "eyebrow": "About GVC",
+      "excerpt": "The principles that guide GVC's work: volunteerism and active citizenship, sustainable development, equity and justice, and mutual understanding.",
+      "status": "published",
+      "seo_title": "Our Values | Global Volunteers Corps",
+      "seo_description": "The values that guide Global Volunteers Corps in its work with communities and volunteers.",
+      "blocks": [
+        {
+          "type": "pageHero",
+          "props": {
+            "eyebrow": "Our Values",
+            "title": "The principles behind our work",
+            "subtitle": "These values come directly from our mission, vision and approach.",
+            "image": "/assets/backgrounds/hero-listen.jpg"
+          }
+        },
+        {
+          "type": "cards",
+          "props": {
+            "eyebrow": "What we stand for",
+            "title": "Values that shape every project",
+            "items": [
+              {
+                "title": "Volunteerism and active citizenship",
+                "body": "We believe that volunteers and active citizens are catalysts for change. We mobilise people to take part in the development of their communities."
+              },
+              {
+                "title": "Sustainable development",
+                "body": "We prioritise initiatives that build the long-term well-being of communities, including environmental conservation, renewable energy and agriculture."
+              },
+              {
+                "title": "Equity and justice",
+                "body": "We work towards a more equitable and just world, focusing on communities that face poverty, inequality and limited access to services."
+              },
+              {
+                "title": "Mutual understanding",
+                "body": "We promote cultural exchange, mutual respect and shared learning between volunteers and the communities they serve."
+              },
+              {
+                "title": "Collaboration",
+                "body": "We work with local communities, grassroots organisations, partner agencies and public institutions to ensure our work is relevant and sustainable."
+              },
+              {
+                "title": "Integrity and inclusion",
+                "body": "We engage volunteers from diverse backgrounds and strive for initiatives that are transparent, inclusive and accountable to the communities we serve."
+              }
+            ]
+          }
+        },
+        {
+          "type": "cta",
+          "props": {
+            "eyebrow": "Live these values with us",
+            "title": "Become a volunteer.",
+            "primary": {
+              "label": "Apply to volunteer",
+              "href": "/volunteer"
+            },
+            "secondary": {
+              "label": "Meet our leadership",
+              "href": "/leadership"
+            },
+            "image": "/assets/backgrounds/hero-field.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "approach",
+      "title": "Our Approach",
+      "eyebrow": "About GVC",
+      "excerpt": "We approach volunteerism and community development with a holistic perspective, recognising the interconnectedness of social, economic and environmental factors.",
+      "status": "published",
+      "seo_title": "Our Approach | Global Volunteers Corps",
+      "seo_description": "How Global Volunteers Corps designs and delivers community-led projects.",
+      "blocks": [
+        {
+          "type": "pageHero",
+          "props": {
+            "eyebrow": "Our Approach",
+            "title": "Holistic, collaborative and built to last",
+            "subtitle": "Our approach recognises the interconnectedness of social, economic and environmental factors.",
+            "image": "/assets/backgrounds/hero-field.jpg"
+          }
+        },
+        {
+          "type": "prose",
+          "props": {
+            "eyebrow": "How we work",
+            "title": "Projects designed with communities, not for them.",
+            "body": "We approach volunteerism and community development with a holistic perspective, recognising the interconnectedness of social, economic and environmental factors. Our projects are carefully designed to tackle pressing issues such as poverty, inequality, lack of education, healthcare disparities and environmental degradation.\n\nBy collaborating with local communities, grassroots organisations and partner agencies, we strive to ensure that our initiatives are contextually relevant, sustainable and have a lasting impact. We actively engage volunteers from diverse backgrounds, providing them with opportunities to contribute their skills, knowledge and compassion to create positive change.\n\nAcross our work we combine direct community engagement, needs assessment, local capacity building and institutional partnerships. Examples include the Volta Region medical outreach, where support followed a needs assessment with residents, and the Digital Literacy Drive, which trains local trainers so that learning continues after the project."
+          }
+        },
+        {
+          "type": "cards",
+          "props": {
+            "eyebrow": "In practice",
+            "title": "Four ways we deliver impact",
+            "items": [
+              {
+                "title": "Needs assessment",
+                "body": "We listen to communities first. Our Volta Region response began with direct conversations with residents to identify priority needs."
+              },
+              {
+                "title": "Local capacity",
+                "body": "We train local people to sustain results, such as local trainers in the Digital Literacy Drive."
+              },
+              {
+                "title": "Institutional partnership",
+                "body": "We work with ministries, universities, agencies and community organisations to scale our work."
+              },
+              {
+                "title": "Volunteer engagement",
+                "body": "We match volunteers' skills and compassion with real community needs."
+              }
+            ]
+          }
+        },
+        {
+          "type": "cta",
+          "props": {
+            "eyebrow": "Work with us",
+            "title": "Bring your skills to a GVC project.",
+            "primary": {
+              "label": "Volunteer",
+              "href": "/volunteer"
+            },
+            "secondary": {
+              "label": "Partner with us",
+              "href": "/partnerships"
+            },
+            "image": "/assets/backgrounds/hero-volunteers.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "structure",
+      "title": "Organisational Structure",
+      "eyebrow": "About GVC",
+      "excerpt": "GVC is led by a President and directors responsible for country operations, programmes, IT and sustainability, and international relations.",
+      "status": "published",
+      "seo_title": "Organisational Structure | Global Volunteers Corps",
+      "seo_description": "The leadership structure of Global Volunteers Corps.",
+      "blocks": [
+        {
+          "type": "pageHero",
+          "props": {
+            "eyebrow": "Organisational Structure",
+            "title": "Leadership and governance",
+            "subtitle": "GVC's executive team leads the organisation's operations, programmes and partnerships.",
+            "image": "/assets/backgrounds/hero-community.jpg"
+          }
+        },
+        {
+          "type": "cards",
+          "props": {
+            "eyebrow": "Executive leadership",
+            "title": "Functions of the executive team",
+            "items": [
+              {
+                "title": "President",
+                "body": "Provides overall leadership, represents GVC in partnerships and public engagements, and guides strategy."
+              },
+              {
+                "title": "Country Director – Ghana",
+                "body": "Leads country operations and partnerships in Ghana, where GVC's active programmes are based."
+              },
+              {
+                "title": "Project Director",
+                "body": "Oversees planning, monitoring and delivery of GVC projects and programmes."
+              },
+              {
+                "title": "Environmental Sustainability and IT Director",
+                "body": "Leads IT strategy, digital programmes, cybersecurity governance and environmental sustainability."
+              },
+              {
+                "title": "International Relations Director",
+                "body": "Leads international relations, diaspora engagement and collaborations."
+              }
+            ]
+          }
+        },
+        {
+          "type": "team",
+          "props": {
+            "eyebrow": "Leadership",
+            "title": "Meet the executive team"
+          }
+        },
+        {
+          "type": "cta",
+          "props": {
+            "eyebrow": "Contact",
+            "title": "Speak with the GVC team.",
+            "primary": {
+              "label": "Contact us",
+              "href": "/contact"
+            },
+            "secondary": {
+              "label": "Partnerships",
+              "href": "/partnerships"
+            },
+            "image": "/assets/backgrounds/hero-listen.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "global-presence",
+      "title": "Our Global Presence",
+      "eyebrow": "About GVC",
+      "excerpt": "GVC is headquartered in Accra, Ghana, with active programmes across the Volta Region and Greater Accra Region, and a growing diaspora network.",
+      "status": "published",
+      "seo_title": "Our Global Presence | Global Volunteers Corps",
+      "seo_description": "Where Global Volunteers Corps works: Accra headquarters, Volta Region and Greater Accra programmes, and the Ghana Diaspora Volunteerism Initiative.",
+      "blocks": [
+        {
+          "type": "pageHero",
+          "props": {
+            "eyebrow": "Global Presence",
+            "title": "Rooted in Ghana, connected to the world",
+            "subtitle": "GVC's active programmes are based in Ghana, with a growing network of volunteers and diaspora professionals worldwide.",
+            "image": "/assets/backgrounds/hero-outreach.jpg"
+          }
+        },
+        {
+          "type": "map",
+          "props": {
+            "eyebrow": "Where we work",
+            "title": "Our locations in Ghana",
+            "subtitle": "Select a location to see GVC activity in that area."
+          }
+        },
+        {
+          "type": "cards",
+          "props": {
+            "eyebrow": "Regions",
+            "title": "Programme regions",
+            "items": [
+              {
+                "title": "Greater Accra Region",
+                "body": "GVC headquarters at the World Trade Center, Accra. Programmes include the Digital Literacy Drive in Agomeda (Dangme West) and community outreach."
+              },
+              {
+                "title": "Volta Region",
+                "body": "Medical Outreach in seven communities — Battor, Dekukope, Aveyime, Degorme, Mepe, Dadome and Nyatikpo — and environmental engagement in Ho."
+              },
+              {
+                "title": "Diaspora network",
+                "body": "The Ghana Diaspora Volunteerism Initiative, endorsed by the Diaspora Affairs Office of the President, connects Ghanaians abroad with development efforts at home."
+              }
+            ]
+          }
+        },
+        {
+          "type": "cta",
+          "props": {
+            "eyebrow": "Connect",
+            "title": "Volunteer from anywhere, or on the ground in Ghana.",
+            "primary": {
+              "label": "Become a volunteer",
+              "href": "/volunteer"
+            },
+            "secondary": {
+              "label": "Read impact stories",
+              "href": "/impact"
+            },
+            "image": "/assets/backgrounds/hero-volunteers.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "get-involved",
+      "title": "Get Involved",
+      "eyebrow": "Take action",
+      "excerpt": "Volunteer, partner, or support GVC's work in Ghana and beyond.",
+      "status": "published",
+      "seo_title": "Get Involved | Global Volunteers Corps",
+      "seo_description": "Volunteer, partner or support Global Volunteers Corps.",
+      "blocks": [
+        {
+          "type": "pageHero",
+          "props": {
+            "eyebrow": "Get Involved",
+            "title": "Join a global group of volunteers and active citizens",
+            "subtitle": "Whether you are a student, a professional or a retiree, there are ways to contribute your skills and time to meaningful volunteer projects.",
+            "image": "/assets/backgrounds/hero-volunteers.jpg",
+            "cta": {
+              "label": "Apply to volunteer",
+              "href": "/volunteer"
+            }
+          }
+        },
+        {
+          "type": "cards",
+          "props": {
+            "eyebrow": "Ways to participate",
+            "title": "Three pathways",
+            "items": [
+              {
+                "title": "Become a volunteer",
+                "body": "Join a project in education, health, sustainable development or cultural exchange. On-site and remote roles are available.",
+                "link": {
+                  "label": "Volunteer with GVC",
+                  "href": "/volunteer"
+                }
+              },
+              {
+                "title": "Partner with us",
+                "body": "Institutional, corporate, development and community partners can collaborate on programmes and initiatives.",
+                "link": {
+                  "label": "Partnerships",
+                  "href": "/partnerships"
+                }
+              },
+              {
+                "title": "Support our work",
+                "body": "Support a GVC initiative through resources, expertise or in-kind contributions.",
+                "link": {
+                  "label": "Support GVC",
+                  "href": "/support"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "programs",
+          "props": {
+            "eyebrow": "Our work",
+            "title": "Choose a focus area"
+          }
+        },
+        {
+          "type": "cta",
+          "props": {
+            "eyebrow": "Questions?",
+            "title": "Talk to the GVC team.",
+            "primary": {
+              "label": "Contact us",
+              "href": "/contact"
+            },
+            "secondary": {
+              "label": "Volunteer FAQ",
+              "href": "/volunteer"
+            },
+            "image": "/assets/backgrounds/hero-community.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "support",
+      "title": "Support Our Work",
+      "eyebrow": "Get involved",
+      "excerpt": "Support GVC initiatives with resources, expertise or in-kind contributions. Contact the team to discuss giving.",
+      "status": "published",
+      "seo_title": "Support Our Work | Global Volunteers Corps",
+      "seo_description": "Support Global Volunteers Corps initiatives.",
+      "blocks": [
+        {
+          "type": "pageHero",
+          "props": {
+            "eyebrow": "Support GVC",
+            "title": "Invest in community-led change",
+            "subtitle": "GVC works with communities in Ghana. Support from individuals and organisations helps us deliver projects in education, health, sustainable development and cultural exchange.",
+            "image": "/assets/backgrounds/hero-field.jpg"
+          }
+        },
+        {
+          "type": "prose",
+          "props": {
+            "eyebrow": "How to give",
+            "title": "Discuss a contribution with our team",
+            "body": "GVC does not collect payments through this website. To discuss a financial contribution, an in-kind donation, or support for a specific initiative such as the Digital Literacy Drive or the Medical Outreach Project, please contact our team directly.\n\nEmail: info@globalvolunteercorps.org\nPhone: +233 24 347 3922\nOffice: First Floor, World Trade Center, Accra, Ghana"
+          }
+        },
+        {
+          "type": "cta",
+          "props": {
+            "eyebrow": "Contact",
+            "title": "Reach the GVC team to discuss giving.",
+            "primary": {
+              "label": "Contact us",
+              "href": "/contact"
+            },
+            "secondary": {
+              "label": "Read our reports",
+              "href": "/publications"
+            },
+            "image": "/assets/projects/medical/medical-outreach-03.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "privacy",
+      "title": "Privacy Policy",
+      "eyebrow": "Legal",
+      "excerpt": "How Global Volunteers Corps collects, uses and protects personal information.",
+      "status": "published",
+      "seo_title": "Privacy Policy | Global Volunteers Corps",
+      "seo_description": "GVC privacy policy and data protection statement.",
+      "blocks": [
+        {
+          "type": "pageHero",
+          "props": {
+            "eyebrow": "Legal",
+            "title": "Privacy Policy",
+            "subtitle": "How Global Volunteers Corps handles personal information."
+          }
+        },
+        {
+          "type": "prose",
+          "props": {
+            "title": "Your privacy",
+            "body": "Global Volunteers Corps respects your privacy. This policy explains what personal data we collect through this website, why we collect it, and how we protect it.\n\nWhat we collect: When you submit a volunteer application, contact form, partnership inquiry or newsletter subscription, we collect the information you provide, such as your name, email address, telephone number, country, skills and motivation. We also collect anonymous, aggregated usage data to understand how the website is used.\n\nHow we use it: We use your information to respond to your inquiry, process volunteer applications, manage partnerships and send updates you have asked for. We do not sell personal data.\n\nLegal basis and retention: We process data with your consent and to serve legitimate organisational purposes. We keep data only as long as needed for the purpose for which it was provided.\n\nAccess and deletion: You may request access to, correction of, or deletion of your personal data at any time by emailing info@globalvolunteercorps.org.\n\nGhana Data Protection Act: We manage personal data in line with Ghana's Data Protection Act, 2012 (Act 843). Where we process data of people outside Ghana, we apply the principles of the data protection laws that apply to them.\n\nSecurity: We use role-based access control, secure authentication and encryption of session data to protect personal information. Only authorised staff can access submissions.\n\nCookies: This website uses only the cookies needed for its core security and session functions. Analytics data is collected without identifying individual users."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "terms",
+      "title": "Terms and Conditions",
+      "eyebrow": "Legal",
+      "excerpt": "The terms that govern your use of the Global Volunteers Corps website.",
+      "status": "published",
+      "seo_title": "Terms and Conditions | Global Volunteers Corps",
+      "seo_description": "Terms and conditions for the use of the Global Volunteers Corps website.",
+      "blocks": [
+        {
+          "type": "pageHero",
+          "props": {
+            "eyebrow": "Legal",
+            "title": "Terms and Conditions",
+            "subtitle": "Please read these terms before using this website."
+          }
+        },
+        {
+          "type": "prose",
+          "props": {
+            "title": "Use of this website",
+            "body": "By using the Global Volunteers Corps website you agree to these terms. This website provides information about GVC, its programmes, projects, publications and ways to get involved.\n\nContent: We work to keep information accurate and current. Content is provided for general information. If you find an error, please contact info@globalvolunteercorps.org.\n\nIntellectual property: The GVC name, logo, text, photographs and publications on this website belong to Global Volunteers Corps or are used with permission. Where third-party images are used, rights have not been confirmed and they are flagged for approval.\n\nSubmitted content: When you submit a form you confirm that the information is accurate and that you have the right to share it. Applications and inquiries are reviewed by authorised GVC staff.\n\nExternal links: This website links to external platforms such as YouTube for video content. GVC is not responsible for the content or privacy practices of external sites.\n\nLimitation of liability: GVC provides this website without warranties of any kind. We are not liable for losses arising from use of the site.\n\nChanges: We may update these terms. Continued use of the website means you accept the current terms."
+          }
+        }
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "slug": "diaspora-affairs-office-endorses-partnership-for-ghana-diaspora-volunteerism-initiative",
+      "title": "Diaspora Affairs Office endorses partnership for Ghana Diaspora Volunteerism Initiative",
+      "excerpt": "The Diaspora Affairs Office of the President has endorsed a partnership with Global Volunteers Corps to support the implementation of the Ghana Diaspora Volunteerism Initiative (GDVI). The initiative is intended to creat",
+      "content": "<p>The Diaspora Affairs Office of the President has endorsed a partnership with Global Volunteers Corps to support the implementation of the Ghana Diaspora Volunteerism Initiative (GDVI).</p>\n\n\n\n<p>The initiative is intended to create a framework through which Ghanaians living abroad can contribute skills, expertise and professional experience to development projects in Ghana through volunteer service.</p>\n<p>According to information released by the two organisations, the programme will focus on sectors including education, healthcare, agriculture, entrepreneurship, technology, environmental sustainability, youth development, tourism and community development.</p>\n<p>Under the partnership, Global Volunteers Corps will work with the Diaspora Affairs Office and other stakeholders to develop volunteer deployment mechanisms, diaspora engagement programmes, capacity-building initiatives and community projects.</p>\n\n<p>Speaking on the initiative, President of Global Volunteers Corps, Stephen Kwaku Darku, said the programme is aimed at expanding diaspora participation in national development beyond financial remittances.</p>\n\n\n\n<p>“The Ghanaian diaspora remains one of the nation's greatest assets. Through this initiative, we aim to create sustainable pathways for Ghanaians abroad to actively contribute to the development of their homeland, not only through remittances but also through the transfer of knowledge, innovation, mentorship and volunteer service,” he said.</p>\n<p>The initiative aligns with government efforts to engage Ghanaians living abroad in national development activities and strengthen collaboration between diaspora professionals and institutions in Ghana.</p>\n<p>The partnership is also expected to involve collaboration with government agencies, educational institutions, traditional authorities and community-based organisations.</p>\n<p>Global Volunteers Corps described the initiative as a platform that will support skills transfer, volunteerism and community development while strengthening engagement between Ghana and its diaspora community.</p>\n\n\n\n<p>Implementation activities are expected to begin following the endorsement by the Diaspora Affairs Office of the President.</p>\n<p>Global Volunteers Corps is an international volunteer organisation that supports programmes in areas including education, healthcare, youth development, environmental protection and community development.</p>",
+      "cover": "/assets/news/diaspora-affairs-office-endorses-partnership-for-ghana-diaspora-volunteerism-initiative.jpg",
+      "category": "News",
+      "tags": "GVC,Ghana,Volunteerism",
+      "status": "published",
+      "published_at": "2026-06-20",
+      "author": "Editorial",
+      "seo_title": "Diaspora Affairs Office endorses partnership for Ghana Diaspora Volunteerism Initiative | Global Volunteers Corps",
+      "seo_description": "The Diaspora Affairs Office of the President has endorsed a partnership with Global Volunteers Corps to support the implementation of the Ghana Diaspora Vo"
+    },
+    {
+      "slug": "global-volunteers-corps-ghana-successfully-launched-the-national-artisans-empowerment-and-formalization-project-naefop-at-the-tang-palace-hotel-accra",
+      "title": "Global Volunteers Corps-Ghana successfully launched the National Artisans Empowerment and Formalization Project (NAEFOP) at the Tang Palace Hotel, Accra.",
+      "excerpt": "A Successful Launch! Yesterday marked a significant milestone as the Global Volunteers Corps-Ghana successfully launched the National Artisans Empowerment and Formalization Project (NAEFOP) at the Tang Palace Hotel, Accr",
+      "content": "A Successful Launch!\n\n\n\nYesterday marked a significant milestone as the Global Volunteers Corps-Ghana successfully launched the National Artisans Empowerment and Formalization Project (NAEFOP) at the Tang Palace Hotel, Accra.\n\n\n\nUnder the theme “Crafting a Better Future: Formalizing Skills, Empowering Lives,” this initiative is designed to empower Ghana’s artisans, formalize their work, and connect them to sustainable livelihoods and national growth opportunities.\n\n\n\nThe event brought together major national stakeholders and development partners, including the Ministry of Trade, the Office of the Registrar of Companies, Ghana Revenue Authority (GRA), Ghana Enterprises Agency, NEIP, MASLOC, the National Youth Authority, and Star-Ghana Foundation.\n\n\n\nThe launch was not just an event, it was a national commitment to transform Ghana’s informal sector and to ensure that the creativity, craftsmanship, and hard work of artisans are formally recognized and rewarded.\n\n\n\nTogether, we are crafting a future where every skill matters, every artisan is valued, and every talent contributes to Ghana’s sustainable development.\n\n\n\n<a href=\"https://web.facebook.com/hashtag/naefop?__eep__=6&__cft__[0]=AZXizaPv91u21IYirbO8wdIv9px8p3AyfVaFPv0eIElpsWg6SILSs6sW0TCJX1QyJAfPJyUAQfxE3VHimiF3OimPlYgIHEwcTW3gHi2z6FXfWVMCvHlIpa36ucX0m3B56N_ibnD8I5SWPbbd2pi2T-qMx3rzV_SHy1BvTOF7hKIeW-XarasnR8joEmLCAmWt42M&__tn__=*NK-R\" rel=\"noopener noreferrer\" target=\"_blank\">#NAEFOP</a> <a href=\"https://web.facebook.com/hashtag/globalvolunteerscorps?__eep__=6&__cft__[0]=AZXizaPv91u21IYirbO8wdIv9px8p3AyfVaFPv0eIElpsWg6SILSs6sW0TCJX1QyJAfPJyUAQfxE3VHimiF3OimPlYgIHEwcTW3gHi2z6FXfWVMCvHlIpa36ucX0m3B56N_ibnD8I5SWPbbd2pi2T-qMx3rzV_SHy1BvTOF7hKIeW-XarasnR8joEmLCAmWt42M&__tn__=*NK-R\" rel=\"noopener noreferrer\" target=\"_blank\">#GlobalVolunteersCorps</a> <a href=\"https://web.facebook.com/hashtag/artisansempowerment?__eep__=6&__cft__[0]=AZXizaPv91u21IYirbO8wdIv9px8p3AyfVaFPv0eIElpsWg6SILSs6sW0TCJX1QyJAfPJyUAQfxE3VHimiF3OimPlYgIHEwcTW3gHi2z6FXfWVMCvHlIpa36ucX0m3B56N_ibnD8I5SWPbbd2pi2T-qMx3rzV_SHy1BvTOF7hKIeW-XarasnR8joEmLCAmWt42M&__tn__=*NK-R\" rel=\"noopener noreferrer\" target=\"_blank\">#ArtisansEmpowerment</a> <a href=\"https://web.facebook.com/hashtag/formalization?__eep__=6&__cft__[0]=AZXizaPv91u21IYirbO8wdIv9px8p3AyfVaFPv0eIElpsWg6SILSs6sW0TCJX1QyJAfPJyUAQfxE3VHimiF3OimPlYgIHEwcTW3gHi2z6FXfWVMCvHlIpa36ucX0m3B56N_ibnD8I5SWPbbd2pi2T-qMx3rzV_SHy1BvTOF7hKIeW-XarasnR8joEmLCAmWt42M&__tn__=*NK-R\" rel=\"noopener noreferrer\" target=\"_blank\">#Formalization</a> <a href=\"https://web.facebook.com/hashtag/skillsdevelopment?__eep__=6&__cft__[0]=AZXizaPv91u21IYirbO8wdIv9px8p3AyfVaFPv0eIElpsWg6SILSs6sW0TCJX1QyJAfPJyUAQfxE3VHimiF3OimPlYgIHEwcTW3gHi2z6FXfWVMCvHlIpa36ucX0m3B56N_ibnD8I5SWPbbd2pi2T-qMx3rzV_SHy1BvTOF7hKIeW-XarasnR8joEmLCAmWt42M&__tn__=*NK-R\" rel=\"noopener noreferrer\" target=\"_blank\">#SkillsDevelopment</a> <a href=\"https://web.facebook.com/hashtag/ghana?__eep__=6&__cft__[0]=AZXizaPv91u21IYirbO8wdIv9px8p3AyfVaFPv0eIElpsWg6SILSs6sW0TCJX1QyJAfPJyUAQfxE3VHimiF3OimPlYgIHEwcTW3gHi2z6FXfWVMCvHlIpa36ucX0m3B56N_ibnD8I5SWPbbd2pi2T-qMx3rzV_SHy1BvTOF7hKIeW-XarasnR8joEmLCAmWt42M&__tn__=*NK-R\" rel=\"noopener noreferrer\" target=\"_blank\">#Ghana</a> <a href=\"https://web.facebook.com/hashtag/sustainability?__eep__=6&__cft__[0]=AZXizaPv91u21IYirbO8wdIv9px8p3AyfVaFPv0eIElpsWg6SILSs6sW0TCJX1QyJAfPJyUAQfxE3VHimiF3OimPlYgIHEwcTW3gHi2z6FXfWVMCvHlIpa36ucX0m3B56N_ibnD8I5SWPbbd2pi2T-qMx3rzV_SHy1BvTOF7hKIeW-XarasnR8joEmLCAmWt42M&__tn__=*NK-R\" rel=\"noopener noreferrer\" target=\"_blank\">#Sustainability</a><a href=\"https://web.facebook.com/hashtag/youthempowerment?__eep__=6&__cft__[0]=AZXizaPv91u21IYirbO8wdIv9px8p3AyfVaFPv0eIElpsWg6SILSs6sW0TCJX1QyJAfPJyUAQfxE3VHimiF3OimPlYgIHEwcTW3gHi2z6FXfWVMCvHlIpa36ucX0m3B56N_ibnD8I5SWPbbd2pi2T-qMx3rzV_SHy1BvTOF7hKIeW-XarasnR8joEmLCAmWt42M&__tn__=*NK-R\" rel=\"noopener noreferrer\" target=\"_blank\">#YouthEmpowerment</a> <a href=\"https://web.facebook.com/hashtag/inclusivegrowth?__eep__=6&__cft__[0]=AZXizaPv91u21IYirbO8wdIv9px8p3AyfVaFPv0eIElpsWg6SILSs6sW0TCJX1QyJAfPJyUAQfxE3VHimiF3OimPlYgIHEwcTW3gHi2z6FXfWVMCvHlIpa36ucX0m3B56N_ibnD8I5SWPbbd2pi2T-qMx3rzV_SHy1BvTOF7hKIeW-XarasnR8joEmLCAmWt42M&__tn__=*NK-R\" rel=\"noopener noreferrer\" target=\"_blank\">#InclusiveGrowth</a> <a href=\"https://web.facebook.com/hashtag/impact?__eep__=6&__cft__[0]=AZXizaPv91u21IYirbO8wdIv9px8p3AyfVaFPv0eIElpsWg6SILSs6sW0TCJX1QyJAfPJyUAQfxE3VHimiF3OimPlYgIHEwcTW3gHi2z6FXfWVMCvHlIpa36ucX0m3B56N_ibnD8I5SWPbbd2pi2T-qMx3rzV_SHy1BvTOF7hKIeW-XarasnR8joEmLCAmWt42M&__tn__=*NK-R\" rel=\"noopener noreferrer\" target=\"_blank\">#Impact</a> <a href=\"https://web.facebook.com/hashtag/leadership?__eep__=6&__cft__[0]=AZXizaPv91u21IYirbO8wdIv9px8p3AyfVaFPv0eIElpsWg6SILSs6sW0TCJX1QyJAfPJyUAQfxE3VHimiF3OimPlYgIHEwcTW3gHi2z6FXfWVMCvHlIpa36ucX0m3B56N_ibnD8I5SWPbbd2pi2T-qMx3rzV_SHy1BvTOF7hKIeW-XarasnR8joEmLCAmWt42M&__tn__=*NK-R\" rel=\"noopener noreferrer\" target=\"_blank\">#Leadership</a>",
+      "cover": "/assets/news/global-volunteers-corps-ghana-successfully-launched-the-national-artisans-empowerment-and-formalization-project-naefop-at-the-tang-palace-hotel-accra.jpg",
+      "category": "News",
+      "tags": "GVC,Ghana,Volunteerism",
+      "status": "published",
+      "published_at": "2025-10-24",
+      "author": "Editorial",
+      "seo_title": "Global Volunteers Corps-Ghana successfully launched the National Artisans Empowerment and Formalization Project (NAEFOP) at the Tang Palace Hotel, Accra. | Global Volunteers Corps",
+      "seo_description": "A Successful Launch! Yesterday marked a significant milestone as the Global Volunteers Corps-Ghana successfully launched the National Artisans Empowerment "
+    },
+    {
+      "slug": "gvc-celebrated-the-international-youth-day-in-a-grand-style",
+      "title": "GVC celebrated the International youth day in a grand style",
+      "excerpt": "",
+      "content": "",
+      "cover": "/assets/news/gvc-celebrated-the-international-youth-day-in-a-grand-style.jpg",
+      "category": "News",
+      "tags": "GVC,Ghana,Volunteerism",
+      "status": "published",
+      "published_at": "2025-05-20",
+      "author": "Editorial",
+      "seo_title": "GVC celebrated the International youth day in a grand style | Global Volunteers Corps",
+      "seo_description": ""
+    },
+    {
+      "slug": "global-volunteers-corps-and-the-ncce-have-signed-a-memorandum-of-understanding",
+      "title": "Global Volunteers Corps and the NCCE have signed a Memorandum of Understanding",
+      "excerpt": "Global Volunteers Corps and the NCCE have signed a Memorandum of Understanding to collaborate for the implementation and promotion of a National Active Citizens Campaign as a combination of knowledge sharing, attitudinal",
+      "content": "<p>Global Volunteers Corps and the NCCE have signed a Memorandum of Understanding to collaborate for the implementation and promotion of a National Active Citizens Campaign as a combination of knowledge sharing, attitudinal change, skills training. action projects, media productions, outdoor advertising, and school tours using the NCCE Annual Citizenship Week flagship programs and platforms that aims to contribute to building and maintaining Ghana's democratic society.</p>",
+      "cover": "/assets/news/global-volunteers-corps-and-the-ncce-have-signed-a-memorandum-of-understanding.jpg",
+      "category": "News",
+      "tags": "GVC,Ghana,Volunteerism",
+      "status": "published",
+      "published_at": "2025-05-20",
+      "author": "Editorial",
+      "seo_title": "Global Volunteers Corps and the NCCE have signed a Memorandum of Understanding | Global Volunteers Corps",
+      "seo_description": "Global Volunteers Corps and the NCCE have signed a Memorandum of Understanding to collaborate for the implementation and promotion of a National Active Cit"
+    },
+    {
+      "slug": "global-volunteers-corps-meets-with-minister-of-information-hon-fatimatu-abubakar",
+      "title": "Global Volunteers Corps Meets with Minister of Information, Hon. Fatimatu Abubakar",
+      "excerpt": "On Wednesday, 24th July 2024, Hon. Fatimatu Abubakar, the Minister of Information, welcomed to her office the executives of Global Volunteers Corps (GVC) made up of the President, Mr. Stephen Kwaku Darku, the Country Dir",
+      "content": "On Wednesday, 24th July 2024, Hon. Fatimatu Abubakar, the Minister of Information, welcomed to her office the executives of Global Volunteers Corps (GVC) made up of the President, Mr. Stephen Kwaku Darku, the Country Director -Ghana, Madam Grace Ackah, and Mrs. Princess Pat Afful, Administrator.\n\n\nThe Minister expressed her appreciation for GVC’s efforts in promoting volunteerism and community development across the nation. The Minister acknowledged the positive impact of GVC’s work and reiterated the government's commitment to supporting volunteer initiatives.\n\n\nGVC proposed a partnership with the Ministry of Information to enhance public awareness of volunteer opportunities and the impact of volunteerism. Possibility of joint campaigns to promote volunteerism and emphasis on the importance of recognizing and rewarding volunteers were also discussed.\n\n\nGVC introduced the National Volunteer Awards initiative to the Hon Minister, with the first ceremony scheduled for 15th August, 2024.",
+      "cover": "/assets/news/global-volunteers-corps-meets-with-minister-of-information-hon-fatimatu-abubakar.jpg",
+      "category": "News",
+      "tags": "GVC,Ghana,Volunteerism",
+      "status": "published",
+      "published_at": "2025-05-20",
+      "author": "Editorial",
+      "seo_title": "Global Volunteers Corps Meets with Minister of Information, Hon. Fatimatu Abubakar | Global Volunteers Corps",
+      "seo_description": "On Wednesday, 24th July 2024, Hon. Fatimatu Abubakar, the Minister of Information, welcomed to her office the executives of Global Volunteers Corps (GVC) m"
+    },
+    {
+      "slug": "global-volunteers-corps-had-a-productive-meeting-with-the-management-of-the-university-of-professional-studies-accra-upsa",
+      "title": "Global Volunteers Corps had a productive meeting with the management of the University of Professional Studies, Accra (UPSA)",
+      "excerpt": "29th July 2024 The executives of Global Volunteers Corps had a productive meeting with the management of the University of Professional Studies, Accra (UPSA) to discuss the integration of volunteerism in academia. This i",
+      "content": "29th July 2024\nThe executives of Global Volunteers Corps had a productive meeting with the management of the University of Professional Studies, Accra (UPSA) to discuss the integration of volunteerism in academia. This inspiring discussion centered on forging a possible collaboration through a Memorandum of Understanding (MOU).\n\n\nSuch a partnership promises to enhance educational experiences by blending academic knowledge with impactful community service. Together, we envision empowering students with the skills, compassion, and dedication needed to make a meaningful difference in our communities.\n\n\nStay tuned for more updates on this promising collaboration.\n\n\n<a href=\"https://www.facebook.com/hashtag/volunteerism?__eep__=6&__cft__[0]=AZV3mdO-js57hBxXgiD6haYXzog1nURRzQ31ngOL9H5GxBmQwXVrg9CsIFvKEQrSFB_RQZgXZJ7JgIKzqssZXlB-qOYnJ_rtj9uKCnypd0GCFe8A3OAM-Zr9BjrERWq4yHUTWuHLn3U6ChUDjkLiXSe7apAPr5p5mLA-dXaTerOgyAqEsQkpKXarR26rvLdesRc&__tn__=*NK-R\" rel=\"noopener noreferrer\" target=\"_blank\">#Volunteerism</a> <a href=\"https://www.facebook.com/hashtag/academia?__eep__=6&__cft__[0]=AZV3mdO-js57hBxXgiD6haYXzog1nURRzQ31ngOL9H5GxBmQwXVrg9CsIFvKEQrSFB_RQZgXZJ7JgIKzqssZXlB-qOYnJ_rtj9uKCnypd0GCFe8A3OAM-Zr9BjrERWq4yHUTWuHLn3U6ChUDjkLiXSe7apAPr5p5mLA-dXaTerOgyAqEsQkpKXarR26rvLdesRc&__tn__=*NK-R\" rel=\"noopener noreferrer\" target=\"_blank\">#Academia</a> <a href=\"https://www.facebook.com/hashtag/upsa?__eep__=6&__cft__[0]=AZV3mdO-js57hBxXgiD6haYXzog1nURRzQ31ngOL9H5GxBmQwXVrg9CsIFvKEQrSFB_RQZgXZJ7JgIKzqssZXlB-qOYnJ_rtj9uKCnypd0GCFe8A3OAM-Zr9BjrERWq4yHUTWuHLn3U6ChUDjkLiXSe7apAPr5p5mLA-dXaTerOgyAqEsQkpKXarR26rvLdesRc&__tn__=*NK-R\" rel=\"noopener noreferrer\" target=\"_blank\">#UPSA</a> <a href=\"https://www.facebook.com/hashtag/globalvolunteerscorps?__eep__=6&__cft__[0]=AZV3mdO-js57hBxXgiD6haYXzog1nURRzQ31ngOL9H5GxBmQwXVrg9CsIFvKEQrSFB_RQZgXZJ7JgIKzqssZXlB-qOYnJ_rtj9uKCnypd0GCFe8A3OAM-Zr9BjrERWq4yHUTWuHLn3U6ChUDjkLiXSe7apAPr5p5mLA-dXaTerOgyAqEsQkpKXarR26rvLdesRc&__tn__=*NK-R\" rel=\"noopener noreferrer\" target=\"_blank\">#GlobalVolunteersCorps</a> <a href=\"https://www.facebook.com/hashtag/communityengagement?__eep__=6&__cft__[0]=AZV3mdO-js57hBxXgiD6haYXzog1nURRzQ31ngOL9H5GxBmQwXVrg9CsIFvKEQrSFB_RQZgXZJ7JgIKzqssZXlB-qOYnJ_rtj9uKCnypd0GCFe8A3OAM-Zr9BjrERWq4yHUTWuHLn3U6ChUDjkLiXSe7apAPr5p5mLA-dXaTerOgyAqEsQkpKXarR26rvLdesRc&__tn__=*NK-R\" rel=\"noopener noreferrer\" target=\"_blank\">#CommunityEngagement</a> <a href=\"https://www.facebook.com/hashtag/collaboration?__eep__=6&__cft__[0]=AZV3mdO-js57hBxXgiD6haYXzog1nURRzQ31ngOL9H5GxBmQwXVrg9CsIFvKEQrSFB_RQZgXZJ7JgIKzqssZXlB-qOYnJ_rtj9uKCnypd0GCFe8A3OAM-Zr9BjrERWq4yHUTWuHLn3U6ChUDjkLiXSe7apAPr5p5mLA-dXaTerOgyAqEsQkpKXarR26rvLdesRc&__tn__=*NK-R\" rel=\"noopener noreferrer\" target=\"_blank\">#Collaboration</a> <a href=\"https://www.facebook.com/hashtag/education?__eep__=6&__cft__[0]=AZV3mdO-js57hBxXgiD6haYXzog1nURRzQ31ngOL9H5GxBmQwXVrg9CsIFvKEQrSFB_RQZgXZJ7JgIKzqssZXlB-qOYnJ_rtj9uKCnypd0GCFe8A3OAM-Zr9BjrERWq4yHUTWuHLn3U6ChUDjkLiXSe7apAPr5p5mLA-dXaTerOgyAqEsQkpKXarR26rvLdesRc&__tn__=*NK-R\" rel=\"noopener noreferrer\" target=\"_blank\">#Education</a>",
+      "cover": "/assets/news/global-volunteers-corps-had-a-productive-meeting-with-the-management-of-the-university-of-professional-studies-accra-upsa.jpg",
+      "category": "News",
+      "tags": "GVC,Ghana,Volunteerism",
+      "status": "published",
+      "published_at": "2025-05-20",
+      "author": "Editorial",
+      "seo_title": "Global Volunteers Corps had a productive meeting with the management of the University of Professional Studies, Accra (UPSA) | Global Volunteers Corps",
+      "seo_description": "29th July 2024 The executives of Global Volunteers Corps had a productive meeting with the management of the University of Professional Studies, Accra (UPS"
+    },
+    {
+      "slug": "gvc-had-a-fruitful-meeting-with-the-honorable-minister-of-youth-and-sports",
+      "title": "GVC had a fruitful meeting with the Honorable Minister of Youth and Sports",
+      "excerpt": "July 30, 2024 Today, the executives of Global Volunteers Corps had a fruitful meeting with the Honorable Minister of Youth and Sports to explore the role of volunteerism in sports across Ghana. We discussed a potential c",
+      "content": "July 30, 2024\nToday, the executives of Global Volunteers Corps had a fruitful meeting with the Honorable Minister of Youth and Sports to explore the role of volunteerism in sports across Ghana. We discussed a potential collaboration through a Memorandum of Understanding (MOU) that aims to integrate volunteer efforts into sports initiatives nationwide.\n\n\nThis partnership seeks to foster community spirit, enhance youth engagement, and promote the development of sports through dedicated volunteer programs. Together, we look forward to creating impactful opportunities for young people and strengthening the sports landscape in Ghana.\n\n\nStay tuned for more updates on this exciting initiative!\n\n\n<a href=\"https://www.facebook.com/hashtag/volunteerism?__eep__=6&__cft__[0]=AZXe1XiSeJKm3HzZJ2v1Pk6l_yRWwxsVxXTkJXEblB0Bq0jV2pmu1cypayq1oeZgZhGLYXo_u1bKWfYNXqME97imlj2s4KrP5g_80In_BwMI50UWGfeaDdxOF8Sexobu-L-9ZNfiBK-Zl-HyaMO_2KCTrGBRBNyHPP9h03zUnzP7Co0qgbio3BBE25i-uECOg_8&__tn__=*NK-R\" rel=\"noopener noreferrer\" target=\"_blank\">#Volunteerism</a> <a href=\"https://www.facebook.com/hashtag/youthandsports?__eep__=6&__cft__[0]=AZXe1XiSeJKm3HzZJ2v1Pk6l_yRWwxsVxXTkJXEblB0Bq0jV2pmu1cypayq1oeZgZhGLYXo_u1bKWfYNXqME97imlj2s4KrP5g_80In_BwMI50UWGfeaDdxOF8Sexobu-L-9ZNfiBK-Zl-HyaMO_2KCTrGBRBNyHPP9h03zUnzP7Co0qgbio3BBE25i-uECOg_8&__tn__=*NK-R\" rel=\"noopener noreferrer\" target=\"_blank\">#YouthAndSports</a> <a href=\"https://www.facebook.com/hashtag/ghana?__eep__=6&__cft__[0]=AZXe1XiSeJKm3HzZJ2v1Pk6l_yRWwxsVxXTkJXEblB0Bq0jV2pmu1cypayq1oeZgZhGLYXo_u1bKWfYNXqME97imlj2s4KrP5g_80In_BwMI50UWGfeaDdxOF8Sexobu-L-9ZNfiBK-Zl-HyaMO_2KCTrGBRBNyHPP9h03zUnzP7Co0qgbio3BBE25i-uECOg_8&__tn__=*NK-R\" rel=\"noopener noreferrer\" target=\"_blank\">#Ghana</a> <a href=\"https://www.facebook.com/hashtag/globalvolunteerscorps?__eep__=6&__cft__[0]=AZXe1XiSeJKm3HzZJ2v1Pk6l_yRWwxsVxXTkJXEblB0Bq0jV2pmu1cypayq1oeZgZhGLYXo_u1bKWfYNXqME97imlj2s4KrP5g_80In_BwMI50UWGfeaDdxOF8Sexobu-L-9ZNfiBK-Zl-HyaMO_2KCTrGBRBNyHPP9h03zUnzP7Co0qgbio3BBE25i-uECOg_8&__tn__=*NK-R\" rel=\"noopener noreferrer\" target=\"_blank\">#GlobalVolunteersCorps</a> <a href=\"https://www.facebook.com/hashtag/communityengagement?__eep__=6&__cft__[0]=AZXe1XiSeJKm3HzZJ2v1Pk6l_yRWwxsVxXTkJXEblB0Bq0jV2pmu1cypayq1oeZgZhGLYXo_u1bKWfYNXqME97imlj2s4KrP5g_80In_BwMI50UWGfeaDdxOF8Sexobu-L-9ZNfiBK-Zl-HyaMO_2KCTrGBRBNyHPP9h03zUnzP7Co0qgbio3BBE25i-uECOg_8&__tn__=*NK-R\" rel=\"noopener noreferrer\" target=\"_blank\">#CommunityEngagement</a> <a href=\"https://www.facebook.com/hashtag/collaboration?__eep__=6&__cft__[0]=AZXe1XiSeJKm3HzZJ2v1Pk6l_yRWwxsVxXTkJXEblB0Bq0jV2pmu1cypayq1oeZgZhGLYXo_u1bKWfYNXqME97imlj2s4KrP5g_80In_BwMI50UWGfeaDdxOF8Sexobu-L-9ZNfiBK-Zl-HyaMO_2KCTrGBRBNyHPP9h03zUnzP7Co0qgbio3BBE25i-uECOg_8&__tn__=*NK-R\" rel=\"noopener noreferrer\" target=\"_blank\">#Collaboration</a><a href=\"https://www.facebook.com/hashtag/sportsdevelopment?__eep__=6&__cft__[0]=AZXe1XiSeJKm3HzZJ2v1Pk6l_yRWwxsVxXTkJXEblB0Bq0jV2pmu1cypayq1oeZgZhGLYXo_u1bKWfYNXqME97imlj2s4KrP5g_80In_BwMI50UWGfeaDdxOF8Sexobu-L-9ZNfiBK-Zl-HyaMO_2KCTrGBRBNyHPP9h03zUnzP7Co0qgbio3BBE25i-uECOg_8&__tn__=*NK-R\" rel=\"noopener noreferrer\" target=\"_blank\">#SportsDevelopment</a>",
+      "cover": "/assets/news/gvc-had-a-fruitful-meeting-with-the-honorable-minister-of-youth-and-sports.jpg",
+      "category": "News",
+      "tags": "GVC,Ghana,Volunteerism",
+      "status": "published",
+      "published_at": "2025-05-20",
+      "author": "Editorial",
+      "seo_title": "GVC had a fruitful meeting with the Honorable Minister of Youth and Sports | Global Volunteers Corps",
+      "seo_description": "July 30, 2024 Today, the executives of Global Volunteers Corps had a fruitful meeting with the Honorable Minister of Youth and Sports to explore the role o"
+    },
+    {
+      "slug": "gvc-had-an-inspiring-meeting-with-the-director-general-of-the-ghana-broadcasting-corporation",
+      "title": "GVC had an inspiring meeting with the Director General of the Ghana Broadcasting Corporation",
+      "excerpt": "The executives of Global Volunteers Corps had an inspiring meeting with the Director General of the Ghana Broadcasting Corporation (GBC) to discuss the promotion of volunteerism in media among the youth in Ghana. We expl",
+      "content": "The executives of Global Volunteers Corps had an inspiring meeting with the Director General of the Ghana Broadcasting Corporation (GBC) to discuss the promotion of volunteerism in media among the youth in Ghana. We explored the potential for a collaboration through a Memorandum of Understanding (MOU) that aims to integrate volunteerism into media initiatives.\n\n\nThis partnership aims to empower young people with valuable skills and experiences in the media industry while fostering a spirit of community service and engagement. Together, we look forward to creating impactful opportunities that will enhance youth participation in media and contribute to the growth of the sector in Ghana.\n\n\nStay tuned for more updates on this exciting initiative!\n\n\n<a href=\"https://www.facebook.com/hashtag/volunteerism?__eep__=6&__cft__[0]=AZU9IoTxY8ribkaiHQ5aQIMon2US8sX4-cAqA07BGXR0L-DXzFPnZj7CdxaM1tPr6qiCH8fiNpBoIlas5gpN5UFviZNtpDnQGLYSjfaIIWoIuIsMfezXM2I3_pfdyxY6O08FlCqwvPSDtMFPA3_bXPAt&__tn__=*NK-R\" rel=\"noopener noreferrer\" target=\"_blank\">#Volunteerism</a> <a href=\"https://www.facebook.com/hashtag/media?__eep__=6&__cft__[0]=AZU9IoTxY8ribkaiHQ5aQIMon2US8sX4-cAqA07BGXR0L-DXzFPnZj7CdxaM1tPr6qiCH8fiNpBoIlas5gpN5UFviZNtpDnQGLYSjfaIIWoIuIsMfezXM2I3_pfdyxY6O08FlCqwvPSDtMFPA3_bXPAt&__tn__=*NK-R\" rel=\"noopener noreferrer\" target=\"_blank\">#Media</a> <a href=\"https://www.facebook.com/hashtag/youthempowerment?__eep__=6&__cft__[0]=AZU9IoTxY8ribkaiHQ5aQIMon2US8sX4-cAqA07BGXR0L-DXzFPnZj7CdxaM1tPr6qiCH8fiNpBoIlas5gpN5UFviZNtpDnQGLYSjfaIIWoIuIsMfezXM2I3_pfdyxY6O08FlCqwvPSDtMFPA3_bXPAt&__tn__=*NK-R\" rel=\"noopener noreferrer\" target=\"_blank\">#YouthEmpowerment</a> <a href=\"https://www.facebook.com/hashtag/ghana?__eep__=6&__cft__[0]=AZU9IoTxY8ribkaiHQ5aQIMon2US8sX4-cAqA07BGXR0L-DXzFPnZj7CdxaM1tPr6qiCH8fiNpBoIlas5gpN5UFviZNtpDnQGLYSjfaIIWoIuIsMfezXM2I3_pfdyxY6O08FlCqwvPSDtMFPA3_bXPAt&__tn__=*NK-R\" rel=\"noopener noreferrer\" target=\"_blank\">#Ghana</a> <a href=\"https://www.facebook.com/hashtag/globalvolunteerscorps?__eep__=6&__cft__[0]=AZU9IoTxY8ribkaiHQ5aQIMon2US8sX4-cAqA07BGXR0L-DXzFPnZj7CdxaM1tPr6qiCH8fiNpBoIlas5gpN5UFviZNtpDnQGLYSjfaIIWoIuIsMfezXM2I3_pfdyxY6O08FlCqwvPSDtMFPA3_bXPAt&__tn__=*NK-R\" rel=\"noopener noreferrer\" target=\"_blank\">#GlobalVolunteersCorps</a> <a href=\"https://www.facebook.com/hashtag/gbc?__eep__=6&__cft__[0]=AZU9IoTxY8ribkaiHQ5aQIMon2US8sX4-cAqA07BGXR0L-DXzFPnZj7CdxaM1tPr6qiCH8fiNpBoIlas5gpN5UFviZNtpDnQGLYSjfaIIWoIuIsMfezXM2I3_pfdyxY6O08FlCqwvPSDtMFPA3_bXPAt&__tn__=*NK-R\" rel=\"noopener noreferrer\" target=\"_blank\">#GBC</a> <a href=\"https://www.facebook.com/hashtag/communityengagement?__eep__=6&__cft__[0]=AZU9IoTxY8ribkaiHQ5aQIMon2US8sX4-cAqA07BGXR0L-DXzFPnZj7CdxaM1tPr6qiCH8fiNpBoIlas5gpN5UFviZNtpDnQGLYSjfaIIWoIuIsMfezXM2I3_pfdyxY6O08FlCqwvPSDtMFPA3_bXPAt&__tn__=*NK-R\" rel=\"noopener noreferrer\" target=\"_blank\">#CommunityEngagement</a><a href=\"https://www.facebook.com/hashtag/collaboration?__eep__=6&__cft__[0]=AZU9IoTxY8ribkaiHQ5aQIMon2US8sX4-cAqA07BGXR0L-DXzFPnZj7CdxaM1tPr6qiCH8fiNpBoIlas5gpN5UFviZNtpDnQGLYSjfaIIWoIuIsMfezXM2I3_pfdyxY6O08FlCqwvPSDtMFPA3_bXPAt&__tn__=*NK-R\" rel=\"noopener noreferrer\" target=\"_blank\">#Collaboration</a>",
+      "cover": "/assets/news/gvc-had-an-inspiring-meeting-with-the-director-general-of-the-ghana-broadcasting-corporation.jpg",
+      "category": "News",
+      "tags": "GVC,Ghana,Volunteerism",
+      "status": "published",
+      "published_at": "2025-05-20",
+      "author": "Editorial",
+      "seo_title": "GVC had an inspiring meeting with the Director General of the Ghana Broadcasting Corporation | Global Volunteers Corps",
+      "seo_description": "The executives of Global Volunteers Corps had an inspiring meeting with the Director General of the Ghana Broadcasting Corporation (GBC) to discuss the pro"
+    },
+    {
+      "slug": "gvc-had-a-productive-meeting-with-the-pro-vice-chancellor-of-the-university-of-education-winneba-prof-victor-antwi",
+      "title": "GVC had a productive meeting with the Pro-Vice Chancellor of the University of Education, Winneba, Prof. Victor Antwi",
+      "excerpt": "Today, the executives of Global Volunteers Corps had a productive meeting with the Pro-Vice Chancellor of the University of Education, Winneba, Prof. Victor Antwi. We discussed the integration of volunteerism in academia",
+      "content": "Today, the executives of Global Volunteers Corps had a productive meeting with the Pro-Vice Chancellor of the University of Education, Winneba, Prof. Victor Antwi. We discussed the integration of volunteerism in academia among students in Ghana and explored the potential for a collaboration through a Memorandum of Understanding (MOU).\n\n\nThis partnership aims to enrich the educational experience by promoting community service and volunteerism among students. Together, we look forward to creating impactful opportunities that will empower students with practical skills and a strong sense of civic responsibility.\n\n\nStay tuned for more updates on this promising collaboration!\n\n\n<a href=\"https://www.facebook.com/hashtag/volunteerism?__eep__=6&__cft__[0]=AZXx2F0SqOmsIyQ9n0CCo_MLXOdNgEXND_DtT9o2AfqSt_ubTOTlMflLUnrqWN0v031MVoAOv67YsvxoTfy2Qrv7VsmtZo5HKAh4rY4pZvuIgkipJurtioEnMsrXexFuSaPH9mZ1Qr3PbClnau2gFIh7OlpWRCcG4qO6jm9XeigVVmLea92COdXPohBTdgOwWRI&__tn__=*NK-R\" rel=\"noopener noreferrer\" target=\"_blank\">#Volunteerism</a> <a href=\"https://www.facebook.com/hashtag/academia?__eep__=6&__cft__[0]=AZXx2F0SqOmsIyQ9n0CCo_MLXOdNgEXND_DtT9o2AfqSt_ubTOTlMflLUnrqWN0v031MVoAOv67YsvxoTfy2Qrv7VsmtZo5HKAh4rY4pZvuIgkipJurtioEnMsrXexFuSaPH9mZ1Qr3PbClnau2gFIh7OlpWRCcG4qO6jm9XeigVVmLea92COdXPohBTdgOwWRI&__tn__=*NK-R\" rel=\"noopener noreferrer\" target=\"_blank\">#Academia</a> <a href=\"https://www.facebook.com/hashtag/ghana?__eep__=6&__cft__[0]=AZXx2F0SqOmsIyQ9n0CCo_MLXOdNgEXND_DtT9o2AfqSt_ubTOTlMflLUnrqWN0v031MVoAOv67YsvxoTfy2Qrv7VsmtZo5HKAh4rY4pZvuIgkipJurtioEnMsrXexFuSaPH9mZ1Qr3PbClnau2gFIh7OlpWRCcG4qO6jm9XeigVVmLea92COdXPohBTdgOwWRI&__tn__=*NK-R\" rel=\"noopener noreferrer\" target=\"_blank\">#Ghana</a> <a href=\"https://www.facebook.com/hashtag/globalvolunteerscorps?__eep__=6&__cft__[0]=AZXx2F0SqOmsIyQ9n0CCo_MLXOdNgEXND_DtT9o2AfqSt_ubTOTlMflLUnrqWN0v031MVoAOv67YsvxoTfy2Qrv7VsmtZo5HKAh4rY4pZvuIgkipJurtioEnMsrXexFuSaPH9mZ1Qr3PbClnau2gFIh7OlpWRCcG4qO6jm9XeigVVmLea92COdXPohBTdgOwWRI&__tn__=*NK-R\" rel=\"noopener noreferrer\" target=\"_blank\">#GlobalVolunteersCorps</a> <a href=\"https://www.facebook.com/hashtag/uew?__eep__=6&__cft__[0]=AZXx2F0SqOmsIyQ9n0CCo_MLXOdNgEXND_DtT9o2AfqSt_ubTOTlMflLUnrqWN0v031MVoAOv67YsvxoTfy2Qrv7VsmtZo5HKAh4rY4pZvuIgkipJurtioEnMsrXexFuSaPH9mZ1Qr3PbClnau2gFIh7OlpWRCcG4qO6jm9XeigVVmLea92COdXPohBTdgOwWRI&__tn__=*NK-R\" rel=\"noopener noreferrer\" target=\"_blank\">#UEW</a> <a href=\"https://www.facebook.com/hashtag/communityengagement?__eep__=6&__cft__[0]=AZXx2F0SqOmsIyQ9n0CCo_MLXOdNgEXND_DtT9o2AfqSt_ubTOTlMflLUnrqWN0v031MVoAOv67YsvxoTfy2Qrv7VsmtZo5HKAh4rY4pZvuIgkipJurtioEnMsrXexFuSaPH9mZ1Qr3PbClnau2gFIh7OlpWRCcG4qO6jm9XeigVVmLea92COdXPohBTdgOwWRI&__tn__=*NK-R\" rel=\"noopener noreferrer\" target=\"_blank\">#CommunityEngagement</a> <a href=\"https://www.facebook.com/hashtag/collaboration?__eep__=6&__cft__[0]=AZXx2F0SqOmsIyQ9n0CCo_MLXOdNgEXND_DtT9o2AfqSt_ubTOTlMflLUnrqWN0v031MVoAOv67YsvxoTfy2Qrv7VsmtZo5HKAh4rY4pZvuIgkipJurtioEnMsrXexFuSaPH9mZ1Qr3PbClnau2gFIh7OlpWRCcG4qO6jm9XeigVVmLea92COdXPohBTdgOwWRI&__tn__=*NK-R\" rel=\"noopener noreferrer\" target=\"_blank\">#Collaboration</a><a href=\"https://www.facebook.com/hashtag/studentempowerment?__eep__=6&__cft__[0]=AZXx2F0SqOmsIyQ9n0CCo_MLXOdNgEXND_DtT9o2AfqSt_ubTOTlMflLUnrqWN0v031MVoAOv67YsvxoTfy2Qrv7VsmtZo5HKAh4rY4pZvuIgkipJurtioEnMsrXexFuSaPH9mZ1Qr3PbClnau2gFIh7OlpWRCcG4qO6jm9XeigVVmLea92COdXPohBTdgOwWRI&__tn__=*NK-R\" rel=\"noopener noreferrer\" target=\"_blank\">#StudentEmpowerment</a>",
+      "cover": "/assets/news/gvc-had-a-productive-meeting-with-the-pro-vice-chancellor-of-the-university-of-education-winneba-prof-victor-antwi.jpg",
+      "category": "News",
+      "tags": "GVC,Ghana,Volunteerism",
+      "status": "published",
+      "published_at": "2025-05-20",
+      "author": "Editorial",
+      "seo_title": "GVC had a productive meeting with the Pro-Vice Chancellor of the University of Education, Winneba, Prof. Victor Antwi | Global Volunteers Corps",
+      "seo_description": "Today, the executives of Global Volunteers Corps had a productive meeting with the Pro-Vice Chancellor of the University of Education, Winneba, Prof. Victo"
+    },
+    {
+      "slug": "gvc-constructive-meeting-university-of-ghana",
+      "title": "GVC had a constructive meeting with representatives delegated by the office of the Vice Chancellor of the University of Ghana.",
+      "excerpt": "August 7,2024 Today, the executives of Global Volunteers Corps had a constructive meeting with representatives delegated by the office of the Vice Chancellor of the University of Ghana. We discussed the integration of vo",
+      "content": "August 7,2024\nToday, the executives of Global Volunteers Corps had a constructive meeting with representatives delegated by the office of the Vice Chancellor of the University of Ghana. We discussed the integration of volunteerism in academia among students in Ghana and explored the potential for a collaboration through a Memorandum of Understanding (MOU).\n\n\nThis partnership aims to enhance the educational experience by promoting community service and volunteerism among students. Together, we look forward to creating impactful opportunities that will empower students with practical skills and a strong sense of civic responsibility.\n\n\nStay tuned for more updates on this promising collaboration!\n\n\n<a href=\"https://www.facebook.com/hashtag/volunteerism?__eep__=6&__cft__[0]=AZWFZqnHCb0Ct1s7cIkscjjHa_o4FlLkPpGATUqfouXvisATOqhvxualzjNQgEJ9zpUP3CuSah64CMLs-LP842rScm_8hr4_vNi9vJ7_vZpYwPYMLJ78E4pMri-vfFu2U9UA9Wld37EOTgM5I9EY0LiBo7YRkNAfJqxUmMlv39XKySZXvas6L1SMjFsGP7JrHzE&__tn__=*NK-R\" rel=\"noopener noreferrer\" target=\"_blank\">#Volunteerism</a> <a href=\"https://www.facebook.com/hashtag/academia?__eep__=6&__cft__[0]=AZWFZqnHCb0Ct1s7cIkscjjHa_o4FlLkPpGATUqfouXvisATOqhvxualzjNQgEJ9zpUP3CuSah64CMLs-LP842rScm_8hr4_vNi9vJ7_vZpYwPYMLJ78E4pMri-vfFu2U9UA9Wld37EOTgM5I9EY0LiBo7YRkNAfJqxUmMlv39XKySZXvas6L1SMjFsGP7JrHzE&__tn__=*NK-R\" rel=\"noopener noreferrer\" target=\"_blank\">#Academia</a> <a href=\"https://www.facebook.com/hashtag/ghana?__eep__=6&__cft__[0]=AZWFZqnHCb0Ct1s7cIkscjjHa_o4FlLkPpGATUqfouXvisATOqhvxualzjNQgEJ9zpUP3CuSah64CMLs-LP842rScm_8hr4_vNi9vJ7_vZpYwPYMLJ78E4pMri-vfFu2U9UA9Wld37EOTgM5I9EY0LiBo7YRkNAfJqxUmMlv39XKySZXvas6L1SMjFsGP7JrHzE&__tn__=*NK-R\" rel=\"noopener noreferrer\" target=\"_blank\">#Ghana</a> <a href=\"https://www.facebook.com/hashtag/globalvolunteerscorps?__eep__=6&__cft__[0]=AZWFZqnHCb0Ct1s7cIkscjjHa_o4FlLkPpGATUqfouXvisATOqhvxualzjNQgEJ9zpUP3CuSah64CMLs-LP842rScm_8hr4_vNi9vJ7_vZpYwPYMLJ78E4pMri-vfFu2U9UA9Wld37EOTgM5I9EY0LiBo7YRkNAfJqxUmMlv39XKySZXvas6L1SMjFsGP7JrHzE&__tn__=*NK-R\" rel=\"noopener noreferrer\" target=\"_blank\">#GlobalVolunteersCorps</a> <a href=\"https://www.facebook.com/hashtag/universityofghana?__eep__=6&__cft__[0]=AZWFZqnHCb0Ct1s7cIkscjjHa_o4FlLkPpGATUqfouXvisATOqhvxualzjNQgEJ9zpUP3CuSah64CMLs-LP842rScm_8hr4_vNi9vJ7_vZpYwPYMLJ78E4pMri-vfFu2U9UA9Wld37EOTgM5I9EY0LiBo7YRkNAfJqxUmMlv39XKySZXvas6L1SMjFsGP7JrHzE&__tn__=*NK-R\" rel=\"noopener noreferrer\" target=\"_blank\">#UniversityofGhana</a> <a href=\"https://www.facebook.com/hashtag/communityengagement?__eep__=6&__cft__[0]=AZWFZqnHCb0Ct1s7cIkscjjHa_o4FlLkPpGATUqfouXvisATOqhvxualzjNQgEJ9zpUP3CuSah64CMLs-LP842rScm_8hr4_vNi9vJ7_vZpYwPYMLJ78E4pMri-vfFu2U9UA9Wld37EOTgM5I9EY0LiBo7YRkNAfJqxUmMlv39XKySZXvas6L1SMjFsGP7JrHzE&__tn__=*NK-R\" rel=\"noopener noreferrer\" target=\"_blank\">#CommunityEngagement</a><a href=\"https://www.facebook.com/hashtag/collaboration?__eep__=6&__cft__[0]=AZWFZqnHCb0Ct1s7cIkscjjHa_o4FlLkPpGATUqfouXvisATOqhvxualzjNQgEJ9zpUP3CuSah64CMLs-LP842rScm_8hr4_vNi9vJ7_vZpYwPYMLJ78E4pMri-vfFu2U9UA9Wld37EOTgM5I9EY0LiBo7YRkNAfJqxUmMlv39XKySZXvas6L1SMjFsGP7JrHzE&__tn__=*NK-R\" rel=\"noopener noreferrer\" target=\"_blank\">#Collaboration</a> <a href=\"https://www.facebook.com/hashtag/studentempowerment?__eep__=6&__cft__[0]=AZWFZqnHCb0Ct1s7cIkscjjHa_o4FlLkPpGATUqfouXvisATOqhvxualzjNQgEJ9zpUP3CuSah64CMLs-LP842rScm_8hr4_vNi9vJ7_vZpYwPYMLJ78E4pMri-vfFu2U9UA9Wld37EOTgM5I9EY0LiBo7YRkNAfJqxUmMlv39XKySZXvas6L1SMjFsGP7JrHzE&__tn__=*NK-R\" rel=\"noopener noreferrer\" target=\"_blank\">#StudentEmpowerment</a>",
+      "cover": "/assets/community/community-engagement-11.jpg",
+      "category": "News",
+      "tags": "GVC,Ghana,Volunteerism",
+      "status": "published",
+      "published_at": "2025-05-20",
+      "author": "Editorial",
+      "seo_title": "GVC had a constructive meeting with representatives delegated by the office of the Vice Chancellor of the University of Ghana. | Global Volunteers Corps",
+      "seo_description": "August 7,2024 Today, the executives of Global Volunteers Corps had a constructive meeting with representatives delegated by the office of the Vice Chancell"
+    },
+    {
+      "slug": "global-volunteers-corps-had-a-meaningful-meeting-with-the-minister-of-education",
+      "title": "Global Volunteers Corps had a meaningful meeting with the Minister of Education",
+      "excerpt": "August 9, 2024 Today, the executives of Global Volunteers Corps had a meaningful meeting with the Minister of Education, Ghana, to discuss the role of volunteerism in the educational sector and academia among students. W",
+      "content": "August 9, 2024\nToday, the executives of Global Volunteers Corps had a meaningful meeting with the Minister of Education, Ghana, to discuss the role of volunteerism in the educational sector and academia among students. We explored the potential for collaboration through a Memorandum of Understanding (MOU).\n\n\nThe Minister emphasized the importance of volunteerism in education, particularly in areas such as the construction of schools and community projects. He also provided valuable ideas and identified several areas where volunteerism could be further developed and integrated into the sector.\n\n\nThis partnership promises to create impactful opportunities for students and communities, enhancing educational infrastructure and fostering a spirit of service. We are excited about the potential outcomes and look forward to working together to bring these ideas to life.\n\n\nStay tuned for more updates on this promising collaboration!\n\n\n<a href=\"https://www.facebook.com/hashtag/volunteerism?__eep__=6&__cft__[0]=AZWwreEg6WwiY9VpsqkKn-UHxxtJjxo3KqWcJlpHqDOACA22cs3XMfSkAMAOyI1p9swBlpzbp4aXq7gjSGvzyHob75kFGqVYQag0FSOHKSBBS9Q4SqVK1oCmz8kCylRdW0I6762jsoSxh5acd_igzUCtww60bxKb5qjC5Uv2hhs6-8MOcRdDBQ1fHz_2ufJEmYs&__tn__=*NK-R\" rel=\"noopener noreferrer\" target=\"_blank\">#Volunteerism</a> <a href=\"https://www.facebook.com/hashtag/education?__eep__=6&__cft__[0]=AZWwreEg6WwiY9VpsqkKn-UHxxtJjxo3KqWcJlpHqDOACA22cs3XMfSkAMAOyI1p9swBlpzbp4aXq7gjSGvzyHob75kFGqVYQag0FSOHKSBBS9Q4SqVK1oCmz8kCylRdW0I6762jsoSxh5acd_igzUCtww60bxKb5qjC5Uv2hhs6-8MOcRdDBQ1fHz_2ufJEmYs&__tn__=*NK-R\" rel=\"noopener noreferrer\" target=\"_blank\">#Education</a> <a href=\"https://www.facebook.com/hashtag/ghana?__eep__=6&__cft__[0]=AZWwreEg6WwiY9VpsqkKn-UHxxtJjxo3KqWcJlpHqDOACA22cs3XMfSkAMAOyI1p9swBlpzbp4aXq7gjSGvzyHob75kFGqVYQag0FSOHKSBBS9Q4SqVK1oCmz8kCylRdW0I6762jsoSxh5acd_igzUCtww60bxKb5qjC5Uv2hhs6-8MOcRdDBQ1fHz_2ufJEmYs&__tn__=*NK-R\" rel=\"noopener noreferrer\" target=\"_blank\">#Ghana</a> <a href=\"https://www.facebook.com/hashtag/globalvolunteerscorps?__eep__=6&__cft__[0]=AZWwreEg6WwiY9VpsqkKn-UHxxtJjxo3KqWcJlpHqDOACA22cs3XMfSkAMAOyI1p9swBlpzbp4aXq7gjSGvzyHob75kFGqVYQag0FSOHKSBBS9Q4SqVK1oCmz8kCylRdW0I6762jsoSxh5acd_igzUCtww60bxKb5qjC5Uv2hhs6-8MOcRdDBQ1fHz_2ufJEmYs&__tn__=*NK-R\" rel=\"noopener noreferrer\" target=\"_blank\">#GlobalVolunteersCorps</a> <a href=\"https://www.facebook.com/hashtag/ministryofeducation?__eep__=6&__cft__[0]=AZWwreEg6WwiY9VpsqkKn-UHxxtJjxo3KqWcJlpHqDOACA22cs3XMfSkAMAOyI1p9swBlpzbp4aXq7gjSGvzyHob75kFGqVYQag0FSOHKSBBS9Q4SqVK1oCmz8kCylRdW0I6762jsoSxh5acd_igzUCtww60bxKb5qjC5Uv2hhs6-8MOcRdDBQ1fHz_2ufJEmYs&__tn__=*NK-R\" rel=\"noopener noreferrer\" target=\"_blank\">#MinistryOfEducation</a> <a href=\"https://www.facebook.com/hashtag/commun?__eep__=6&__cft__[0]=AZWwreEg6WwiY9VpsqkKn-UHxxtJjxo3KqWcJlpHqDOACA22cs3XMfSkAMAOyI1p9swBlpzbp4aXq7gjSGvzyHob75kFGqVYQag0FSOHKSBBS9Q4SqVK1oCmz8kCylRdW0I6762jsoSxh5acd_igzUCtww60bxKb5qjC5Uv2hhs6-8MOcRdDBQ1fHz_2ufJEmYs&__tn__=*NK-R\" rel=\"noopener noreferrer\" target=\"_blank\">#Commun</a>",
+      "cover": "/assets/news/global-volunteers-corps-had-a-meaningful-meeting-with-the-minister-of-education.jpg",
+      "category": "News",
+      "tags": "GVC,Ghana,Volunteerism",
+      "status": "published",
+      "published_at": "2025-05-20",
+      "author": "Editorial",
+      "seo_title": "Global Volunteers Corps had a meaningful meeting with the Minister of Education | Global Volunteers Corps",
+      "seo_description": "August 9, 2024 Today, the executives of Global Volunteers Corps had a meaningful meeting with the Minister of Education, Ghana, to discuss the role of volu"
+    },
+    {
+      "slug": "global-volunteers-corps-and-the-church-of-pentecost-visit-nsawam-prisons-donate-items-to-inmates",
+      "title": "Global Volunteers Corps and The Church of Pentecost Visit Nsawam Prisons, Donate Items to Inmates",
+      "excerpt": "In a remarkable act of compassion, the Global Volunteers Corps, in collaboration with the Pokrom District of The Church of Pentecost, visited the Nsawam Prisons on Saturday, 28th September 2024. The visit aimed to offer ",
+      "content": "In a remarkable act of compassion, the Global Volunteers Corps, in collaboration with the Pokrom District of The Church of Pentecost, visited the Nsawam Prisons on Saturday, 28th September 2024. The visit aimed to offer spiritual support and provide essential supplies to the inmates.\n\n\nDuring the visit, volunteers shared the word of God, prayed with the prisoners, and engaged in uplifting conversations with them.\n\n\nIn addition to the spiritual support, a generous donation of items including rice, maize, soft drinks, biscuits, water, soaps, and other necessities was made to improve the welfare of the inmates.\n\n\nThe gesture was received with gratitude, as it provided both physical and emotional relief to the incarcerated individuals.\n\n\nThis visit forms part of the ongoing efforts by the Global Volunteers Corps and The Church of Pentecost to positively impact communities and offer hope to marginalized groups in society.",
+      "cover": "/assets/news/global-volunteers-corps-and-the-church-of-pentecost-visit-nsawam-prisons-donate-items-to-inmates.jpg",
+      "category": "News",
+      "tags": "GVC,Ghana,Volunteerism",
+      "status": "published",
+      "published_at": "2025-05-20",
+      "author": "Editorial",
+      "seo_title": "Global Volunteers Corps and The Church of Pentecost Visit Nsawam Prisons, Donate Items to Inmates | Global Volunteers Corps",
+      "seo_description": "In a remarkable act of compassion, the Global Volunteers Corps, in collaboration with the Pokrom District of The Church of Pentecost, visited the Nsawam Pr"
+    },
+    {
+      "slug": "global-volunteers-corps-visits-weija-leprosarium-in-accra",
+      "title": "Global Volunteers Corps Visits Weija Leprosarium in Accra",
+      "excerpt": "In the morning of Friday 1st November, 2024, the air was filled with excitement and purpose as Global Volunteers Corps made their way to the Weija Leprosarium in Accra with their three visitors from USA, Robert, Cindy an",
+      "content": "In the morning of Friday 1st November, 2024, the air was filled with excitement and purpose as Global Volunteers Corps made their way to the Weija Leprosarium in Accra with their three visitors from USA, Robert, Cindy and Yvette. The visit which was intended to be a familiarization tour became much more than that—a moment of connection, compassion, and solidarity.\nThe Weija Leprosarium, overseen by Father Andrew Campbell and his dedicated staff, has provided a home for nearly 30 individuals who live with the scars of leprosy. For years, it has been a place of refuge, dignity, and healing. Yet, as is often the case, the Leprosarium faces challenges in sustaining the resources needed to care for its residents. This is where Global Volunteers Corps hope to make a difference.\nAs the team arrived, they were greeted by Father Campbell, a man known throughout Ghana for his tireless work and devotion to humanity. Alongside his team, he welcomed the volunteers with open arms. He began by sharing the remarkable story of the Leprosarium, from its humble beginnings to the sanctuary it has become. Father Campbell recounted tales of resilience, hope, and love—stories that shone a light on the lives and spirits of those whom society often overlooks.\nAfter the stories, Father Campbell led Global Volunteers Corps on a tour of the facility. Each corner of the Leprosarium seemed to carry a sense of reverence, a reminder of the strength and faith that had built the community.\nAs they finished the tour, the President of Global Volunteers Corps, Mr. Stephen Kwaku Darku in a brief but heartfelt speech, expressed admiration for Father Campbell’s work and the courage of the residents. Recognizing the financial needs of the Leprosarium, he presented an undisclosed amount of money to the Leprosarium.\nTears shone in Father Campbell’s eyes as he accepted the gift. He thanked Global Volunteers Corps on behalf of the residents, sharing his deep gratitude not just for the donation, but for the kindness and recognition they had shown by simply being present.\nAs Global Volunteers Corps prepared to leave, they were reminded of a lesson that would stay with them forever: the power of presence, of listening, and of giving—both materially and spiritually. Their visit had been more than an act of charity; it was an affirmation of humanity, a reminder that even the smallest actions can ripple out to touch the lives of others.\nThis single visit has become a beacon of hope, illustrating that when people come together with a spirit of compassion, even the most forgotten corners of the world can be filled with light.",
+      "cover": "/assets/news/global-volunteers-corps-visits-weija-leprosarium-in-accra.jpg",
+      "category": "News",
+      "tags": "GVC,Ghana,Volunteerism",
+      "status": "published",
+      "published_at": "2025-05-20",
+      "author": "Editorial",
+      "seo_title": "Global Volunteers Corps Visits Weija Leprosarium in Accra | Global Volunteers Corps",
+      "seo_description": "In the morning of Friday 1st November, 2024, the air was filled with excitement and purpose as Global Volunteers Corps made their way to the Weija Leprosar"
+    },
+    {
+      "slug": "championing-land-reclamation-afforestation-a-collective-mission",
+      "title": "Championing Land Reclamation & Afforestation: A Collective Mission",
+      "excerpt": "March 28, 2025 Yesterday, the President of Global Volunteers Corps (GVC) had the privilege of participating in an impactful event at the Volta Serene Hotel in Ho, organized by Desert Research Institute (DRI) and World Vi",
+      "content": "March 28, 2025\n\n\nYesterday, the President of Global Volunteers Corps (GVC) had the privilege of participating in an impactful event at the Volta Serene Hotel in Ho, organized by Desert Research Institute (DRI) and World Vision. This gathering reinforced the urgent need for collaborative efforts in tackling environmental degradation and restoring our lands.\n\n\nWith a longstanding working relationship with Dr. Braimah Apambire of DRI in the U.S., GVC is forging a strategic partnership with DRI and key state institutions. The goal? To drive sustainable land reclamation and afforestation initiatives that will heal our environment for future generations.\n\n\nThe journey ahead requires collective action, innovative solutions, and unwavering commitment. Together, we can restore our ecosystems, mitigate climate change, and secure a greener future. \n\n\nLet’s make an impact! If you’re passionate about environmental restoration, join us in this mission. <a href=\"https://www.facebook.com/hashtag/landreclamation?__eep__=6&__cft__[0]=AZV5CnoZlWP6psbCsy-GWkfsQtGdckBdlwb07EjBU0Q5_bZmT2Z8W9xW-Ij5PHcUi_oMTx4YXTEvWuh07Tt7rLSwXikCTSnOxeSBJxMpZXrMdAxNx3M67PHfWiczhLgZ9vTyatOjBQlHcUsbWuY1mQvJFvmMDn2oyCHZLmbmKL93du7Gj5jveCQj53Kh-dl1Uwg&__tn__=*NK-R\" rel=\"noopener noreferrer\" target=\"_blank\">#LandReclamation</a><a href=\"https://www.facebook.com/hashtag/afforestation?__eep__=6&__cft__[0]=AZV5CnoZlWP6psbCsy-GWkfsQtGdckBdlwb07EjBU0Q5_bZmT2Z8W9xW-Ij5PHcUi_oMTx4YXTEvWuh07Tt7rLSwXikCTSnOxeSBJxMpZXrMdAxNx3M67PHfWiczhLgZ9vTyatOjBQlHcUsbWuY1mQvJFvmMDn2oyCHZLmbmKL93du7Gj5jveCQj53Kh-dl1Uwg&__tn__=*NK-R\" rel=\"noopener noreferrer\" target=\"_blank\">#Afforestation</a> <a href=\"https://www.facebook.com/hashtag/environmentalsustainability?__eep__=6&__cft__[0]=AZV5CnoZlWP6psbCsy-GWkfsQtGdckBdlwb07EjBU0Q5_bZmT2Z8W9xW-Ij5PHcUi_oMTx4YXTEvWuh07Tt7rLSwXikCTSnOxeSBJxMpZXrMdAxNx3M67PHfWiczhLgZ9vTyatOjBQlHcUsbWuY1mQvJFvmMDn2oyCHZLmbmKL93du7Gj5jveCQj53Kh-dl1Uwg&__tn__=*NK-R\" rel=\"noopener noreferrer\" target=\"_blank\">#EnvironmentalSustainability</a> <a href=\"https://www.facebook.com/hashtag/partnershipsforimpact?__eep__=6&__cft__[0]=AZV5CnoZlWP6psbCsy-GWkfsQtGdckBdlwb07EjBU0Q5_bZmT2Z8W9xW-Ij5PHcUi_oMTx4YXTEvWuh07Tt7rLSwXikCTSnOxeSBJxMpZXrMdAxNx3M67PHfWiczhLgZ9vTyatOjBQlHcUsbWuY1mQvJFvmMDn2oyCHZLmbmKL93du7Gj5jveCQj53Kh-dl1Uwg&__tn__=*NK-R\" rel=\"noopener noreferrer\" target=\"_blank\">#PartnershipsForImpact</a>",
+      "cover": "/assets/news/championing-land-reclamation-afforestation-a-collective-mission.jpg",
+      "category": "News",
+      "tags": "GVC,Ghana,Volunteerism",
+      "status": "published",
+      "published_at": "2025-05-20",
+      "author": "Editorial",
+      "seo_title": "Championing Land Reclamation & Afforestation: A Collective Mission | Global Volunteers Corps",
+      "seo_description": "March 28, 2025 Yesterday, the President of Global Volunteers Corps (GVC) had the privilege of participating in an impactful event at the Volta Serene Hotel"
+    },
+    {
+      "slug": "president-of-global-volunteers-corps-meets-buzstopboys-to-promote-youth-volunteerism",
+      "title": "President of Global Volunteers Corps Meets BuzstopBoys to Promote Youth Volunteerism",
+      "excerpt": "Accra, May 6, 2025 – The President of Global Volunteers Corps, Mr. Stephen Kwaku Darku, today held a meeting with the renowned social impact duo, BuzstopBoys – Kwadwo Sarfo and Yaw Sarfo – to commend them for their outst",
+      "content": "Accra, May 6, 2025 – The President of Global Volunteers Corps, Mr. Stephen Kwaku Darku, today held a meeting with the renowned social impact duo, BuzstopBoys – Kwadwo Sarfo and Yaw Sarfo – to commend them for their outstanding volunteerism efforts across Ghana.\n\n\nThe meeting, which took place in Accra, focused on recognizing the BuzstopBoys' impactful community clean-up campaigns and exploring potential areas of collaboration to further promote volunteerism among Ghanaian youth.\n\n\nMr. Darku praised the duo for their dedication and expressed optimism about the possibilities of working together to inspire a culture of active citizenship and service among the younger generation.\n\n\nThe Global Volunteers Corps is committed to strengthening civic responsibility and community development through partnerships and youth engagement.",
+      "cover": "/assets/news/president-of-global-volunteers-corps-meets-buzstopboys-to-promote-youth-volunteerism.jpg",
+      "category": "News",
+      "tags": "GVC,Ghana,Volunteerism",
+      "status": "published",
+      "published_at": "2025-05-20",
+      "author": "Editorial",
+      "seo_title": "President of Global Volunteers Corps Meets BuzstopBoys to Promote Youth Volunteerism | Global Volunteers Corps",
+      "seo_description": "Accra, May 6, 2025 – The President of Global Volunteers Corps, Mr. Stephen Kwaku Darku, today held a meeting with the renowned social impact duo, BuzstopBo"
+    },
+    {
+      "slug": "mayqueen-attatsitsey-project-director",
+      "title": "Mayqueen Attatsitsey – Project Director",
+      "excerpt": "Miss. Mayqueen Attatsitsey is a certified Oracle Functional Consultant with substantial professional experience in Oracle HCM Cloud Implementation, Administration, and Training. She is also an emerging experienced resear",
+      "content": "<p>Miss. Mayqueen Attatsitsey is a certified Oracle Functional Consultant with substantial professional experience in Oracle HCM Cloud Implementation, Administration, and Training. She is also an emerging experienced researcher operative in the areas of Human Resource Information Systems, Human Resource Management, Internationalization, Strategy, Innovative capabilities, and Corporate Social Responsibility (CSR). Mayqueen has actively participated in research projects published in highly competitive international journals such as the International Journal of Information Technology and Management, African Journal of Business and Economic Research, etc.</p>\n<p>Regarding her work experience, Mayqueen is a Consulting Manager at BAIT Consulting Ltd where she leads a team of consultants to oversee the design, implementation, and provision of Oracle solutions to help organizations operate better. Mayqueen successfully led her team to implement Oracle solutions that resulted in a significant increase in efficiency and cost savings for client organizations in Ghana, Zambia, Togo, and Angola. She also delivered a training program that received positive feedback from participants and helped to improve their job performance.</p>\n<p>Besides, Mayqueen worked as a Senior Administrator at Central University until August 2017. In this role, she provided administrative support in the day-to-day management of the Student Services Unit and collaborated with other administrative assistants to coordinate examinations and provide online learner support at the Examination Unit and the Centre for Open and Distance Education (CODE) respectively. Similarly, Mayqueen served the University as a Teaching/Research Assistant, assisting lecturers in research projects by analyzing literature for dissertations and supporting managing students of the Human Resource Management Department.</p>\n<p>Mayqueen has a Bachelor of Science degree in Human Resource Management from Central University, where she graduated top of her class and won the award for the best Human Resource Management Student. She also earned a Master of Science degree in International Business from the University of Ghana. As a professional in IT Consulting, she has achieved several certifications from Oracle University such as Oracle Talent Management Cloud Certified Implementation Professional, Oracle HCM Cloud Sales Specialist, Oracle HCM Business Process Certified Foundations Associate, etc.</p>\n<p>Mayqueen is dedicated to giving back to society through volunteerism. She serves in the leadership capacity as Director of Planning, Monitoring, and Evaluation of Heroes Network – a nonprofit organization famous for volunteer projects targeting young adults. With insightful lectures, books, competitive awards, and discussions on relevant topics, the network provides youngsters with positive life skills and necessary support for a greater impact in the world. Mayqueen’s active participation as a speaker and a trainer in the yearly conference of Heroes Network dubbed Changing to Change the World Conference (CCWC) has made a positive impact on society.</p>\n<p>Overall, Mayqueen is an outstanding administrative professional, meticulous with excellent time management, analytical, communication, and great teamwork skills. She is a young woman striving to make a difference!</p>",
+      "cover": "/assets/leadership/mayqueen-attatsitsey.jpg",
+      "category": "News",
+      "tags": "GVC,Ghana,Volunteerism",
+      "status": "published",
+      "published_at": "2023-11-08",
+      "author": "Editorial",
+      "seo_title": "Mayqueen Attatsitsey – Project Director | Global Volunteers Corps",
+      "seo_description": "Miss. Mayqueen Attatsitsey is a certified Oracle Functional Consultant with substantial professional experience in Oracle HCM Cloud Implementation, Adminis"
+    },
+    {
+      "slug": "global-volunteers-corps-leaps-into-action-amidst-akosombo-dam-spillage-catastrophe",
+      "title": "Global Volunteers Corps Leaps into Action Amidst Akosombo Dam Spillage Catastrophe",
+      "excerpt": "In the face of relentless climate change impacts, Ghana reels from a calamitous flood unleashed by the spillage of the Akosombo Dam in early October 2023. Human-induced climate shifts continue despite international endea",
+      "content": "<p>In the face of relentless climate change impacts, Ghana reels from a calamitous flood unleashed by the spillage of the Akosombo Dam in early October 2023. Human-induced climate shifts continue despite international endeavors like the COP 21 Climate Accords. The Volta River Authority (VRA), obliged to mitigate extreme water levels at the dam, inadvertently triggered a calamity stretching across three regions, notably engulfing the Volta Region.</p>\n<p>The resultant deluge plunged over 30 communities into dire straits, with homes submerged, electricity cut off, and hunger rampant, affecting around 36,500 individuals per recent figures. As despair hung over the affected regions, a glimmer of hope emerged with the arrival of the Global Volunteers Corps (GVC) – Ghana on 23rd October 2023. Led by President Stephen Kwaku Darku, the GVC team embarked on an outreach under their Disaster Assistance Programme, bringing much-needed relief to the affected.</p>\n\n\n<p>Commencing their mission at Sogakope, they proceeded to distribute essential supplies including toiletries, water, and food items to beleaguered residents, before venturing further to the epicenters of this disaster in North Tongu area. The images shared depict an altered landscape, where canoes replace cars amidst a newly forged archipelago, and classrooms morph into makeshift shelters for the displaced.</p>\n\n<p>However, the outreach illuminated glaring challenges. Victims lamented the dearth of relief supplies and the lack of equitable distribution, alongside squalid living conditions exacerbated by a severe lack of sanitation facilities. The health menace looms with water sources compromised and the threat of infectious diseases escalating.</p>\n<p>GVC's voyage accentuates the urgent call for more substantial relief actions. Recommendations include ramping up medical outreach programs, bolstering relief item donations, and improving living conditions either through better accommodations or by providing essential facilities like mobile toilets. Moreover, an appeal for broader participation from government bodies, corporate entities, and NGOs resonates through the grim reality the calamity unveils.</p>\n\n<p>The echoes of this catastrophe reverberate through history, evoking memories of a similar but less severe incident in 1963. The present disaster underscores the imperative for the VRA to bolster its dam management strategies, to forestall the recurrence of such devastating incidences in a climate change-beleaguered future.</p>",
+      "cover": "/assets/projects/medical/medical-outreach-01.jpg",
+      "category": "News",
+      "tags": "GVC,Ghana,Volunteerism",
+      "status": "published",
+      "published_at": "2023-10-26",
+      "author": "Editorial",
+      "seo_title": "Global Volunteers Corps Leaps into Action Amidst Akosombo Dam Spillage Catastrophe | Global Volunteers Corps",
+      "seo_description": "In the face of relentless climate change impacts, Ghana reels from a calamitous flood unleashed by the spillage of the Akosombo Dam in early October 2023. "
+    }
+  ],
+  "media": [
+    {
+      "id": 1,
+      "file": "/assets/backgrounds/hero-community.jpg",
+      "category": "backgrounds",
+      "alt": "GVC volunteers with community members",
+      "caption": "GVC volunteers with community members",
+      "title": "Hero Community",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2023/11/IMG_0636-scaled.jpg",
+      "bytes": 871481,
+      "width": 2560,
+      "height": 1707,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 2,
+      "file": "/assets/backgrounds/hero-field.jpg",
+      "category": "backgrounds",
+      "alt": "GVC field work in the Volta Region",
+      "caption": "GVC field work in the Volta Region",
+      "title": "Hero Field",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2023/11/IMG_0432-scaled.jpg",
+      "bytes": 685344,
+      "width": 2560,
+      "height": 1707,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 3,
+      "file": "/assets/backgrounds/hero-listen.jpg",
+      "category": "backgrounds",
+      "alt": "GVC team listening to community members",
+      "caption": "GVC team listening to community members",
+      "title": "Hero Listen",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2023/11/IMG_0574-scaled.jpg",
+      "bytes": 586324,
+      "width": 1707,
+      "height": 2560,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 4,
+      "file": "/assets/backgrounds/hero-medical.jpg",
+      "category": "backgrounds",
+      "alt": "Medical outreach with residents",
+      "caption": "Medical outreach with residents",
+      "title": "Hero Medical",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2023/11/IMG_0556-scaled.jpg",
+      "bytes": 838521,
+      "width": 2560,
+      "height": 1707,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 5,
+      "file": "/assets/backgrounds/hero-outreach.jpg",
+      "category": "backgrounds",
+      "alt": "GVC outreach in the Volta Region",
+      "caption": "GVC outreach in the Volta Region",
+      "title": "Hero Outreach",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2023/11/IMG_0650-scaled.jpg",
+      "bytes": 901321,
+      "width": 2560,
+      "height": 1707,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 6,
+      "file": "/assets/backgrounds/hero-volunteers.jpg",
+      "category": "backgrounds",
+      "alt": "GVC volunteers on the ground",
+      "caption": "GVC volunteers on the ground",
+      "title": "Hero Volunteers",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2023/11/IMG_9956-scaled.jpg",
+      "bytes": 719657,
+      "width": 2560,
+      "height": 1707,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 7,
+      "file": "/assets/brand/favicon-192.jpeg",
+      "category": "brand",
+      "alt": "Global Volunteers Corps emblem",
+      "caption": "Global Volunteers Corps emblem",
+      "title": "Favicon 192",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2023/05/cropped-WhatsApp-Image-2023-05-03-at-10.06.31-PM-e1684199445481-192x192.jpeg",
+      "bytes": 7009,
+      "width": null,
+      "height": null,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 8,
+      "file": "/assets/brand/gvc-logo-original.jpeg",
+      "category": "brand",
+      "alt": "Global Volunteers Corps logo",
+      "caption": "Global Volunteers Corps logo",
+      "title": "Gvc Logo Original",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2023/05/WhatsApp-Image-2023-05-03-at-10.06.31-PM-e1684199445481.jpeg",
+      "bytes": 41506,
+      "width": null,
+      "height": null,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 9,
+      "file": "/assets/community/community-engagement-01.jpg",
+      "category": "community",
+      "alt": "GVC volunteers and community engagement",
+      "caption": "GVC volunteers and community engagement",
+      "title": "Community Engagement 01",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/476796251_502092036255913_1940590538989382744_n.jpg",
+      "bytes": 163962,
+      "width": 960,
+      "height": 951,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 10,
+      "file": "/assets/community/community-engagement-02.jpg",
+      "category": "community",
+      "alt": "GVC volunteers and community engagement",
+      "caption": "GVC volunteers and community engagement",
+      "title": "Community Engagement 02",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/476798427_502092729589177_1831835057105825190_n.jpg",
+      "bytes": 141636,
+      "width": 960,
+      "height": 640,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 11,
+      "file": "/assets/community/community-engagement-03.jpg",
+      "category": "community",
+      "alt": "GVC volunteers and community engagement",
+      "caption": "GVC volunteers and community engagement",
+      "title": "Community Engagement 03",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/477043406_502090999589350_3007579533096488588_n.jpg",
+      "bytes": 84555,
+      "width": 960,
+      "height": 658,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 12,
+      "file": "/assets/community/community-engagement-04.jpg",
+      "category": "community",
+      "alt": "GVC volunteers and community engagement",
+      "caption": "GVC volunteers and community engagement",
+      "title": "Community Engagement 04",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/478571743_502087322923051_4182427850748863880_n.jpg",
+      "bytes": 231568,
+      "width": 887,
+      "height": 960,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 13,
+      "file": "/assets/community/community-engagement-05.jpg",
+      "category": "community",
+      "alt": "GVC volunteers and community engagement",
+      "caption": "GVC volunteers and community engagement",
+      "title": "Community Engagement 05",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/480147865_505125185952598_7599874854851866813_n.jpg",
+      "bytes": 255639,
+      "width": 1280,
+      "height": 1078,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 14,
+      "file": "/assets/community/community-engagement-06.jpg",
+      "category": "community",
+      "alt": "GVC volunteers and community engagement",
+      "caption": "GVC volunteers and community engagement",
+      "title": "Community Engagement 06",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/480273420_506132082518575_476776473554256602_n.jpg",
+      "bytes": 147180,
+      "width": 960,
+      "height": 640,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 15,
+      "file": "/assets/community/community-engagement-07.jpg",
+      "category": "community",
+      "alt": "GVC volunteers and community engagement",
+      "caption": "GVC volunteers and community engagement",
+      "title": "Community Engagement 07",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/480285942_506132055851911_886168646438241626_n.jpg",
+      "bytes": 133919,
+      "width": 960,
+      "height": 640,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 16,
+      "file": "/assets/community/community-engagement-08.jpg",
+      "category": "community",
+      "alt": "GVC volunteers and community engagement",
+      "caption": "GVC volunteers and community engagement",
+      "title": "Community Engagement 08",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/480600066_506132159185234_4690759134688905013_n.jpg",
+      "bytes": 170081,
+      "width": 960,
+      "height": 641,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 17,
+      "file": "/assets/community/community-engagement-09.jpg",
+      "category": "community",
+      "alt": "GVC volunteers and community engagement",
+      "caption": "GVC volunteers and community engagement",
+      "title": "Community Engagement 09",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/480626042_506132075851909_8671206667683271992_n.jpg",
+      "bytes": 162874,
+      "width": 960,
+      "height": 640,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 18,
+      "file": "/assets/community/community-engagement-10.jpg",
+      "category": "community",
+      "alt": "GVC volunteers and community engagement",
+      "caption": "GVC volunteers and community engagement",
+      "title": "Community Engagement 10",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/486718303_535505802914536_3026410622698979275_n.jpg",
+      "bytes": 129154,
+      "width": 1152,
+      "height": 864,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 19,
+      "file": "/assets/community/community-engagement-11.jpg",
+      "category": "community",
+      "alt": "GVC volunteers and community engagement",
+      "caption": "GVC volunteers and community engagement",
+      "title": "Community Engagement 11",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/495373511_565890299876086_4564985575436647645_n.jpg",
+      "bytes": 124405,
+      "width": 1080,
+      "height": 1095,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 20,
+      "file": "/assets/community/community-engagement-12.jpg",
+      "category": "community",
+      "alt": "GVC volunteers and community engagement",
+      "caption": "GVC volunteers and community engagement",
+      "title": "Community Engagement 12",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/476836401_502087319589718_3744534575931198581_n.jpg",
+      "bytes": 159410,
+      "width": 960,
+      "height": 779,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 21,
+      "file": "/assets/community/community-engagement-13.jpg",
+      "category": "community",
+      "alt": "GVC volunteers and community engagement",
+      "caption": "GVC volunteers and community engagement",
+      "title": "Community Engagement 13",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/476825864_502086369589813_4569004527203474258_n.jpg",
+      "bytes": 121463,
+      "width": 960,
+      "height": 720,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 22,
+      "file": "/assets/community/community-engagement-14.jpg",
+      "category": "community",
+      "alt": "GVC volunteers and community engagement",
+      "caption": "GVC volunteers and community engagement",
+      "title": "Community Engagement 14",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/476821988_501516246313492_8064274437442156044_n.jpg",
+      "bytes": 86875,
+      "width": 960,
+      "height": 640,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 23,
+      "file": "/assets/community/community-engagement-15.jpg",
+      "category": "community",
+      "alt": "GVC volunteers and community engagement",
+      "caption": "GVC volunteers and community engagement",
+      "title": "Community Engagement 15",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/476350740_501516259646824_7215563281814370101_n.jpg",
+      "bytes": 93990,
+      "width": 960,
+      "height": 640,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 24,
+      "file": "/assets/community/community-engagement-16.jpg",
+      "category": "community",
+      "alt": "GVC volunteers and community engagement",
+      "caption": "GVC volunteers and community engagement",
+      "title": "Community Engagement 16",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/476651449_501516286313488_9024172482922492631_n.jpg",
+      "bytes": 85455,
+      "width": 960,
+      "height": 640,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 25,
+      "file": "/assets/community/community-engagement-17.jpg",
+      "category": "community",
+      "alt": "GVC volunteers and community engagement",
+      "caption": "GVC volunteers and community engagement",
+      "title": "Community Engagement 17",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/477739582_502096372922146_62792103452446455_n.jpg",
+      "bytes": 166057,
+      "width": 960,
+      "height": 563,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 26,
+      "file": "/assets/community/community-engagement-18.jpg",
+      "category": "community",
+      "alt": "GVC volunteers and community engagement",
+      "caption": "GVC volunteers and community engagement",
+      "title": "Community Engagement 18",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/476663053_502096712922112_8255473939618212949_n.jpg",
+      "bytes": 162677,
+      "width": 960,
+      "height": 640,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 27,
+      "file": "/assets/community/community-engagement-19.jpg",
+      "category": "community",
+      "alt": "GVC volunteers and community engagement",
+      "caption": "GVC volunteers and community engagement",
+      "title": "Community Engagement 19",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/476469614_502096746255442_1518217350741475616_n.jpg",
+      "bytes": 122992,
+      "width": 960,
+      "height": 641,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 28,
+      "file": "/assets/community/community-engagement-20.jpg",
+      "category": "community",
+      "alt": "GVC volunteers and community engagement",
+      "caption": "GVC volunteers and community engagement",
+      "title": "Community Engagement 20",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/476817415_502092749589175_5127135386834846006_n.jpg",
+      "bytes": 134961,
+      "width": 960,
+      "height": 640,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 29,
+      "file": "/assets/community/community-engagement-21.jpg",
+      "category": "community",
+      "alt": "GVC volunteers and community engagement",
+      "caption": "GVC volunteers and community engagement",
+      "title": "Community Engagement 21",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/476834997_501525546312562_7250866907862777859_n.jpg",
+      "bytes": 180347,
+      "width": 960,
+      "height": 640,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 30,
+      "file": "/assets/community/community-engagement-22.jpg",
+      "category": "community",
+      "alt": "GVC volunteers and community engagement",
+      "caption": "GVC volunteers and community engagement",
+      "title": "Community Engagement 22",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2024/02/428502162_791845132986236_7758710080064029338_n.jpg",
+      "bytes": 126869,
+      "width": 960,
+      "height": 640,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 31,
+      "file": "/assets/community/community-engagement-23.jpg",
+      "category": "community",
+      "alt": "GVC volunteers and community engagement",
+      "caption": "GVC volunteers and community engagement",
+      "title": "Community Engagement 23",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2024/02/2024-02-28-20.48.20.jpg",
+      "bytes": 106584,
+      "width": 1080,
+      "height": 809,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 32,
+      "file": "/assets/community/community-engagement-24.jpg",
+      "category": "community",
+      "alt": "GVC volunteers and community engagement",
+      "caption": "GVC volunteers and community engagement",
+      "title": "Community Engagement 24",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2024/02/2024-02-28-20.48.25.jpg",
+      "bytes": 203476,
+      "width": 1280,
+      "height": 960,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 33,
+      "file": "/assets/community/community-engagement-25.jpg",
+      "category": "community",
+      "alt": "GVC volunteers and community engagement",
+      "caption": "GVC volunteers and community engagement",
+      "title": "Community Engagement 25",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2024/02/2024-02-28-20.48.30.jpg",
+      "bytes": 168420,
+      "width": 1280,
+      "height": 960,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 34,
+      "file": "/assets/community/community-engagement-26.jpg",
+      "category": "community",
+      "alt": "GVC volunteers and community engagement",
+      "caption": "GVC volunteers and community engagement",
+      "title": "Community Engagement 26",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2024/02/2024-02-28-20.48.36.jpg",
+      "bytes": 171757,
+      "width": 1280,
+      "height": 960,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 35,
+      "file": "/assets/community/community-engagement-27.jpg",
+      "category": "community",
+      "alt": "GVC volunteers and community engagement",
+      "caption": "GVC volunteers and community engagement",
+      "title": "Community Engagement 27",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2024/02/2024-02-28-20.48.42.jpg",
+      "bytes": 187776,
+      "width": 1280,
+      "height": 960,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 36,
+      "file": "/assets/community/community-engagement-28.jpg",
+      "category": "community",
+      "alt": "GVC volunteers and community engagement",
+      "caption": "GVC volunteers and community engagement",
+      "title": "Community Engagement 28",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2023/08/IMG_6171-scaled.jpg",
+      "bytes": 564680,
+      "width": null,
+      "height": null,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 37,
+      "file": "/assets/events/engagement-chief-justice-01.jpeg",
+      "category": "events",
+      "alt": "GVC engagement with the Chief Justice",
+      "caption": "GVC engagement with the Chief Justice",
+      "title": "Engagement Chief Justice 01",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-24-at-08.57.26.jpeg",
+      "bytes": 45936,
+      "width": 647,
+      "height": 614,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 38,
+      "file": "/assets/events/engagement-president-01.jpeg",
+      "category": "events",
+      "alt": "GVC President engagement",
+      "caption": "GVC President engagement",
+      "title": "Engagement President 01",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-24-at-08.55.55.jpeg",
+      "bytes": 39705,
+      "width": 691,
+      "height": 682,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 39,
+      "file": "/assets/events/engagement-sports-minister-01.jpeg",
+      "category": "events",
+      "alt": "GVC engagement with the Minister for Sports",
+      "caption": "GVC engagement with the Minister for Sports",
+      "title": "Engagement Sports Minister 01",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-24-at-08.55.39-613x1024.jpeg",
+      "bytes": 104039,
+      "width": null,
+      "height": null,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 40,
+      "file": "/assets/events/naefop-launch-01.jpg",
+      "category": "events",
+      "alt": "NAEFOP launch, Tang Palace Hotel, Accra",
+      "caption": "NAEFOP launch, Tang Palace Hotel, Accra",
+      "title": "Naefop Launch 01",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2025/10/DSC_8109-scaled.jpg",
+      "bytes": 470816,
+      "width": 2560,
+      "height": 1828,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 41,
+      "file": "/assets/events/naefop-launch-02.jpg",
+      "category": "events",
+      "alt": "NAEFOP launch, Accra",
+      "caption": "NAEFOP launch, Accra",
+      "title": "Naefop Launch 02",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2025/10/561863645_693149370483511_3452195576288441069_n.jpg",
+      "bytes": 639102,
+      "width": 2048,
+      "height": 1366,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 42,
+      "file": "/assets/events/naefop-launch-03.jpg",
+      "category": "events",
+      "alt": "NAEFOP launch, Accra",
+      "caption": "NAEFOP launch, Accra",
+      "title": "Naefop Launch 03",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2025/10/565385398_693148663816915_324364252319357528_n.jpg",
+      "bytes": 166355,
+      "width": 1280,
+      "height": 720,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 43,
+      "file": "/assets/leadership/emmanuel-yao-amegavi-sosu.jpg",
+      "category": "leadership",
+      "alt": "Emmanuel Yao Amegavi Sosu, International Relations Director",
+      "caption": "Emmanuel Yao Amegavi Sosu, International Relations Director",
+      "title": "Emmanuel Yao Amegavi Sosu",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2023/06/WhatsApp-Image-2023-06-21-at-11.06.47-AM-e1688561154163.jpeg",
+      "bytes": 39961,
+      "width": null,
+      "height": null,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 44,
+      "file": "/assets/leadership/eric-appiah.jpg",
+      "category": "leadership",
+      "alt": "Eric Appiah, Environmental Sustainability and IT Director",
+      "caption": "Eric Appiah, Environmental Sustainability and IT Director",
+      "title": "Eric Appiah",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2023/07/IMAGE-2022-08-08-093420-300x300.jpg",
+      "bytes": 10377,
+      "width": null,
+      "height": null,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 45,
+      "file": "/assets/leadership/grace-yaa-ackah.jpg",
+      "category": "leadership",
+      "alt": "Grace Yaa Ackah, Country Director - Ghana",
+      "caption": "Grace Yaa Ackah, Country Director - Ghana",
+      "title": "Grace Yaa Ackah",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2023/07/gr.png",
+      "bytes": 103373,
+      "width": null,
+      "height": null,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 46,
+      "file": "/assets/leadership/mayqueen-attatsitsey.jpg",
+      "category": "leadership",
+      "alt": "Mayqueen Attatsitsey, Project Director",
+      "caption": "Mayqueen Attatsitsey, Project Director",
+      "title": "Mayqueen Attatsitsey",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2023/11/WhatsApp-Image-2023-10-31-at-5.03.41-PM.jpeg",
+      "bytes": 80229,
+      "width": 1047,
+      "height": 1006,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 47,
+      "file": "/assets/leadership/stephen-kwaku-darku.jpg",
+      "category": "leadership",
+      "alt": "Stephen Kwaku Darku, President",
+      "caption": "Stephen Kwaku Darku, President",
+      "title": "Stephen Kwaku Darku",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2023/07/stephen.png",
+      "bytes": 96672,
+      "width": null,
+      "height": null,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 48,
+      "file": "/assets/news/2550.jpg",
+      "category": "news",
+      "alt": "Meeting with the University of Ghana",
+      "caption": "Meeting with the University of Ghana",
+      "title": "2550",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/476796251_502092036255913_1940590538989382744_n.jpg",
+      "bytes": 163962,
+      "width": 960,
+      "height": 951,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 49,
+      "file": "/assets/news/championing-land-reclamation-afforestation-a-collective-mission.jpg",
+      "category": "news",
+      "alt": "Land reclamation and afforestation event in Ho",
+      "caption": "Land reclamation and afforestation event in Ho",
+      "title": "Championing Land Reclamation Afforestation A Collective Mission",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/486718303_535505802914536_3026410622698979275_n.jpg",
+      "bytes": 129154,
+      "width": 1152,
+      "height": 864,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 50,
+      "file": "/assets/news/diaspora-affairs-office-endorses-partnership-for-ghana-diaspora-volunteerism-initiative.jpg",
+      "category": "news",
+      "alt": "Diaspora Volunteerism Initiative graphic with Stephen Kwaku Darku",
+      "caption": "Diaspora Volunteerism Initiative graphic with Stephen Kwaku Darku",
+      "title": "Diaspora Affairs Office Endorses Partnership For Ghana Diaspora Volunteerism Initiative",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2026/06/Diaspora-Volunteer-Initiative_Stephen-Kwaku-Darku-e1781811480364-842x424-1.jpg",
+      "bytes": 80843,
+      "width": 842,
+      "height": 424,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 51,
+      "file": "/assets/news/global-volunteers-corps-and-the-church-of-pentecost-visit-nsawam-prisons-donate-items-to-inmates.jpg",
+      "category": "news",
+      "alt": "Visit to Nsawam Prisons with The Church of Pentecost",
+      "caption": "Visit to Nsawam Prisons with The Church of Pentecost",
+      "title": "Global Volunteers Corps And The Church Of Pentecost Visit Nsawam Prisons Donate Items To Inmates",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/480147865_505125185952598_7599874854851866813_n.jpg",
+      "bytes": 255639,
+      "width": 1280,
+      "height": 1078,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 52,
+      "file": "/assets/news/global-volunteers-corps-and-the-ncce-have-signed-a-memorandum-of-understanding.jpg",
+      "category": "news",
+      "alt": "MoU signing with the NCCE",
+      "caption": "MoU signing with the NCCE",
+      "title": "Global Volunteers Corps And The Ncce Have Signed A Memorandum Of Understanding",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/476651449_501516286313488_9024172482922492631_n.jpg",
+      "bytes": 85455,
+      "width": 960,
+      "height": 640,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 53,
+      "file": "/assets/news/global-volunteers-corps-ghana-successfully-launched-the-national-artisans-empowerment-and-formalization-project-naefop-at-the-tang-palace-hotel-accra.jpg",
+      "category": "news",
+      "alt": "NAEFOP launch at the Tang Palace Hotel, Accra",
+      "caption": "NAEFOP launch at the Tang Palace Hotel, Accra",
+      "title": "Global Volunteers Corps Ghana Successfully Launched The National Artisans Empowerment And Formalization Project Naefop At The Tang Palace Hotel Accra",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2025/10/564538746_693148810483567_8679292872685028102_n.jpg",
+      "bytes": 666556,
+      "width": 2048,
+      "height": 1290,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 54,
+      "file": "/assets/news/global-volunteers-corps-had-a-meaningful-meeting-with-the-minister-of-education.jpg",
+      "category": "news",
+      "alt": "Meeting with the Minister of Education",
+      "caption": "Meeting with the Minister of Education",
+      "title": "Global Volunteers Corps Had A Meaningful Meeting With The Minister Of Education",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/476798427_502092729589177_1831835057105825190_n.jpg",
+      "bytes": 141636,
+      "width": 960,
+      "height": 640,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 55,
+      "file": "/assets/news/global-volunteers-corps-had-a-productive-meeting-with-the-management-of-the-university-of-professional-studies-accra-upsa.jpg",
+      "category": "news",
+      "alt": "Meeting with the management of UPSA",
+      "caption": "Meeting with the management of UPSA",
+      "title": "Global Volunteers Corps Had A Productive Meeting With The Management Of The University Of Professional Studies Accra Upsa",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/476825864_502086369589813_4569004527203474258_n.jpg",
+      "bytes": 121463,
+      "width": 960,
+      "height": 720,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 56,
+      "file": "/assets/news/global-volunteers-corps-meets-with-minister-of-information-hon-fatimatu-abubakar.jpg",
+      "category": "news",
+      "alt": "Meeting with the Minister of Information",
+      "caption": "Meeting with the Minister of Information",
+      "title": "Global Volunteers Corps Meets With Minister Of Information Hon Fatimatu Abubakar",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/476834997_501525546312562_7250866907862777859_n.jpg",
+      "bytes": 180347,
+      "width": 960,
+      "height": 640,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 57,
+      "file": "/assets/news/global-volunteers-corps-visits-weija-leprosarium-in-accra.jpg",
+      "category": "news",
+      "alt": "Visit to Weija Leprosarium, Accra",
+      "caption": "Visit to Weija Leprosarium, Accra",
+      "title": "Global Volunteers Corps Visits Weija Leprosarium In Accra",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/480600066_506132159185234_4690759134688905013_n.jpg",
+      "bytes": 170081,
+      "width": 960,
+      "height": 641,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 58,
+      "file": "/assets/news/gvc-celebrated-the-international-youth-day-in-a-grand-style.jpg",
+      "category": "news",
+      "alt": "International Youth Day celebration",
+      "caption": "International Youth Day celebration",
+      "title": "Gvc Celebrated The International Youth Day In A Grand Style",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/476469614_502096746255442_1518217350741475616_n.jpg",
+      "bytes": 122992,
+      "width": 960,
+      "height": 641,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 59,
+      "file": "/assets/news/gvc-had-a-fruitful-meeting-with-the-honorable-minister-of-youth-and-sports.jpg",
+      "category": "news",
+      "alt": "Meeting with the Minister of Youth and Sports",
+      "caption": "Meeting with the Minister of Youth and Sports",
+      "title": "Gvc Had A Fruitful Meeting With The Honorable Minister Of Youth And Sports",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/476836401_502087319589718_3744534575931198581_n.jpg",
+      "bytes": 159410,
+      "width": 960,
+      "height": 779,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 60,
+      "file": "/assets/news/gvc-had-a-productive-meeting-with-the-pro-vice-chancellor-of-the-university-of-education-winneba-prof-victor-antwi.jpg",
+      "category": "news",
+      "alt": "Meeting with the Pro-Vice Chancellor of UEW",
+      "caption": "Meeting with the Pro-Vice Chancellor of UEW",
+      "title": "Gvc Had A Productive Meeting With The Pro Vice Chancellor Of The University Of Education Winneba Prof Victor Antwi",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/477043406_502090999589350_3007579533096488588_n.jpg",
+      "bytes": 84555,
+      "width": 960,
+      "height": 658,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 61,
+      "file": "/assets/news/gvc-had-an-inspiring-meeting-with-the-director-general-of-the-ghana-broadcasting-corporation.jpg",
+      "category": "news",
+      "alt": "Meeting with the Director General of GBC",
+      "caption": "Meeting with the Director General of GBC",
+      "title": "Gvc Had An Inspiring Meeting With The Director General Of The Ghana Broadcasting Corporation",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/478571743_502087322923051_4182427850748863880_n.jpg",
+      "bytes": 231568,
+      "width": 887,
+      "height": 960,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 62,
+      "file": "/assets/news/president-of-global-volunteers-corps-meets-buzstopboys-to-promote-youth-volunteerism.jpg",
+      "category": "news",
+      "alt": "President meets BuzstopBoys to promote youth volunteerism",
+      "caption": "President meets BuzstopBoys to promote youth volunteerism",
+      "title": "President Of Global Volunteers Corps Meets Buzstopboys To Promote Youth Volunteerism",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2025/05/495373511_565890299876086_4564985575436647645_n.jpg",
+      "bytes": 124405,
+      "width": 1080,
+      "height": 1095,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 63,
+      "file": "/assets/projects/agomeda/agomeda-ict-01.jpeg",
+      "category": "projects",
+      "alt": "Digital Literacy Drive outreach, Agomeda",
+      "caption": "Digital Literacy Drive outreach, Agomeda",
+      "title": "Agomeda Ict 01",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2023/10/WhatsApp-Image-2023-10-23-at-5.31.03-PM.jpeg",
+      "bytes": 157501,
+      "width": null,
+      "height": null,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 64,
+      "file": "/assets/projects/agomeda/agomeda-ict-02.jpeg",
+      "category": "projects",
+      "alt": "Digital Literacy Drive outreach, Agomeda",
+      "caption": "Digital Literacy Drive outreach, Agomeda",
+      "title": "Agomeda Ict 02",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2023/10/WhatsApp-Image-2023-10-23-at-5.31.04-PM-1.jpeg",
+      "bytes": 169709,
+      "width": null,
+      "height": null,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 65,
+      "file": "/assets/projects/agomeda/agomeda-ict-03.jpg",
+      "category": "projects",
+      "alt": "Community engagement, Greater Accra Region",
+      "caption": "Community engagement, Greater Accra Region",
+      "title": "Agomeda Ict 03",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2024/02/425311276_791845029652913_2007507791748652954_n-2.jpg",
+      "bytes": 144705,
+      "width": 960,
+      "height": 640,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 66,
+      "file": "/assets/projects/agomeda/agomeda-ict-04.jpg",
+      "category": "projects",
+      "alt": "Community engagement, Greater Accra Region",
+      "caption": "Community engagement, Greater Accra Region",
+      "title": "Agomeda Ict 04",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2024/02/408868910_791845072986242_8855807873753834308_n.jpg",
+      "bytes": 152364,
+      "width": 960,
+      "height": 640,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 67,
+      "file": "/assets/projects/medical/medical-outreach-01.jpg",
+      "category": "projects",
+      "alt": "Medical Outreach Project, Volta Region communities",
+      "caption": "Medical Outreach Project, Volta Region communities",
+      "title": "Medical Outreach 01",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2023/11/IMG_0432-scaled.jpg",
+      "bytes": 685344,
+      "width": 2560,
+      "height": 1707,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 68,
+      "file": "/assets/projects/medical/medical-outreach-02.jpg",
+      "category": "projects",
+      "alt": "Medical Outreach Project, Volta Region communities",
+      "caption": "Medical Outreach Project, Volta Region communities",
+      "title": "Medical Outreach 02",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2023/11/IMG_0549-scaled.jpg",
+      "bytes": 678992,
+      "width": 2560,
+      "height": 1707,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 69,
+      "file": "/assets/projects/medical/medical-outreach-03.jpg",
+      "category": "projects",
+      "alt": "Medical Outreach Project, Volta Region communities",
+      "caption": "Medical Outreach Project, Volta Region communities",
+      "title": "Medical Outreach 03",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2023/11/IMG_0551-scaled.jpg",
+      "bytes": 1009817,
+      "width": 2560,
+      "height": 1707,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 70,
+      "file": "/assets/projects/medical/medical-outreach-04.jpg",
+      "category": "projects",
+      "alt": "Medical Outreach Project, Volta Region communities",
+      "caption": "Medical Outreach Project, Volta Region communities",
+      "title": "Medical Outreach 04",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2023/11/IMG_0556-scaled.jpg",
+      "bytes": 838521,
+      "width": 2560,
+      "height": 1707,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 71,
+      "file": "/assets/projects/medical/medical-outreach-05.jpg",
+      "category": "projects",
+      "alt": "Medical Outreach Project, Volta Region communities",
+      "caption": "Medical Outreach Project, Volta Region communities",
+      "title": "Medical Outreach 05",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2023/11/IMG_0558-scaled.jpg",
+      "bytes": 981031,
+      "width": 2560,
+      "height": 1707,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 72,
+      "file": "/assets/projects/medical/medical-outreach-06.jpg",
+      "category": "projects",
+      "alt": "Medical Outreach Project, Volta Region communities",
+      "caption": "Medical Outreach Project, Volta Region communities",
+      "title": "Medical Outreach 06",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2023/11/IMG_0562-scaled.jpg",
+      "bytes": 567114,
+      "width": 2560,
+      "height": 1707,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 73,
+      "file": "/assets/projects/medical/medical-outreach-07.jpg",
+      "category": "projects",
+      "alt": "Medical Outreach Project, Volta Region communities",
+      "caption": "Medical Outreach Project, Volta Region communities",
+      "title": "Medical Outreach 07",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2023/11/IMG_0566-scaled.jpg",
+      "bytes": 633008,
+      "width": 1707,
+      "height": 2560,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 74,
+      "file": "/assets/projects/medical/medical-outreach-08.jpg",
+      "category": "projects",
+      "alt": "Medical Outreach Project, Volta Region communities",
+      "caption": "Medical Outreach Project, Volta Region communities",
+      "title": "Medical Outreach 08",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2023/11/IMG_0574-scaled.jpg",
+      "bytes": 586324,
+      "width": 1707,
+      "height": 2560,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 75,
+      "file": "/assets/projects/medical/medical-outreach-09.jpg",
+      "category": "projects",
+      "alt": "Medical Outreach Project, Volta Region communities",
+      "caption": "Medical Outreach Project, Volta Region communities",
+      "title": "Medical Outreach 09",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2023/11/IMG_0576-scaled.jpg",
+      "bytes": 766463,
+      "width": 1707,
+      "height": 2560,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 76,
+      "file": "/assets/projects/medical/medical-outreach-10.jpg",
+      "category": "projects",
+      "alt": "Medical Outreach Project, Volta Region communities",
+      "caption": "Medical Outreach Project, Volta Region communities",
+      "title": "Medical Outreach 10",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2023/11/IMG_0579-scaled.jpg",
+      "bytes": 589290,
+      "width": 2560,
+      "height": 1707,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 77,
+      "file": "/assets/projects/medical/medical-outreach-11.jpg",
+      "category": "projects",
+      "alt": "Medical Outreach Project, Volta Region communities",
+      "caption": "Medical Outreach Project, Volta Region communities",
+      "title": "Medical Outreach 11",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2023/11/IMG_0584-scaled.jpg",
+      "bytes": 872697,
+      "width": 2560,
+      "height": 1707,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 78,
+      "file": "/assets/projects/medical/medical-outreach-12.jpg",
+      "category": "projects",
+      "alt": "Medical Outreach Project, Volta Region communities",
+      "caption": "Medical Outreach Project, Volta Region communities",
+      "title": "Medical Outreach 12",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2023/11/IMG_0590-scaled.jpg",
+      "bytes": 814271,
+      "width": 2560,
+      "height": 1707,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 79,
+      "file": "/assets/projects/medical/medical-outreach-13.jpg",
+      "category": "projects",
+      "alt": "Medical Outreach Project, Volta Region communities",
+      "caption": "Medical Outreach Project, Volta Region communities",
+      "title": "Medical Outreach 13",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2023/11/IMG_0647-scaled.jpg",
+      "bytes": 671721,
+      "width": 2560,
+      "height": 1707,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 80,
+      "file": "/assets/projects/medical/medical-outreach-14.jpg",
+      "category": "projects",
+      "alt": "Medical Outreach Project, Volta Region communities",
+      "caption": "Medical Outreach Project, Volta Region communities",
+      "title": "Medical Outreach 14",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2023/11/IMG_0649-scaled.jpg",
+      "bytes": 860176,
+      "width": 2560,
+      "height": 1707,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 81,
+      "file": "/assets/projects/medical/medical-outreach-15.jpg",
+      "category": "projects",
+      "alt": "Medical Outreach Project, Volta Region communities",
+      "caption": "Medical Outreach Project, Volta Region communities",
+      "title": "Medical Outreach 15",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2023/11/IMG_0734-scaled.jpg",
+      "bytes": 724096,
+      "width": 2560,
+      "height": 1707,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 82,
+      "file": "/assets/projects/medical/medical-outreach-16.jpg",
+      "category": "projects",
+      "alt": "Medical Outreach Project, Volta Region communities",
+      "caption": "Medical Outreach Project, Volta Region communities",
+      "title": "Medical Outreach 16",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2023/11/IMG_0776-scaled.jpg",
+      "bytes": 685485,
+      "width": 2560,
+      "height": 1707,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 83,
+      "file": "/assets/projects/medical/medical-outreach-17.jpg",
+      "category": "projects",
+      "alt": "Medical Outreach Project, Volta Region communities",
+      "caption": "Medical Outreach Project, Volta Region communities",
+      "title": "Medical Outreach 17",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2023/11/IMG_0780-scaled.jpg",
+      "bytes": 1014248,
+      "width": 2560,
+      "height": 1707,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 84,
+      "file": "/assets/projects/medical/medical-outreach-18.jpg",
+      "category": "projects",
+      "alt": "Medical Outreach Project, Volta Region communities",
+      "caption": "Medical Outreach Project, Volta Region communities",
+      "title": "Medical Outreach 18",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2023/11/IMG_0781-scaled.jpg",
+      "bytes": 938636,
+      "width": 2560,
+      "height": 1707,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 85,
+      "file": "/assets/projects/medical/medical-outreach-19.jpg",
+      "category": "projects",
+      "alt": "Medical Outreach Project, Volta Region communities",
+      "caption": "Medical Outreach Project, Volta Region communities",
+      "title": "Medical Outreach 19",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2023/11/IMG_0783-scaled.jpg",
+      "bytes": 849082,
+      "width": 2560,
+      "height": 1707,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 86,
+      "file": "/assets/projects/medical/medical-outreach-20.jpg",
+      "category": "projects",
+      "alt": "Medical Outreach Project, Volta Region communities",
+      "caption": "Medical Outreach Project, Volta Region communities",
+      "title": "Medical Outreach 20",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2023/11/IMG_0787-scaled.jpg",
+      "bytes": 903965,
+      "width": 2560,
+      "height": 1707,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 87,
+      "file": "/assets/projects/medical/medical-outreach-21.jpg",
+      "category": "projects",
+      "alt": "Medical Outreach Project, Volta Region communities",
+      "caption": "Medical Outreach Project, Volta Region communities",
+      "title": "Medical Outreach 21",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2023/11/IMG_0792-scaled.jpg",
+      "bytes": 704412,
+      "width": 2560,
+      "height": 1707,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 88,
+      "file": "/assets/projects/medical/medical-outreach-22.jpg",
+      "category": "projects",
+      "alt": "Medical Outreach Project, Volta Region communities",
+      "caption": "Medical Outreach Project, Volta Region communities",
+      "title": "Medical Outreach 22",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2023/11/IMG_0798-scaled.jpg",
+      "bytes": 886574,
+      "width": 2560,
+      "height": 1707,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 89,
+      "file": "/assets/projects/medical/medical-outreach-23.jpg",
+      "category": "projects",
+      "alt": "Medical Outreach Project, Volta Region communities",
+      "caption": "Medical Outreach Project, Volta Region communities",
+      "title": "Medical Outreach 23",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2023/11/IMG_0842-scaled.jpg",
+      "bytes": 608198,
+      "width": 2560,
+      "height": 1707,
+      "mime": "image/jpeg"
+    },
+    {
+      "id": 90,
+      "file": "/assets/projects/medical/medical-outreach-24.jpg",
+      "category": "projects",
+      "alt": "Medical Outreach Project, Volta Region communities",
+      "caption": "Medical Outreach Project, Volta Region communities",
+      "title": "Medical Outreach 24",
+      "source_url": "https://globalvolunteerscorps.org/wp-content/uploads/2023/11/IMG_0862-scaled.jpg",
+      "bytes": 711913,
+      "width": 1707,
+      "height": 2560,
+      "mime": "image/jpeg"
+    }
+  ]
+}

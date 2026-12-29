@@ -1,0 +1,67 @@
+[
+  {
+    "slug": "about",
+    "title": "About Global Volunteers Corps",
+    "eyebrow": "Who we are",
+    "excerpt": "Global Volunteers Corps (GVC) is an international non-governmental organisation dedicated to promoting volunteerism and active citizenship for positive social change.",
+    "template": "about",
+    "status": "published",
+    "seo_title": "About GVC | Global Volunteers Corps",
+    "seo_description": "Global Volunteers Corps (GVC) is an international NGO established in 2023 to promote volunteerism and active citizenship for positive social change.",
+    "blocks": [
+      { "type": "pageHero", "props": { "eyebrow": "About GVC", "title": "Volunteerism and active citizenship for positive social change", "subtitle": "Global Volunteers Corps (GVC) is an international non-governmental organisation established in 2023 to mobilise volunteers and implement impactful projects worldwide.", "image": "/assets/backgrounds/hero-community.jpg", "cta": { "label": "Become a volunteer", "href": "/volunteer" } } },
+      { "type": "prose", "props": { "eyebrow": "Our story", "title": "An international organisation rooted in community.", "body": "Global Volunteers Corps (GVC) is an international non-governmental organisation (NGO) dedicated to promoting volunteerism and active citizenship for positive social change. Established in 2023, GVC mobilises volunteers and implements impactful projects.\n\nWe approach volunteerism and community development with a holistic perspective, recognising the interconnectedness of social, economic and environmental factors. Our projects are designed to tackle pressing issues such as poverty, inequality, lack of education, healthcare disparities and environmental degradation.\n\nBy collaborating with local communities, grassroots organisations and partner agencies, we work to ensure our initiatives are contextually relevant, sustainable and have a lasting impact. We actively engage volunteers from diverse backgrounds, giving them opportunities to contribute their skills, knowledge and compassion." } },
+      { "type": "stats", "props": { "eyebrow": "At a glance", "title": "Verified organisational indicators", "items": [
+        { "value": "2023", "label": "Year established" },
+        { "value": "4", "label": "Core focus areas" },
+        { "value": "7", "label": "Volta Region communities reached" },
+        { "value": "1", "label": "Country of active operations" }
+      ] } },
+      { "type": "cards", "props": { "eyebrow": "What guides us", "title": "Mission and vision", "items": [
+        { "title": "Our Mission", "body": "To empower individuals and communities through volunteerism, fostering sustainable development, and creating a more equitable and just world.", "link": { "label": "Read our mission", "href": "/about/mission-vision" } },
+        { "title": "Our Vision", "body": "To create a world where every community is empowered to thrive and where individuals come together to make a positive impact on a global scale.", "link": { "label": "Read our vision", "href": "/about/mission-vision" } },
+        { "title": "Our Approach", "body": "A holistic, collaborative approach that ensures projects are contextually relevant, sustainable and locally led.", "link": { "label": "Explore our approach", "href": "/about/approach" } }
+      ] } },
+      { "type": "team", "props": { "eyebrow": "Leadership", "title": "The team behind GVC" } },
+      { "type": "cta", "props": { "eyebrow": "Join us", "title": "Together, we can empower communities and create lasting global change.", "body": "Volunteer your skills, partner with us, or support a GVC initiative.", "primary": { "label": "Get involved", "href": "/get-involved" }, "secondary": { "label": "Contact us", "href": "/contact" }, "image": "/assets/backgrounds/hero-outreach.jpg" } }
+    ]
+  },
+  {
+    "slug": "history",
+    "title": "Our History",
+    "eyebrow": "About GVC",
+    "excerpt": "GVC was established in 2023 and has grown through community-led projects, institutional partnerships and national initiatives.",
+    "status": "published",
+    "seo_title": "Our History | Global Volunteers Corps",
+    "seo_description": "The history and milestones of Global Volunteers Corps since its establishment in 2023.",
+    "blocks": [
+      { "type": "pageHero", "props": { "eyebrow": "Our History", "title": "A young organisation with deep roots in service", "subtitle": "GVC was established in 2023. Our founders brought decades of experience in volunteerism, active citizenship, business and public service.", "image": "/assets/backgrounds/hero-listen.jpg" } },
+      { "type": "timeline", "props": { "title": "Milestones", "items": [
+        { "date": "2023", "title": "Global Volunteers Corps is established", "body": "GVC is founded as an international non-governmental organisation to promote volunteerism and active citizenship for positive social change." },
+        { "date": "October 2023", "title": "Akosombo Dam spillage response", "body": "GVC mobilises relief for communities in the Volta Region and undertakes a medical outreach across seven communities." },
+        { "date": "July – August 2024", "title": "Partnerships for volunteerism in academia and policy", "body": "GVC meets the Minister of Information, UPSA, the Minister of Youth and Sports, GBC, the University of Ghana, the Minister of Education and UEW to promote volunteerism in education, media and sports." },
+        { "date": "September – November 2024", "title": "Community outreach", "body": "GVC visits Nsawam Prisons with The Church of Pentecost and the Weija Leprosarium in Accra." },
+        { "date": "March 2025", "title": "Land reclamation and afforestation", "body": "GVC joins an event in Ho organised by the Desert Research Institute and World Vision, and builds a strategic partnership for land restoration." },
+        { "date": "January – June 2025", "title": "Digital Literacy Drive, Agomeda", "body": "GVC implements a six-month ICT project to establish a solar-powered 30-seat community computer centre and train local trainers." },
+        { "date": "October 2025", "title": "NAEFOP national launch", "body": "GVC-Ghana launches the National Artisans Empowerment and Formalization Project at the Tang Palace Hotel, Accra." },
+        { "date": "June 2026", "title": "Ghana Diaspora Volunteerism Initiative endorsed", "body": "The Diaspora Affairs Office of the President endorses a partnership with GVC for the GDVI." }
+      ] } },
+      { "type": "cta", "props": { "eyebrow": "Be part of the story", "title": "Help us write the next chapter.", "primary": { "label": "Volunteer with GVC", "href": "/volunteer" }, "secondary": { "label": "Partner with us", "href": "/partnerships" }, "image": "/assets/backgrounds/hero-volunteers.jpg" } }
+    ]
+  },
+  {
+    "slug": "mission-vision",
+    "title": "Mission and Vision",
+    "eyebrow": "About GVC",
+    "excerpt": "Our mission is to empower individuals and communities through volunteerism. Our vision is a world where every community is empowered to thrive.",
+    "status": "published",
+    "seo_title": "Mission and Vision | Global Volunteers Corps",
+    "seo_description": "The mission and vision of Global Volunteers Corps.",
+    "blocks": [
+      { "type": "pageHero", "props": { "eyebrow": "Mission and Vision", "title": "Our purpose, in our own words", "subtitle": "What GVC exists to do, and the world we are working towards.", "image": "/assets/backgrounds/hero-outreach.jpg" } },
+      { "type": "prose", "props": { "eyebrow": "Our Mission", "title": "Empowering individuals and communities through volunteerism", "body": "To empower individuals and communities through volunteerism, fostering sustainable development, and creating a more equitable and just world.\n\nThrough our dedicated efforts, we aim to contribute to the development and well-being of societies around the globe." } },
+      { "type": "prose", "props": { "eyebrow": "Our Vision", "title": "A world where every community is empowered to thrive", "body": "To create a world where every community is empowered to thrive and where individuals come together to make a positive impact on a global scale.\n\nWe envision a future where people from diverse backgrounds unite to address the world's most pressing challenges, forging connections and fostering sustainable change. We believe every person has the capacity to contribute their unique skills, knowledge and compassion to create a better world.\n\nWe envision volunteers, local communities and partner organisations working hand in hand, building bridges of understanding and collaboration. In our vision, communities are empowered with the resources, support and tools they need to overcome barriers, realise their potential and create sustainable solutions to local challenges.\n\nWe strive for a world where education, healthcare, environmental sustainability and social justice are not just ideals but fundamental rights accessible to all. We aspire to inspire individuals to embrace a global perspective, step outside their comfort zones, and take part in volunteerism that transcends borders. Together, we can create a world where everyone has the opportunity to thrive." } },
+      { "type": "cta", "props": { "eyebrow": "Our vision in action", "title": "Join us in bringing this vision to life.", "primary": { "label": "Get involved", "href": "/get-involved" }, "secondary": { "label": "See our work", "href": "/programs" }, "image": "/assets/backgrounds/hero-community.jpg" } }
+    ]
+  }
+]

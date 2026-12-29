@@ -1,0 +1,49 @@
+{
+  "siteName": "Global Volunteers Corps",
+  "shortName": "GVC",
+  "tagline": "Volunteerism and active citizenship for positive social change",
+  "legalName": "Global Volunteers Corps (GVC)",
+  "founded": "2023",
+  "mission": "To empower individuals and communities through volunteerism, fostering sustainable development, and creating a more equitable and just world.",
+  "vision": "To create a world where every community is empowered to thrive and where individuals come together to make a positive impact on a global scale.",
+  "email": "info@globalvolunteercorps.org",
+  "phone": "+233 24 347 3922",
+  "phoneRaw": "+233243473922",
+  "addressLine1": "First Floor, World Trade Center",
+  "addressLine2": "Accra, Ghana",
+  "officeHours": "Monday to Friday, 09:00 – 17:00 GMT",
+  "social": {
+    "facebook": "",
+    "x": "",
+    "instagram": "",
+    "linkedin": "",
+    "youtube": ""
+  },
+  "stats": [
+    {
+      "value": "2023",
+      "label": "Year established",
+      "note": "Registered international NGO"
+    },
+    {
+      "value": "7",
+      "label": "Volta Region communities reached",
+      "note": "Medical Outreach, 2023"
+    },
+    {
+      "value": "4",
+      "label": "Core focus areas",
+      "note": "Sustainable development, education, health, cultural exchange"
+    },
+    {
+      "value": "30",
+      "label": "Seat digital learning centre planned",
+      "note": "Digital Literacy Drive, Agomeda"
+    }
+  ],
+  "seoTitle": "Global Volunteers Corps | Volunteerism for positive social change",
+  "seoDescription": "Global Volunteers Corps (GVC) is an international NGO founded in 2023 that mobilises volunteers for community-led projects in education, health and culture.",
+  "analyticsEnabled": "true",
+  "newsletterBlurb": "Receive updates on GVC programmes, community stories and volunteer opportunities.",
+  "footerNote": "Global Volunteers Corps (GVC) is an international non-governmental organisation dedicated to promoting volunteerism and active citizenship for positive social change."
+}
